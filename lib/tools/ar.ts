@@ -1,10 +1,12 @@
 import type { ToolDefinition } from "./types";
 
 import { arabicAgeCalculator } from "./localized-tools/ar/age-calculator";
+import { arImageToPdf } from "./localized-tools/ar/image-to-pdf";
 
 export const arabicToolsRegistry = {
 
   "age-calculator": arabicAgeCalculator,
+  [arImageToPdf.slug]: arImageToPdf,
   
 } satisfies Record<string, ToolDefinition>;
 

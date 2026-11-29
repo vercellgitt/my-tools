@@ -1,0 +1,63 @@
+.calculator-agee-wrap { --age-accent:#15803d; --age-soft:#f0fdf4; --age-dark:#166534; width:100%; padding:24px 16px 48px; background:#f8fafc; color:#172033; }
+.calculator-agee-container { max-width:960px; margin:0 auto; font-family:Arial,Helvetica,sans-serif; }
+.calculator-agee-header { text-align:center; margin:0 auto 22px; }
+.calculator-agee-kicker { display:inline-block; color:var(--age-accent); font-size:11px; font-weight:800; letter-spacing:1.4px; }
+.calculator-agee-header h1 { margin:8px 0; font-size:clamp(27px,4vw,38px); line-height:1.2; font-weight:800; color:#172033; }
+.calculator-agee-header p { margin:0; color:#64748b; font-size:15px; }
+.calculator-agee-card { background:#fff; border:1px solid #e2e8f0; border-radius:16px; padding:22px; margin:16px 0; box-shadow:0 8px 24px rgba(15,23,42,.045); }
+.calculator-agee-intro { color:#64748b; font-size:14px; line-height:1.7; margin-bottom:18px; }
+.calculator-agee-input-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.calculator-agee-field { display:flex; flex-direction:column; gap:8px; color:#334155; font-weight:700; font-size:13px; }
+.calculator-agee-field input { width:100%; min-height:48px; border:1px solid #cbd5e1; border-radius:9px; padding:0 12px; font:inherit; color:#172033; background:white; }
+.calculator-agee-field input:focus { outline:3px solid color-mix(in srgb,var(--age-accent) 17%,transparent); border-color:var(--age-accent); }
+.calculator-agee-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+.calculator-agee-actions button { border:0; border-radius:9px; min-height:44px; padding:0 18px; font-weight:700; cursor:pointer; }
+.calculator-agee-primary { background:var(--age-accent); color:white; }
+.calculator-agee-secondary { background:#e2e8f0; color:#334155; }
+.calculator-agee-print { background:var(--age-dark); color:white; }
+.calculator-agee-actions button:disabled { opacity:.45; cursor:not-allowed; }
+.calculator-agee-error { color:#b91c1c; font-size:13px; margin:12px 0 0; }
+.calculator-agee-section-heading { display:flex; justify-content:space-between; gap:12px; align-items:center; }
+.calculator-agee-section-heading h2 { margin:7px 0 0; font-size:clamp(20px,3vw,28px); color:#172033; }
+.calculator-agee-live { color:#16a34a; font-size:11px; font-weight:800; white-space:nowrap; }
+.calculator-agee-age-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:20px 0 24px; }
+.calculator-agee-age-grid>div { background:var(--age-soft); border:1px solid color-mix(in srgb,var(--age-accent) 18%,white); border-radius:12px; padding:20px 10px; text-align:center; }
+.calculator-agee-age-grid strong { display:block; font-size:clamp(28px,5vw,40px); color:var(--age-dark); }
+.calculator-agee-age-grid span { display:block; color:#64748b; font-size:13px; margin-top:4px; }
+.calculator-agee-card h3 { font-size:17px; margin:0 0 12px; }
+.calculator-agee-stat-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+.calculator-agee-stat-grid>div,.calculator-agee-detail-grid>div { background:#f8fafc; border:1px solid #edf2f7; border-radius:10px; padding:13px; }
+.calculator-agee-stat-grid span,.calculator-agee-detail-grid span { display:block; color:#64748b; font-size:12px; margin-bottom:7px; }
+.calculator-agee-stat-grid strong,.calculator-agee-detail-grid strong { color:#172033; font-size:16px; overflow-wrap:anywhere; }
+.calculator-agee-card>h2 { margin:0 0 16px; font-size:20px; }
+.calculator-agee-detail-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+.calculator-agee-birthday>p { color:#64748b; margin:-5px 0 16px; }
+.calculator-agee-countdown { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; }
+.calculator-agee-countdown>div { background:var(--age-soft); border-radius:10px; padding:15px 8px; text-align:center; }
+.calculator-agee-countdown strong { display:block; color:var(--age-dark); font-size:25px; }
+.calculator-agee-countdown span { display:block; color:#64748b; font-size:12px; margin-top:3px; }
+.calculator-agee-progress { height:9px; background:#e2e8f0; border-radius:20px; overflow:hidden; margin:18px 0 8px; }
+.calculator-agee-progress>div { height:100%; background:var(--age-accent); border-radius:20px; }
+.calculator-agee-birthday small { color:#64748b; }
+.calculator-agee-faq-item { border-top:1px solid #e2e8f0; }
+.calculator-agee-faq-item button { width:100%; border:0; background:transparent; padding:15px 0; display:flex; justify-content:space-between; gap:14px; text-align:left; color:#172033; font-size:14px; font-weight:700; cursor:pointer; }
+.calculator-agee-faq-item button b { color:var(--age-accent); font-size:20px; }
+.calculator-agee-faq-item p { margin:0 0 16px; color:#64748b; font-size:14px; line-height:1.7; }
+.calculator-agee-disclaimer { text-align:center; color:#94a3b8; font-size:12px; line-height:1.6; padding:0 10px; }
+@media(max-width:600px) {
+ .calculator-agee-wrap { padding:18px 12px 34px; }
+ .calculator-agee-card { padding:17px; border-radius:13px; }
+ .calculator-agee-input-grid { grid-template-columns:1fr; }
+ .calculator-agee-stat-grid,.calculator-agee-detail-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .calculator-agee-actions button { flex:1 1 calc(50% - 10px); }
+ .calculator-agee-countdown { gap:7px; }
+ .calculator-agee-countdown strong { font-size:21px; }
+}
+@media print {
+ body * { visibility:hidden !important; }
+ .calculator-agee-wrap,.calculator-agee-wrap * { visibility:visible !important; }
+ .calculator-agee-wrap { position:absolute; inset:0; background:white; padding:0; }
+ .calculator-agee-container { max-width:100%; }
+ .calculator-agee-actions,.calculator-agee-faq,.calculator-agee-disclaimer { display:none !important; }
+ .calculator-agee-card { box-shadow:none; break-inside:avoid; }
+}

@@ -1,0 +1,417 @@
+/* ar-jpg-pdf-1: মূল রুট ও RTL কন্টেইনার */
+.ar-jpg-pdf-1 {
+  direction: rtl;
+  text-align: right;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  color: #111827;
+  line-height: 1.7;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 20px 16px;
+  box-sizing: border-box;
+}
+
+.ar-jpg-pdf-1 *,
+.ar-jpg-pdf-1 *::before,
+.ar-jpg-pdf-1 *::after {
+  box-sizing: border-box;
+}
+
+/* ar-jpg-pdf-2: টুল কার্ড র‍্যাপার */
+.ar-jpg-pdf-2 {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
+}
+
+/* ar-jpg-pdf-3: ড্রপ ও আপলোড বক্স */
+.ar-jpg-pdf-3 {
+  background: #f0fdfa;
+  border: 2px dashed #0f766e;
+  border-radius: 16px;
+  padding: 40px 20px;
+  text-align: center;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.ar-jpg-pdf-3:hover,
+.ar-jpg-pdf-3.ar-jpg-pdf-drag {
+  background: #ccfbf1;
+  border-color: #115e59;
+}
+
+/* ar-jpg-pdf-4: আপলোড আইকন */
+.ar-jpg-pdf-4 {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 14px;
+  color: #0f766e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ar-jpg-pdf-5: আপলোড বক্স শিরোনাম */
+.ar-jpg-pdf-5 {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* ar-jpg-pdf-6: সহায়ক বর্ণনা */
+.ar-jpg-pdf-6 {
+  margin: 0 0 20px;
+  font-size: 0.975rem;
+  color: #374151;
+}
+
+/* ar-jpg-pdf-7: প্রাইমারি অ্যাকশন বাটন (High Contrast >= 4.5:1) */
+.ar-jpg-pdf-7 {
+  background: #0f766e;
+  color: #ffffff;
+  border: 2px solid #0f766e;
+  border-radius: 10px;
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.ar-jpg-pdf-7:hover {
+  background: #115e59;
+  border-color: #115e59;
+}
+
+.ar-jpg-pdf-7:focus-visible,
+.ar-jpg-pdf-14:focus-visible,
+.ar-jpg-pdf-15:focus-visible,
+.ar-jpg-pdf-16:focus-visible,
+.ar-jpg-pdf-17:focus-visible,
+.ar-jpg-pdf-18:focus-visible,
+.ar-jpg-pdf-26:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+/* ar-jpg-pdf-8: লুকানো ফাইল ইনপুট */
+.ar-jpg-pdf-8 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ar-jpg-pdf-9: কাউন্টার বার */
+.ar-jpg-pdf-9 {
+  margin-top: 20px;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* ar-jpg-pdf-10: প্রিভিউ গ্রিড */
+.ar-jpg-pdf-10 {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+/* ar-jpg-pdf-11: ইমেজ কার্ড */
+.ar-jpg-pdf-11 {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* ar-jpg-pdf-12: ইমেজ থাম্বনেইল */
+.ar-jpg-pdf-12 {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  background: #f3f4f6;
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+/* ar-jpg-pdf-13: ইমেজ মেটা তথ্য */
+.ar-jpg-pdf-13 {
+  padding: 10px 12px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.ar-jpg-pdf-13-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #111827;
+  word-break: break-word;
+  margin-bottom: 4px;
+}
+
+.ar-jpg-pdf-13-size {
+  font-size: 0.8rem;
+  color: #4b5563;
+}
+
+/* ar-jpg-pdf-14: কার্ড অ্যাকশন কন্টেইনার */
+.ar-jpg-pdf-14 {
+  padding: 8px 10px 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin-top: auto;
+}
+
+/* ar-jpg-pdf-15: ডিলিট বাটন */
+.ar-jpg-pdf-15 {
+  background: #b91c1c;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ar-jpg-pdf-15:hover {
+  background: #991b1b;
+}
+
+/* ar-jpg-pdf-16: উপরে/নিচে সরানোর বাটন */
+.ar-jpg-pdf-16 {
+  background: #1d4ed8;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ar-jpg-pdf-16:hover:not(:disabled) {
+  background: #1e40af;
+}
+
+.ar-jpg-pdf-16:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* ar-jpg-pdf-17: রোটেট বাটন */
+.ar-jpg-pdf-17 {
+  background: #334155;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ar-jpg-pdf-17:hover {
+  background: #1e293b;
+}
+
+/* ar-jpg-pdf-18: নিচের টুলবার */
+.ar-jpg-pdf-18 {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.ar-jpg-pdf-18-sec {
+  background: #374151;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 22px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ar-jpg-pdf-18-sec:hover {
+  background: #1f2937;
+}
+
+/* ar-jpg-pdf-19: লোডিং স্টেট */
+.ar-jpg-pdf-19 {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.ar-jpg-pdf-20 {
+  width: 56px;
+  height: 56px;
+  border: 6px solid #cbd5e1;
+  border-top-color: #0f766e;
+  border-radius: 50%;
+  margin: 0 auto 16px;
+  animation: arJpgPdfSpin 0.9s linear infinite;
+}
+
+@keyframes arJpgPdfSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ar-jpg-pdf-21: সফলতার স্ক্রিন */
+.ar-jpg-pdf-21 {
+  margin-top: 20px;
+  background: #ecfdf5;
+  border: 1px solid #6ee7b7;
+  border-radius: 14px;
+  padding: 28px 20px;
+  text-align: center;
+  color: #064e3b;
+}
+
+/* ar-jpg-pdf-22: SEO কন্টেন্ট সেকশন (টুলের নিচে) */
+.ar-jpg-pdf-22 {
+  margin-top: 40px;
+}
+
+.ar-jpg-pdf-22 h1 {
+  font-size: 1.85rem;
+  line-height: 1.35;
+  color: #0f172a;
+  margin: 0 0 16px;
+}
+
+.ar-jpg-pdf-22 h2 {
+  font-size: 1.35rem;
+  line-height: 1.4;
+  color: #0f766e;
+  margin: 28px 0 12px;
+}
+
+.ar-jpg-pdf-22 p {
+  margin: 0 0 14px;
+  color: #1f2937;
+  font-size: 1rem;
+}
+
+/* ar-jpg-pdf-23: FAQ সেকশন */
+.ar-jpg-pdf-23 {
+  margin-top: 32px;
+}
+
+.ar-jpg-pdf-24 {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.ar-jpg-pdf-25 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.ar-jpg-pdf-26 {
+  width: 100%;
+  background: #f9fafb;
+  color: #111827;
+  border: none;
+  padding: 15px 18px;
+  text-align: right;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ar-jpg-pdf-26:hover {
+  background: #f0fdfa;
+}
+
+.ar-jpg-pdf-27 {
+  padding: 16px 18px;
+  background: #ffffff;
+  color: #1f2937;
+  border-top: 1px solid #e5e7eb;
+  font-size: 0.975rem;
+  line-height: 1.75;
+}
+
+@media (max-width: 640px) {
+  .ar-jpg-pdf-2 {
+    padding: 16px;
+  }
+  .ar-jpg-pdf-7,
+  .ar-jpg-pdf-18-sec {
+    width: 100%;
+  }
+  .ar-jpg-pdf-10 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

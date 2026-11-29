@@ -12,7 +12,9 @@ export interface SEOConfig {
   keywords?: string[];
   h1Title?: string;
   introText?: string;
+
   faqs?: FAQItem[];
+
   article?: {
     title: string;
     sections?: {
@@ -21,17 +23,22 @@ export interface SEOConfig {
       content: string;
     }[];
   };
+
   hreflang?: Record<string, string>;
 }
 
 export interface ToolDefinition {
   title: string;
   description: string;
+
+  // প্রতিটি ভাষার নিজস্ব URL Slug
   slug?: string;
+
   keywords?: string[];
   receiveSlug?: boolean;
   isFree?: boolean;
   seoConfig?: SEOConfig;
+
   load: () => Promise<{
     default: ComponentType<{ slug?: string }>;
   }>;

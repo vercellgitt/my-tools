@@ -1,0 +1,468 @@
+.photo-en-pdf1 {
+  background-color: #ffffff;
+  color: #111827;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+  padding: 24px 16px 64px;
+}
+
+.photo-en-pdf2 {
+  max-width: 1040px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  color: #111827;
+}
+
+.photo-en-pdf3 {
+  background-color: #ffffff;
+  border: 2px solid #0055a4;
+  border-top: 6px solid #0055a4;
+  border-bottom: 6px solid #ef4135;
+  border-radius: 16px;
+  padding: 28px 24px;
+  box-shadow: 0 8px 24px rgba(0, 85, 164, 0.08);
+}
+
+.photo-en-pdf4 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #d1d5db;
+}
+
+.photo-en-pdf5 {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #111827;
+  background-color: #f3f4f6;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+}
+
+.photo-en-pdf6 {
+  display: inline-flex;
+  width: 28px;
+  height: 18px;
+  border-radius: 3px;
+  overflow: hidden;
+  border: 1px solid #111827;
+}
+
+.photo-en-pdf7 {
+  flex: 1;
+  background-color: #0055a4;
+}
+
+.photo-en-pdf8 {
+  flex: 1;
+  background-color: #ffffff;
+}
+
+.photo-en-pdf9 {
+  flex: 1;
+  background-color: #ef4135;
+}
+
+.photo-en-pdf10 {
+  border: 3px dashed #0055a4;
+  background-color: #f8fafc;
+  border-radius: 14px;
+  padding: 36px 20px;
+  text-align: center;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.photo-en-pdf10:hover,
+.photo-en-pdf11 {
+  background-color: #eff6ff;
+  border-color: #ef4135;
+}
+
+.photo-en-pdf12 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 8px;
+}
+
+.photo-en-pdf13 {
+  font-size: 15px;
+  color: #1f2937;
+  margin: 0 0 20px;
+}
+
+.photo-en-pdf14 {
+  display: none;
+}
+
+.photo-en-pdf15 {
+  background-color: #0055a4;
+  color: #ffffff;
+  border: 2px solid #0055a4;
+  padding: 13px 26px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.photo-en-pdf15:hover {
+  background-color: #003d7a;
+  border-color: #003d7a;
+}
+
+.photo-en-pdf15:focus-visible,
+.photo-en-pdf16:focus-visible,
+.photo-en-pdf17:focus-visible,
+.photo-en-pdf24:focus-visible,
+.photo-en-pdf34:focus-visible {
+  outline: 3px solid #ef4135;
+  outline-offset: 2px;
+}
+
+.photo-en-pdf16 {
+  background-color: #ffffff;
+  color: #111827;
+  border: 2px solid #0055a4;
+  padding: 12px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.photo-en-pdf16:hover {
+  background-color: #eff6ff;
+}
+
+.photo-en-pdf17 {
+  background-color: #ef4135;
+  color: #ffffff;
+  border: 2px solid #ef4135;
+  padding: 13px 26px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.photo-en-pdf17:hover {
+  background-color: #c82d1e;
+  border-color: #c82d1e;
+}
+
+.photo-en-pdf18 {
+  margin-top: 22px;
+  padding: 14px 18px;
+  background-color: #f8fafc;
+  border-left: 5px solid #0055a4;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: #111827;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.photo-en-pdf19 {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.photo-en-pdf20 {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.photo-en-pdf21 {
+  background-color: #f1f5f9;
+  height: 190px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.photo-en-pdf22 {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+
+.photo-en-pdf23 {
+  padding: 12px;
+  color: #111827;
+}
+
+.photo-en-pdf24 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #111827;
+  word-break: break-word;
+  margin: 0 0 4px;
+}
+
+.photo-en-pdf25 {
+  font-size: 13px;
+  color: #374151;
+  margin: 0;
+}
+
+.photo-en-pdf26 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 12px 12px;
+  background-color: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+}
+
+.photo-en-pdf27 {
+  border: 1px solid #111827;
+  border-radius: 6px;
+  padding: 6px 9px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: #ffffff;
+  color: #111827;
+}
+
+.photo-en-pdf27:hover {
+  background-color: #e5e7eb;
+}
+
+.photo-en-pdf28 {
+  border-color: #991b1b;
+  background-color: #fef2f2;
+  color: #991b1b;
+}
+
+.photo-en-pdf29 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.photo-en-pdf30 {
+  text-align: center;
+  padding: 36px 20px;
+  background-color: #f8fafc;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  margin-top: 20px;
+  color: #111827;
+}
+
+.photo-en-pdf31 {
+  width: 52px;
+  height: 52px;
+  border: 5px solid #cbd5e1;
+  border-top-color: #0055a4;
+  border-right-color: #ef4135;
+  border-radius: 50%;
+  margin: 0 auto 14px;
+  animation: photo-en-pdf-spin 0.9s linear infinite;
+}
+
+@keyframes photo-en-pdf-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.photo-en-pdf32 {
+  margin-top: 24px;
+  padding: 24px;
+  background-color: #f0fdf4;
+  border: 2px solid #15803d;
+  border-radius: 12px;
+  text-align: center;
+  color: #111827;
+}
+
+.photo-en-pdf33 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #14532d;
+  margin: 0 0 8px;
+}
+
+.photo-en-pdf34 {
+  background-color: #15803d;
+  color: #ffffff;
+  border: 2px solid #15803d;
+  padding: 13px 28px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.photo-en-pdf34:hover {
+  background-color: #166534;
+}
+
+.photo-en-pdf35 {
+  margin-top: 14px;
+  padding: 10px 14px;
+  background-color: #ffffff;
+  border: 1px solid #15803d;
+  border-radius: 8px;
+  color: #14532d;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.photo-en-pdf36 {
+  margin-top: 40px;
+  color: #111827;
+}
+
+.photo-en-pdf37 {
+  font-size: 32px;
+  line-height: 1.25;
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 16px;
+  border-left: 6px solid #0055a4;
+  padding-left: 14px;
+}
+
+.photo-en-pdf38 {
+  font-size: 16px;
+  color: #111827;
+  margin: 0 0 16px;
+}
+
+.photo-en-pdf39 {
+  font-size: 23px;
+  line-height: 1.35;
+  font-weight: 700;
+  color: #111827;
+  margin: 28px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #0055a4;
+}
+
+.photo-en-pdf40 {
+  margin-top: 36px;
+}
+
+.photo-en-pdf41 {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.photo-en-pdf42 {
+  width: 100%;
+  text-align: left;
+  background-color: #f8fafc;
+  color: #111827;
+  border: none;
+  padding: 16px 18px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.photo-en-pdf42:hover {
+  background-color: #eff6ff;
+}
+
+.photo-en-pdf43 {
+  padding: 16px 18px;
+  background-color: #ffffff;
+  color: #111827;
+  border-top: 1px solid #e2e8f0;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+@media (max-width: 640px) {
+  .photo-en-pdf3 {
+    padding: 18px 14px;
+  }
+
+  .photo-en-pdf37 {
+    font-size: 24px;
+  }
+
+  .photo-en-pdf15,
+  .photo-en-pdf16,
+  .photo-en-pdf17,
+  .photo-en-pdf34 {
+    width: 100%;
+  }
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

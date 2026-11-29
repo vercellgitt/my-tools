@@ -6,6 +6,9 @@ import { germanToolsRegistry } from "@/lib/tools/de";
 import { frenchToolsRegistry } from "@/lib/tools/fr";
 import { spanishToolsRegistry } from "@/lib/tools/es";
 import { arabicToolsRegistry } from "@/lib/tools/ar";
+import { hindiToolsRegistry } from "@/lib/tools/hi";
+import { indonesianToolsRegistry } from "@/lib/tools/id";
+import { portugueseToolsRegistry } from "@/lib/tools/pt";
 
 export const dynamic = "force-static";
 
@@ -48,5 +51,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...createLanguageUrls("fr", frenchToolsRegistry),
     ...createLanguageUrls("es", spanishToolsRegistry),
     ...createLanguageUrls("ar", arabicToolsRegistry),
+    ...createLanguageUrls("hi", hindiToolsRegistry),
+    ...createLanguageUrls("id", indonesianToolsRegistry),
+    ...createLanguageUrls("pt", portugueseToolsRegistry),
   ];
 }

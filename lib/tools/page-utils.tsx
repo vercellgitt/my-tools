@@ -10,6 +10,28 @@ type ToolComponentProps = {
   slug?: string;
 };
 
+function createLocalizedUrl(locale: string, slug: string) {
+  const encodedSlug = encodeURIComponent(slug);
+
+  return locale === "en"
+    ? `${BASE_URL}/${encodedSlug}`
+    : `${BASE_URL}/${locale}/${encodedSlug}`;
+}
+
+function getOpenGraphLocale(locale: string) {
+  const locales: Record<string, string> = {
+    de: "de_DE",
+    fr: "fr_FR",
+    es: "es_ES",
+    ar: "ar_SA",
+    hi: "hi_IN",
+    id: "id_ID",
+    pt: "pt_BR",
+  };
+
+  return locales[locale] || "en_US";
+}
+
 export function createToolMetadata(
   tool: ToolDefinition,
   slug: string,
@@ -19,7 +41,7 @@ export function createToolMetadata(
   const title = seo?.metaTitle || tool.title;
   const description = seo?.metaDescription || tool.description;
 
-  const url = `${BASE_URL}/${locale === "en" ? "" : `${locale}/`}${slug}`;
+  const url = createLocalizedUrl(locale, slug);
 
   return {
     metadataBase: new URL(BASE_URL),
@@ -47,16 +69,7 @@ export function createToolMetadata(
       siteName: "Liebess",
       title,
       description,
-      locale:
-        locale === "de"
-          ? "de_DE"
-          : locale === "fr"
-            ? "fr_FR"
-            : locale === "es"
-              ? "es_ES"
-              : locale === "ar"
-                ? "ar_SA"
-                : "en_US",
+      locale: getOpenGraphLocale(locale),
     },
 
     twitter: {
@@ -95,7 +108,7 @@ export default function ToolRenderer({
   const description = seo?.metaDescription || tool.description;
   const keywords = seo?.keywords || tool.keywords || [];
 
-  const url = `${BASE_URL}/${locale === "en" ? "" : `${locale}/`}${slug}`;
+  const url = createLocalizedUrl(locale, slug);
 
   const faqs = seo?.faqs || [];
   const article = seo?.article;
