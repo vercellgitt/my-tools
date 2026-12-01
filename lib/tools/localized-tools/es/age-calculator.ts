@@ -2,6 +2,7 @@ import { esAgeCalculatorFaqs } from "@/components/localized-tools/es/age-calcula
 
 export const esAgeCalculator = {
   slug: "calculadora-de-edad",
+  translationKey: "age-calculator",
   title: "Calculadora de edad",
   description: "Utiliza la calculadora de edad gratis para conocer tu edad en años, meses, días, horas, minutos y segundos. Calcula tu edad en cualquier fecha y descubre cuándo será tu próximo cumpleaños.",
   isFree: true,

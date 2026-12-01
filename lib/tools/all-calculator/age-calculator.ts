@@ -1,5 +1,6 @@
 export const ageCalculator = {
   slug: "online-age-calculator-age-calculator-online",
+  translationKey: "age-calculator",
 
   title: "Age Calculator – Calculate Your Exact Age Online Best Tools",
 

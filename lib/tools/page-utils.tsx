@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import type { ComponentType } from "react";
 import type { ToolDefinition } from "./types";
+import { createHreflangLanguages } from "./hreflang";
 
 const BASE_URL = "https://liebess.com";
 
@@ -42,6 +43,7 @@ export function createToolMetadata(
   const description = seo?.metaDescription || tool.description;
 
   const url = createLocalizedUrl(locale, slug);
+  const languages = createHreflangLanguages(tool);
 
   return {
     metadataBase: new URL(BASE_URL),
@@ -51,16 +53,19 @@ export function createToolMetadata(
     authors: [{ name: "Liebess" }],
     publisher: "Liebess",
 
-    alternates: {
-      canonical: url,
-      ...(seo?.hreflang && {
-        languages: seo.hreflang,
-      }),
-    },
+   alternates: {
+  canonical: url,
+  ...(Object.keys(languages).length > 0
+    ? { languages }
+    : seo?.hreflang
+      ? { languages: seo.hreflang }
+      : {}),
+},
 
     robots: {
       index: true,
       follow: true,
+      "max-image-preview": "large",
     },
 
     openGraph: {

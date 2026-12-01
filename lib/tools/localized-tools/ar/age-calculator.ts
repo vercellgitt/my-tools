@@ -3,6 +3,7 @@ import { arabicAgeCalculatorFaqs } from
   "@/components/localized-tools/ar/age-calculator/faq";
 
 export const arabicAgeCalculator = {
+  translationKey: "age-calculator",
   title: "حاسبة العمر",
 
   description:

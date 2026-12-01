@@ -3,6 +3,7 @@ import { deAgeCalculatorFaqs } from "@/components/localized-tools/de/age-calcula
 
 export const deAgeCalculator = {
   slug: "altersrechner",
+  translationKey: "age-calculator",
   title: "Altersrechner",
   description: "Mit dem Altersrechner kannst du dein Alter in Jahren, Monaten, Tagen, Stunden, Minuten und Sekunden berechnen. Finde heraus, wie alt du bist und wann dein nächster Geburtstag ist.",
   isFree: true,

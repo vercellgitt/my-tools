@@ -2,6 +2,7 @@ import { idAgeCalculatorFaqs } from "@/components/localized-tools/id/age-calcula
 
 export const idAgeCalculator = {
   slug: "kalkulator-usia",
+  translationKey: "age-calculator",
   title: "Kalkulator Usia",
   description: "Hitung usia tepat Anda dalam tahun, bulan, hari, dan total waktu berdasarkan tanggal lahir.",
   isFree: true,

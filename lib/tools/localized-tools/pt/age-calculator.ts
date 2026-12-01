@@ -2,6 +2,7 @@ import { ptAgeCalculatorFaqs } from "@/components/localized-tools/pt/age-calcula
 
 export const ptAgeCalculator = {
   slug: "calculadora-de-idade",
+  translationKey: "age-calculator",
   title: "Calculadora de Idade",
   description: "Calcule sua idade exata em anos, meses, dias e tempo total com base na data de nascimento.",
   isFree: true,

@@ -31,8 +31,8 @@ export interface ToolDefinition {
   title: string;
   description: string;
 
-  // প্রতিটি ভাষার নিজস্ব URL Slug
   slug?: string;
+  translationKey?: string;
 
   keywords?: string[];
   receiveSlug?: boolean;

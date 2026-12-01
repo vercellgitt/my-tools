@@ -1,0 +1,467 @@
+/* Estilos principales - Convertidor de Fotos a PDF (Sin Tailwind, Alto Contraste y Accesibilidad 100%) */
+
+.fotos-a-pdf-1 {
+  font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  line-height: 1.6;
+}
+
+.fotos-a-pdf-2 {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.fotos-a-pdf-3 {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 12px;
+  line-height: 1.25;
+}
+
+.fotos-a-pdf-4 {
+  font-size: 1.125rem;
+  color: #334155;
+  margin-bottom: 24px;
+}
+
+.fotos-a-pdf-5 {
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  border: 3px dashed #1d4ed8;
+  border-radius: 20px;
+  padding: 48px 24px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  cursor: pointer;
+}
+
+.fotos-a-pdf-5:hover,
+.fotos-a-pdf-5:focus-within {
+  background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+  border-color: #1e40af;
+}
+
+.fotos-a-pdf-6 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  border-radius: 50%;
+  margin-bottom: 16px;
+  box-shadow: 0 8px 20px rgba(29, 78, 216, 0.25);
+}
+
+.fotos-a-pdf-7 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.fotos-a-pdf-8 {
+  font-size: 0.95rem;
+  color: #1e293b;
+  font-weight: 500;
+  margin-bottom: 22px;
+}
+
+.fotos-a-pdf-9 {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  border: 2px solid transparent;
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  box-shadow: 0 4px 12px rgba(29, 78, 216, 0.3);
+}
+
+.fotos-a-pdf-9:hover {
+  background-color: #1e40af;
+  transform: translateY(-2px);
+}
+
+.fotos-a-pdf-9:focus-visible,
+.fotos-a-pdf-16:focus-visible,
+.fotos-a-pdf-18:focus-visible,
+.fotos-a-pdf-19:focus-visible,
+.fotos-a-pdf-24:focus-visible,
+.fotos-a-pdf-31:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 3px;
+}
+
+.fotos-a-pdf-10 {
+  background-color: #ffffff;
+  padding: 16px 24px;
+  border-radius: 14px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+  border: 1px solid #e2e8f0;
+  font-size: 1.15rem;
+  color: #0f172a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fotos-a-pdf-11 {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.fotos-a-pdf-12 {
+  background-color: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.08);
+  border: 1px solid #cbd5e1;
+  display: flex;
+  flex-direction: column;
+}
+
+.fotos-a-pdf-13 {
+  width: 100%;
+  height: 210px;
+  background-color: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.fotos-a-pdf-13 img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.fotos-a-pdf-14 {
+  padding: 12px 14px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.fotos-a-pdf-15 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #0f172a;
+  word-break: break-word;
+}
+
+.fotos-a-pdf-16-meta {
+  font-size: 0.8rem;
+  color: #475569;
+  margin-top: 4px;
+}
+
+.fotos-a-pdf-17 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px;
+  background-color: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+}
+
+.fotos-a-pdf-16 {
+  border: none;
+  cursor: pointer;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  transition: opacity 0.2s ease;
+}
+
+.fotos-a-pdf-16:hover {
+  opacity: 0.9;
+}
+
+.fotos-a-pdf-btn-del {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+.fotos-a-pdf-btn-up {
+  background-color: #15803d;
+  color: #ffffff;
+}
+
+.fotos-a-pdf-btn-down {
+  background-color: #b45309;
+  color: #ffffff;
+}
+
+.fotos-a-pdf-btn-rot {
+  background-color: #0369a1;
+  color: #ffffff;
+}
+
+.fotos-a-pdf-18-bar {
+  display: flex;
+  margin-top: 32px;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.fotos-a-pdf-18 {
+  background-color: #334155;
+  color: #ffffff;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.fotos-a-pdf-18:hover {
+  background-color: #1e293b;
+}
+
+.fotos-a-pdf-19 {
+  background-color: #059669;
+  color: #ffffff;
+  border: none;
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(5, 150, 105, 0.3);
+}
+
+.fotos-a-pdf-19:hover {
+  background-color: #047857;
+}
+
+.fotos-a-pdf-20 {
+  text-align: center;
+  padding: 48px 20px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  margin-top: 24px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+}
+
+.fotos-a-pdf-21 {
+  width: 68px;
+  height: 68px;
+  border: 7px solid #e2e8f0;
+  border-top: 7px solid #1d4ed8;
+  border-radius: 50%;
+  margin: 0 auto 18px;
+  animation: fotos-a-pdf-spin 0.9s linear infinite;
+}
+
+@keyframes fotos-a-pdf-spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.fotos-a-pdf-22 {
+  text-align: center;
+  background-color: #ffffff;
+  padding: 40px 24px;
+  border-radius: 20px;
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);
+  border: 2px solid #10b981;
+  margin-top: 28px;
+}
+
+.fotos-a-pdf-23 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background-color: #d1fae5;
+  color: #047857;
+  margin-bottom: 16px;
+}
+
+.fotos-a-pdf-24 {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  border: none;
+  padding: 15px 36px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.fotos-a-pdf-24:hover {
+  background-color: #1e40af;
+}
+
+/* Contenido SEO Educativo y Guías */
+.fotos-a-pdf-25 {
+  background-color: #ffffff;
+  padding: 32px 28px;
+  border-radius: 18px;
+  margin-top: 36px;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.fotos-a-pdf-26 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-top: 28px;
+  margin-bottom: 14px;
+  border-left: 5px solid #1d4ed8;
+  padding-left: 14px;
+}
+
+.fotos-a-pdf-27 {
+  font-size: 1.05rem;
+  color: #1e293b;
+  margin-bottom: 16px;
+  line-height: 1.75;
+}
+
+/* Sección de Preguntas Frecuentes (FAQ) */
+.fotos-a-pdf-28 {
+  margin-top: 40px;
+  background-color: #ffffff;
+  padding: 32px 28px;
+  border-radius: 18px;
+  border: 1px solid #e2e8f0;
+}
+
+.fotos-a-pdf-29 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.fotos-a-pdf-30 {
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  overflow: hidden;
+  background-color: #f8fafc;
+}
+
+.fotos-a-pdf-30 h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.fotos-a-pdf-31 {
+  width: 100%;
+  text-align: left;
+  background-color: #ffffff;
+  border: none;
+  padding: 18px 20px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0f172a;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.fotos-a-pdf-31:hover {
+  background-color: #eff6ff;
+  color: #1d4ed8;
+}
+
+.fotos-a-pdf-32 {
+  padding: 18px 20px;
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-size: 1rem;
+  line-height: 1.75;
+  border-top: 1px solid #e2e8f0;
+}
+
+@media (max-width: 768px) {
+  .fotos-a-pdf-3 {
+    font-size: 1.7rem;
+  }
+
+  .fotos-a-pdf-5 {
+    padding: 32px 16px;
+  }
+
+  .fotos-a-pdf-11 {
+    grid-template-columns: 1fr;
+  }
+
+  .fotos-a-pdf-9,
+  .fotos-a-pdf-18,
+  .fotos-a-pdf-19,
+  .fotos-a-pdf-24 {
+    width: 100%;
+  }
+
+  .fotos-a-pdf-18-bar {
+    flex-direction: column;
+  }
+
+  .fotos-a-pdf-25,
+  .fotos-a-pdf-28 {
+    padding: 20px 16px;
+  }
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

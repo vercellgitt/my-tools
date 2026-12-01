@@ -2,6 +2,7 @@ import { hiAgeCalculatorFaqs } from "@/components/localized-tools/hi/age-calcula
 
 export const hiAgeCalculator = {
   slug: "umr-calculator",
+  translationKey: "age-calculator",
   title: "आयु कैलकुलेटर",
   description: "जन्मतिथि से अपनी सटीक आयु वर्ष, महीने, दिन और कुल समय में जानें।",
   isFree: true,

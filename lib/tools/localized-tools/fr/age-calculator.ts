@@ -3,6 +3,7 @@ import { frAgeCalculatorFaqs } from "@/components/localized-tools/fr/age-calcula
 
 export const frAgeCalculator = {
   slug: "calculatrice-age",
+  translationKey: "age-calculator",
   title: "Calculatrice âge",
   description: "Utilisez notre calculatrice âge pour calculer l’âge avec date de naissance en années, mois et jours. Découvrez votre âge exact et votre prochain anniversaire.",
   isFree: true,
