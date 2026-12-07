@@ -2,6 +2,7 @@ import { arImageToPdfFaqs } from "@/components/localized-tools/ar/image-to-pdf/f
 
 export const arImageToPdf = {
   slug: "tahwil-al-suwar-ila-pdf",
+  translationKey: "image-to-pdf",
   title: "تحويل الصوره الى بي دي اف",
   description:
     "أداة مجانية وسريعة لـ تحويل الصوره الى بي دي اف وتحويل الصور الى بي دي اف و تحويل صورة الى pdf مع ترتيب وتدوير الصفحات بسهولة ووضوح.",

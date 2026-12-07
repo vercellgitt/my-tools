@@ -1,0 +1,292 @@
+/* أنماط حاسبة الوزن المثالي - تصميم عربي واضح ومتوافق مع إمكانية الوصول */
+.Ideal-weight-calculator-wrapper {
+  direction: rtl;
+  text-align: right;
+  background-color: #ffffff;
+  color: #0f172a;
+  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 20px 16px 48px;
+  line-height: 1.7;
+}
+
+.Ideal-weight-calculator-header {
+  margin-bottom: 20px;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 14px;
+}
+
+.Ideal-weight-calculator-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #0b132b;
+  margin: 0 0 10px;
+  line-height: 1.35;
+}
+
+.Ideal-weight-calculator-lead {
+  font-size: 1rem;
+  color: #1e293b;
+  margin: 0 0 10px;
+}
+
+.Ideal-weight-calculator-card {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 18px 0 24px;
+}
+
+.Ideal-weight-calculator-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.Ideal-weight-calculator-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.Ideal-weight-calculator-label {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.Ideal-weight-calculator-input,
+.Ideal-weight-calculator-select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  font-size: 1rem;
+  color: #0f172a;
+  background-color: #ffffff;
+  border: 1.5px solid #334155;
+  border-radius: 6px;
+}
+
+.Ideal-weight-calculator-input:focus,
+.Ideal-weight-calculator-select:focus {
+  outline: 3px solid #0f766e;
+  outline-offset: 1px;
+  border-color: #0f766e;
+}
+
+.Ideal-weight-calculator-warning {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #991b1b;
+  margin: 2px 0 0;
+}
+
+.Ideal-weight-calculator-result-box {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  border: 1.5px solid #0f766e;
+}
+
+.Ideal-weight-calculator-result-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.Ideal-weight-calculator-metric {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.Ideal-weight-calculator-metric-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #334155;
+  margin-bottom: 4px;
+}
+
+.Ideal-weight-calculator-metric-value {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0f766e;
+}
+
+.Ideal-weight-calculator-extra-note {
+  font-size: 0.95rem;
+  color: #0f172a;
+  margin: 8px 0 14px;
+  padding: 10px 12px;
+  background-color: #ffffff;
+  border-inline-start: 4px solid #0f766e;
+}
+
+.Ideal-weight-calculator-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.Ideal-weight-calculator-btn-copy {
+  background-color: #0f766e;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.Ideal-weight-calculator-btn-copy:hover {
+  background-color: #115e59;
+}
+
+.Ideal-weight-calculator-btn-reset {
+  background-color: #ffffff;
+  color: #0f172a;
+  border: 1.5px solid #0f172a;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.Ideal-weight-calculator-btn-reset:hover {
+  background-color: #f1f5f9;
+}
+
+.Ideal-weight-calculator-copied-msg {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #0f766e;
+}
+
+.Ideal-weight-calculator-media {
+  margin: 22px 0;
+  text-align: center;
+}
+
+.Ideal-weight-calculator-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.Ideal-weight-calculator-caption {
+  font-size: 0.88rem;
+  color: #334155;
+  margin-top: 6px;
+}
+
+.Ideal-weight-calculator-article h2 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #0b132b;
+  margin: 24px 0 10px;
+}
+
+.Ideal-weight-calculator-article p {
+  font-size: 1rem;
+  color: #1e293b;
+  margin: 0 0 12px;
+}
+
+.Ideal-weight-calculator-faq-section {
+  margin-top: 28px;
+}
+
+.Ideal-weight-calculator-faq-section h2 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #0b132b;
+  margin-bottom: 14px;
+}
+
+.Ideal-weight-calculator-faq-item {
+  border-bottom: 1px solid #cbd5e1;
+  padding: 10px 0;
+}
+
+.Ideal-weight-calculator-faq-h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.Ideal-weight-calculator-faq-btn {
+  width: 100%;
+  text-align: right;
+  background: transparent;
+  border: none;
+  padding: 6px 4px;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #0f172a;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.Ideal-weight-calculator-faq-btn:hover {
+  color: #0f766e;
+}
+
+.Ideal-weight-calculator-faq-answer {
+  margin-top: 8px;
+  padding: 10px 12px;
+  background-color: #f8fafc;
+  border-radius: 6px;
+  font-size: 0.96rem;
+  color: #1e293b;
+}
+
+/* Article Internal & External Links */
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+  font-weight: 700;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

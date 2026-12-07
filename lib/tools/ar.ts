@@ -2,12 +2,28 @@ import type { ToolDefinition } from "./types";
 
 import { arabicAgeCalculator } from "./localized-tools/ar/age-calculator";
 import { arImageToPdf } from "./localized-tools/ar/image-to-pdf";
+import { arPdfToImage } from "./localized-tools/ar/pdf-to-image";
+
+import { arCalculateBodyMass } from "./localized-tools/ar/calculate-body-mass";
+import { arIdealWeightCalculator } from "./localized-tools/ar/idealgewicht-rechner";
+import { arCalorieCalculator } from "./localized-tools/ar/kalorienrechner";
+import { arProteinCarbsFatCalculator } from "./localized-tools/ar/protein-carbs-fat-calculator";
+import { arBodyFatCalculator } from "./localized-tools/ar/body-fat-calculator";
+import { arHealthyDietPlanGenerator } from "./localized-tools/ar/diaetplan-generator";
 
 export const arabicToolsRegistry = {
 
   "age-calculator": arabicAgeCalculator,
   [arImageToPdf.slug]: arImageToPdf,
-  
+  [arPdfToImage.slug]: arPdfToImage,
+   "calculate-body-mass": arCalculateBodyMass,
+  "ideal-weight-calculator": arIdealWeightCalculator,
+  "calorie-calculator": arCalorieCalculator,
+  "protein-carbs-fat-calculator": arProteinCarbsFatCalculator,
+  "body-fat-calculator": arBodyFatCalculator,
+  "healthy-diet-plan-generator": arHealthyDietPlanGenerator,
+
+
 } satisfies Record<string, ToolDefinition>;
 
 export const arabicTools = Object.values(arabicToolsRegistry);

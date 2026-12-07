@@ -1,0 +1,40 @@
+import { deBmiRechnerMannFaqs } from "@/components/localized-tools/de/bmi-rechner-mann/faq";
+
+export const deBmiRechnerMann = {
+  slug: "bmi-rechner-mann",
+  translationKey: "bmi-rechner-mann",
+  title: 'BMI Rechner für Männer – Kostenlos & Schnell',
+  description: 'BMI Rechner für Männer kostenlos: BMI berechnen Mann, BMI Tabelle Männer nach Alter und Richtwerte für Männer schnell online prüfen.',
+  isFree: true,
+  seoConfig: {
+    metaTitle: 'BMI Rechner für Männer – Kostenlos & Schnell | BMI Mann',
+    metaDescription: 'BMI Rechner für Männer kostenlos: BMI berechnen Mann, BMI Tabelle Männer nach Alter und Richtwerte für Männer schnell online prüfen.',
+    keywords: [
+      'bmi rechner mann',
+      'bmi rechner für männer',
+      'mann bmi rechner',
+      'bmi männer',
+      'bmi tabelle mann',
+      'bmi tabelle männer nach alter',
+      'bmi tabelle männer',
+      'bmi rechner mann ab 60',
+      'bmi tabelle mann nach alter',
+      'bmi bei mann',
+      'bmi beim mann',
+      'bmi maenner',
+      'bmi für mann',
+      'mann bmi berechnen',
+      'bmi berechnen mann',
+      'berechnung bmi männer',
+      'berechnen bmi männer',
+      'bmi bei männern berechnen',
+      'bmi berechnen für männer',
+      'bmi für männer berechnen',
+      'bmi mann berechnen',
+      'bmi bei männern'
+    ],
+    h1Title: 'BMI Rechner für Männer: Body-Mass-Index bei Männern online berechnen',
+    faqs: deBmiRechnerMannFaqs,
+  },
+  load: () => import("@/components/localized-tools/de/bmi-rechner-mann"),
+};

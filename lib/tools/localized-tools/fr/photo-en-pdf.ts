@@ -2,6 +2,7 @@ import { frPhotoEnPdfFaqs } from "@/components/localized-tools/fr/photo-en-pdf/f
 
 export const frPhotoEnPdf = {
   slug: "photo-en-pdf-convertir-image-jpg-png-tiff-bmp",
+  translationKey: "image-to-pdf",
   title: "Photo en PDF – Convertir Image JPG, PNG, TIFF, BMP en PDF",
   description:
     "Utilisez photo en pdf pour convertir image en pdf, convertir un jpg en pdf, png, tiff ou bmp facilement en ligne et gratuitement avec tri et rotation.",

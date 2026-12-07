@@ -2,6 +2,7 @@ import { esFotosAPdfFaqs } from "@/components/localized-tools/es/fotos-a-pdf/faq
 
 export const esFotosAPdf = {
   slug: "convertir-imagen-a-pdf",
+  translationKey: "image-to-pdf",
   title: "Convertir Imagen a PDF – Convertidor de Fotos a PDF",
   description:
     "Convierte tus fotos e imágenes JPG, PNG y JPEG a PDF gratis al instante. Ordena, gira y une múltiples imágenes en un solo documento PDF sin perder calidad.",

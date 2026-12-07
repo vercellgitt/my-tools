@@ -2,6 +2,7 @@ import { ptFotoEmPdfFaqs } from "@/components/localized-tools/pt/foto-em-pdf/faq
 
 export const ptFotoEmPdf = {
   slug: "transformando-foto-em-pdf",
+  translationKey: "image-to-pdf",
   title: "Transformando Foto em PDF",
   description:
     "Transformando foto em pdf online grátis. Converta JPG, PNG e imagens para PDF rapidamente no navegador, junte várias fotos e baixe sem marca d'água.",

@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+.kirchensteuer-prozent { --tool-accent: #be185d; --tool-soft: #fdf2f8; color:#172033; font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; max-width:1050px; margin:0 auto; padding:24px 18px 56px; }
+.kirchensteuer-prozent * { box-sizing:border-box; }
+.kirchensteuer-prozent .de-percent-hero { text-align:center; padding:38px 22px 30px; border-radius:26px; background:linear-gradient(135deg,var(--tool-soft),#fff 75%); border:1px solid color-mix(in srgb,var(--tool-accent) 18%,white); }
+.kirchensteuer-prozent .de-percent-eyebrow,.kirchensteuer-prozent .de-percent-kicker { color:var(--tool-accent); font-size:.76rem; font-weight:800; letter-spacing:.09em; }
+.kirchensteuer-prozent h1 { margin:12px auto; max-width:850px; font-size:clamp(2rem,5vw,3.2rem); line-height:1.12; letter-spacing:-.04em; }
+.kirchensteuer-prozent .de-percent-hero p { max-width:720px; margin:0 auto; color:#4b5563; line-height:1.75; font-size:1.05rem; }
+.kirchensteuer-prozent .de-percent-calculator { margin:26px auto; padding:clamp(20px,4vw,34px); background:#fff; border:1px solid #e5e7eb; border-top:5px solid var(--tool-accent); border-radius:22px; box-shadow:0 14px 40px rgba(15,23,42,.07); }
+.kirchensteuer-prozent .de-percent-card-heading { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:22px; }
+.kirchensteuer-prozent h2 { font-size:clamp(1.35rem,3vw,1.8rem); line-height:1.25; margin:8px 0 14px; letter-spacing:-.025em; }
+.kirchensteuer-prozent .de-percent-symbol { display:grid; place-items:center; width:58px; height:58px; border-radius:18px; background:var(--tool-soft); color:var(--tool-accent); font-size:2rem; font-weight:800; }
+.kirchensteuer-prozent .de-percent-input-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(205px,1fr)); gap:16px; }
+.kirchensteuer-prozent label { display:grid; gap:8px; color:#293449; font-size:.92rem; font-weight:700; }
+.kirchensteuer-prozent input { width:100%; min-height:48px; padding:12px 14px; border:1.5px solid #cbd5e1; border-radius:12px; color:#111827; background:#fff; font:inherit; font-weight:500; }
+.kirchensteuer-prozent input:focus-visible,.kirchensteuer-prozent button:focus-visible,.kirchensteuer-prozent a:focus-visible { outline:3px solid color-mix(in srgb,var(--tool-accent) 45%,white); outline-offset:3px; border-color:var(--tool-accent); }
+.kirchensteuer-prozent .de-percent-hint { grid-column:1/-1; margin:0; padding:12px 14px; background:var(--tool-soft); border-radius:10px; color:#475569; line-height:1.55; }
+.kirchensteuer-prozent .de-percent-result { margin-top:22px; padding:20px; border-radius:16px; background:var(--tool-soft); border:1px solid color-mix(in srgb,var(--tool-accent) 22%,white); }
+.kirchensteuer-prozent .de-percent-result h3 { margin:0 0 10px; color:var(--tool-accent); font-size:1.1rem; }
+.kirchensteuer-prozent .de-percent-result ul { margin:0; padding-left:22px; display:grid; gap:8px; font-weight:700; line-height:1.5; overflow-wrap:anywhere; }
+.kirchensteuer-prozent .de-percent-result p { margin:0; line-height:1.6; }
+.kirchensteuer-prozent .de-percent-result small { display:block; margin-top:12px; color:#475569; line-height:1.5; }
+.kirchensteuer-prozent .de-percent-error { color:#b91c1c; font-weight:700; }
+.kirchensteuer-prozent .de-percent-reset { margin-top:16px; padding:11px 16px; border:0; border-radius:10px; background:var(--tool-accent); color:white; font:inherit; font-weight:700; cursor:pointer; }
+.kirchensteuer-prozent .de-percent-reset:hover { filter:brightness(.92); }
+.kirchensteuer-prozent .de-percent-copy { padding:12px 4px; }
+.kirchensteuer-prozent .de-percent-copy h2 { margin-top:28px; }
+.kirchensteuer-prozent .de-percent-copy p,.kirchensteuer-prozent .de-percent-faq-answer p { color:#4b5563; line-height:1.8; margin:0 0 14px; }
+.kirchensteuer-prozent .de-percent-links { display:flex; flex-wrap:wrap; gap:12px; margin:22px 0; }
+.kirchensteuer-prozent .de-percent-links a { color:var(--tool-accent); font-weight:700; text-underline-offset:4px; }
+.kirchensteuer-prozent .de-percent-faq { margin-top:32px; }
+.kirchensteuer-prozent .de-percent-search { max-width:420px; margin:14px 0 18px; }
+.kirchensteuer-prozent .de-percent-faq-item { border-bottom:1px solid #e5e7eb; padding:4px 0; }
+.kirchensteuer-prozent .de-percent-faq-item h3 { margin:0; font-size:1rem; }
+.kirchensteuer-prozent .de-percent-faq-item button { display:flex; align-items:center; justify-content:space-between; gap:18px; width:100%; padding:17px 4px; border:0; background:transparent; color:#1f2937; text-align:left; font:inherit; font-weight:700; cursor:pointer; }
+.kirchensteuer-prozent .de-percent-faq-item button span { flex:0 0 auto; color:var(--tool-accent); font-size:1.5rem; }
+.kirchensteuer-prozent .de-percent-faq-answer { padding:0 4px 14px; }
+@media(max-width:600px) { .kirchensteuer-prozent { padding:14px 12px 40px; } .kirchensteuer-prozent .de-percent-hero { padding:28px 16px; border-radius:18px; } .kirchensteuer-prozent .de-percent-calculator { padding:18px 14px; border-radius:17px; } .kirchensteuer-prozent .de-percent-symbol { width:48px; height:48px; } .kirchensteuer-prozent .de-percent-links { flex-direction:column; } }
+@media(prefers-reduced-motion:reduce) { .kirchensteuer-prozent * { scroll-behavior:auto !important; transition:none !important; animation:none !important; } }

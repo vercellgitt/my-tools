@@ -1,0 +1,410 @@
+/* Calculadora de Masa Muscular - Estilos aislados sin Tailwind */
+.masa-musc-1 {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  color: #111827;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  box-sizing: border-box;
+  line-height: 1.6;
+}
+
+.masa-musc-1 *,
+.masa-musc-1 *::before,
+.masa-musc-1 *::after {
+  box-sizing: border-box;
+}
+
+.masa-musc-2 {
+  font-size: clamp(1.5rem, 3vw, 2.15rem);
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 14px 0;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.masa-musc-3 {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-top: 4px solid #991b1b;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(17, 24, 39, 0.05);
+  margin-bottom: 24px;
+}
+
+.masa-musc-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.masa-musc-5 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.masa-musc-6 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.masa-musc-7 {
+  width: 100%;
+  padding: 11px 14px;
+  font-size: 1rem;
+  color: #111827;
+  background-color: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.masa-musc-7:focus {
+  outline: none;
+  border-color: #991b1b;
+  box-shadow: 0 0 0 3px #fee2e2;
+}
+
+.masa-musc-8 {
+  font-size: 0.82rem;
+  color: #b91c1c;
+  font-weight: 600;
+  min-height: 18px;
+}
+
+.masa-musc-9 {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background-color: #fffbeb;
+  border: 1px solid #fde68a;
+  border-left: 4px solid #d97706;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #78350f;
+}
+
+.masa-musc-10 {
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+  animation: masa-musc-fade 0.25s ease-in-out;
+}
+
+@keyframes masa-musc-fade {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.masa-musc-11 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: linear-gradient(135deg, #fef2f2 0%, #fffbeb 100%);
+  border: 1px solid #fee2e2;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-bottom: 16px;
+}
+
+.masa-musc-12 {
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #450a0a;
+}
+
+.masa-musc-13 {
+  font-size: 2.15rem;
+  font-weight: 800;
+  color: #991b1b;
+  line-height: 1.1;
+}
+
+.masa-musc-14 {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  background-color: #991b1b;
+  color: #ffffff;
+}
+
+.masa-musc-15 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.masa-musc-16 {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+.masa-musc-17 {
+  font-size: 0.82rem;
+  color: #475569;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.masa-musc-18 {
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.masa-musc-19 {
+  width: 100%;
+  height: 14px;
+  background-color: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 12px 0;
+  position: relative;
+}
+
+.masa-musc-20 {
+  height: 100%;
+  background: linear-gradient(90deg, #eab308 0%, #991b1b 100%);
+  border-radius: 999px;
+  transition: width 0.35s ease;
+}
+
+.masa-musc-21 {
+  background-color: #f9fafb;
+  border-left: 4px solid #991b1b;
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  color: #1f2937;
+  margin-bottom: 14px;
+}
+
+.masa-musc-22 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.masa-musc-23 {
+  padding: 9px 16px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 8px;
+  border: 1.5px solid #991b1b;
+  background-color: #991b1b;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.masa-musc-23:hover {
+  background-color: #450a0a;
+}
+
+.masa-musc-24 {
+  padding: 9px 16px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 8px;
+  border: 1.5px solid #cbd5e1;
+  background-color: #ffffff;
+  color: #1f2937;
+  cursor: pointer;
+}
+
+.masa-musc-24:hover {
+  background-color: #f1f5f9;
+}
+
+.masa-musc-25 {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #111827;
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  z-index: 9999;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.masa-musc-26 {
+  margin-top: 24px;
+  color: #1f2937;
+  font-size: 1rem;
+}
+
+.masa-musc-26 p {
+  margin: 0 0 14px 0;
+}
+
+.masa-musc-27 {
+  font-size: 1.38rem;
+  font-weight: 800;
+  color: #111827;
+  margin: 26px 0 12px 0;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #fee2e2;
+}
+
+.masa-musc-28 {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 0.94rem;
+}
+
+.masa-musc-28 th,
+.masa-musc-28 td {
+  border: 1px solid #e2e8f0;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.masa-musc-28 th {
+  background-color: #fef2f2;
+  color: #450a0a;
+  font-weight: 700;
+}
+
+.masa-musc-29 {
+  margin-top: 28px;
+}
+
+.masa-musc-30 {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.masa-musc-31 {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+}
+
+.masa-musc-32 {
+  width: 100%;
+  text-align: left;
+  background-color: #ffffff;
+  border: none;
+  padding: 14px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.masa-musc-32:hover {
+  background-color: #fef2f2;
+}
+
+.masa-musc-33 {
+  padding: 0 16px 14px 16px;
+  font-size: 0.96rem;
+  color: #374151;
+  border-top: 1px solid #f3f4f6;
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}
+
+
+/* Desktop Left & Right Spacing Fix (Mobile Unchanged) */
+@media (min-width: 768px) {
+  .imc-calc-1,
+  .imc-mujer-1,
+  .imc-hombre-1,
+  .imc-ninos-1,
+  .imc-mayor-1,
+  .peso-ideal-1,
+  .tabla-imc-1,
+  .grasa-corp-1,
+  .masa-musc-1,
+  .def-calorico-1 {
+    max-width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+/* Mobile Left & Right 5px Spacing */
+@media (max-width: 767px) {
+  .imc-calc-1,
+  .imc-mujer-1,
+  .imc-hombre-1,
+  .imc-ninos-1,
+  .imc-mayor-1,
+  .peso-ideal-1,
+  .tabla-imc-1,
+  .grasa-corp-1,
+  .masa-musc-1,
+  .def-calorico-1 {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+}

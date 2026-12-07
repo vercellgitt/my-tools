@@ -1,0 +1,347 @@
+.ideal-bb-wrapper {
+  background-color: #ffffff;
+  color: #111827;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 20px 16px 48px;
+}
+
+.ideal-bb-header {
+  border-bottom: 3px solid #c8102e;
+  padding-bottom: 14px;
+  margin-bottom: 22px;
+}
+
+.ideal-bb-title {
+  color: #111827;
+  font-size: 1.85rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0 0 8px;
+}
+
+.ideal-bb-subtitle {
+  color: #374151;
+  font-size: 1rem;
+  margin: 0;
+}
+
+.ideal-bb-panel {
+  background-color: #ffffff;
+  border: 1.5px solid #d1d5db;
+  border-top: 4px solid #c8102e;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.ideal-bb-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 760px) {
+  .ideal-bb-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ideal-bb-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.ideal-bb-label {
+  color: #111827;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.ideal-bb-input,
+.ideal-bb-select {
+  background-color: #ffffff;
+  color: #111827;
+  border: 1.5px solid #6b7280;
+  border-radius: 6px;
+  font-size: 1rem;
+  padding: 10px 12px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ideal-bb-input:focus,
+.ideal-bb-select:focus {
+  outline: 3px solid #c8102e;
+  outline-offset: 1px;
+  border-color: #991b1b;
+}
+
+.ideal-bb-error {
+  color: #991b1b;
+  background-color: #fef2f2;
+  border-left: 3px solid #c8102e;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 6px;
+  padding: 5px 8px;
+  border-radius: 4px;
+}
+
+.ideal-bb-notice {
+  background-color: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-left: 4px solid #111827;
+  color: #1f2937;
+  font-size: 0.9rem;
+  margin-top: 18px;
+  padding: 12px 14px;
+  border-radius: 6px;
+}
+
+.ideal-bb-results {
+  margin-top: 22px;
+  border-top: 2px solid #e5e7eb;
+  padding-top: 20px;
+}
+
+.ideal-bb-results-title {
+  color: #111827;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 14px;
+}
+
+.ideal-bb-outputs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 640px) {
+  .ideal-bb-outputs {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ideal-bb-output-card {
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-left: 4px solid #c8102e;
+  border-radius: 6px;
+  padding: 12px 14px;
+}
+
+.ideal-bb-output-card--full {
+  grid-column: 1 / -1;
+}
+
+.ideal-bb-output-label {
+  color: #4b5563;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.ideal-bb-output-value {
+  color: #111827;
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.ideal-bb-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+  align-items: center;
+}
+
+.ideal-bb-btn-copy {
+  background-color: #c8102e;
+  color: #ffffff;
+  border: 2px solid #c8102e;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 9px 16px;
+  cursor: pointer;
+}
+
+.ideal-bb-btn-copy:hover {
+  background-color: #991b1b;
+  border-color: #991b1b;
+}
+
+.ideal-bb-btn-reset {
+  background-color: #ffffff;
+  color: #111827;
+  border: 2px solid #111827;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 9px 16px;
+  cursor: pointer;
+}
+
+.ideal-bb-btn-reset:hover {
+  background-color: #f3f4f6;
+}
+
+.ideal-bb-btn-copy:focus-visible,
+.ideal-bb-btn-reset:focus-visible,
+.ideal-bb-faq-btn:focus-visible {
+  outline: 3px solid #111827;
+  outline-offset: 2px;
+}
+
+.ideal-bb-toast {
+  background-color: #111827;
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.ideal-bb-article {
+  margin-top: 12px;
+}
+
+.ideal-bb-para {
+  color: #1f2937;
+  font-size: 1rem;
+  margin: 0 0 14px;
+}
+
+.ideal-bb-visual {
+  margin: 22px 0;
+  padding: 14px;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.ideal-bb-svg {
+  width: 100%;
+  max-width: 680px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.ideal-bb-caption {
+  color: #374151;
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+
+.ideal-bb-h2 {
+  color: #111827;
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 26px 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.ideal-bb-links-box {
+  margin: 24px 0;
+  padding: 16px;
+  background-color: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-left: 4px solid #c8102e;
+  border-radius: 6px;
+}
+
+.ideal-bb-faq-section {
+  margin-top: 28px;
+}
+
+.ideal-bb-faq-item {
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  background-color: #ffffff;
+}
+
+.ideal-bb-faq-heading {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.ideal-bb-faq-btn {
+  width: 100%;
+  text-align: left;
+  background-color: #ffffff;
+  color: #111827;
+  border: none;
+  padding: 14px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.ideal-bb-faq-btn:hover {
+  background-color: #fef2f2;
+}
+
+.ideal-bb-faq-answer {
+  padding: 0 16px 16px;
+  color: #1f2937;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 12px;
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

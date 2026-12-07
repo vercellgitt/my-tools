@@ -2,6 +2,7 @@ import { deFotoInPdfFaqs } from "@/components/localized-tools/de/foto-in-pdf/faq
 
 export const deFotoInPdf = {
   slug: "foto-in-pdf-umwandeln-jpg-bilder-fotos-umwandlung-bild-von",
+  translationKey: "image-to-pdf",
   title: "Foto in PDF umwandeln – JPG, Bilder & Fotos in PDF",
   description:
     "Foto in PDF umwandeln, JPG in PDF umwandeln und Bilder oder Fotos sortiert, gedreht und lokal im Browser in ein PDF umwandeln.",

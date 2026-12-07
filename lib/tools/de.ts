@@ -2,11 +2,48 @@ import type { ToolDefinition } from "./types";
 
 import { deAgeCalculator } from "./localized-tools/de/age-calculator";
 import { deFotoInPdf } from "./localized-tools/de/foto-in-pdf";
+import { deProzentrechner } from "./localized-tools/de/prozentrechner";
+import { deProzentwertGrundwertProzentsatz } from "./localized-tools/de/prozentwert-grundwert-prozentsatz";
+import { deDreisatzProzent } from "./localized-tools/de/dreisatz-prozent";
+import { deTaschenrechnerProzentrechnung } from "./localized-tools/de/taschenrechner-prozentrechnung";
+import { deKirchensteuerProzent } from "./localized-tools/de/kirchensteuer-prozent";
+import { deGradProzentUmrechner } from "./localized-tools/de/grad-prozent-umrechner";
+import { deMarktanteilRechner } from "./localized-tools/de/marktanteil-rechner";
+
+import { deBmiRechner } from "./localized-tools/de/bmi-rechner";
+import { deBmiRechnerFrau } from "./localized-tools/de/bmi-rechner-frau";
+import { deBmiRechnerMann } from "./localized-tools/de/bmi-rechner-mann";
+import { deBmiRechnerKinder } from "./localized-tools/de/bmi-rechner-kinder";
+import { deBmiRechnerJugendliche } from "./localized-tools/de/bmi-rechner-jugendliche";
+import { deBmiTabelle } from "./localized-tools/de/bmi-tabelle";
+import { deBmiFormel } from "./localized-tools/de/bmi-formel";
+import { deIdealgewichtRechner } from "./localized-tools/de/idealgewicht-rechner";
+import { deNormalgewichtRechner } from "./localized-tools/de/normalgewicht-rechner";
+import { deUebergewichtRechner } from "./localized-tools/de/uebergewicht-rechner";
+
 
 export const germanToolsRegistry = {
 
   [deAgeCalculator.slug]: deAgeCalculator,
   [deFotoInPdf.slug]: deFotoInPdf,
+  [deProzentrechner.slug]: deProzentrechner,
+  [deProzentwertGrundwertProzentsatz.slug]: deProzentwertGrundwertProzentsatz,
+  [deDreisatzProzent.slug]: deDreisatzProzent,
+  [deTaschenrechnerProzentrechnung.slug]: deTaschenrechnerProzentrechnung,
+  [deKirchensteuerProzent.slug]: deKirchensteuerProzent,
+  [deGradProzentUmrechner.slug]: deGradProzentUmrechner,
+  [deMarktanteilRechner.slug]: deMarktanteilRechner,
+
+   [deBmiRechner.slug]: deBmiRechner,
+  [deBmiRechnerFrau.slug]: deBmiRechnerFrau,
+  [deBmiRechnerMann.slug]: deBmiRechnerMann,
+  [deBmiRechnerKinder.slug]: deBmiRechnerKinder,
+  [deBmiRechnerJugendliche.slug]: deBmiRechnerJugendliche,
+  [deBmiTabelle.slug]: deBmiTabelle,
+  [deBmiFormel.slug]: deBmiFormel,
+  [deIdealgewichtRechner.slug]: deIdealgewichtRechner,
+  [deNormalgewichtRechner.slug]: deNormalgewichtRechner,
+  [deUebergewichtRechner.slug]: deUebergewichtRechner,
 
 } satisfies Record<string, ToolDefinition>;
 

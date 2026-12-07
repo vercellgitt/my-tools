@@ -2,6 +2,7 @@ import { idFotoKePdfFaqs } from "@/components/localized-tools/id/foto-ke-pdf/faq
 
 export const idFotoKePdf = {
   slug: "foto-ke-pdf",
+  translationKey: "image-to-pdf",
   title: "Foto ke PDF",
   description:
     "Alat gratis untuk cara mengubah foto ke PDF online dengan cepat. Gabungkan JPG, PNG, dan scan foto ke PDF tanpa watermark.",
