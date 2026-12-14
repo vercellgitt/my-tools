@@ -10,6 +10,7 @@ import { arCalorieCalculator } from "./localized-tools/ar/kalorienrechner";
 import { arProteinCarbsFatCalculator } from "./localized-tools/ar/protein-carbs-fat-calculator";
 import { arBodyFatCalculator } from "./localized-tools/ar/body-fat-calculator";
 import { arHealthyDietPlanGenerator } from "./localized-tools/ar/diaetplan-generator";
+import { arDaysBetweenDatesCalculator } from "./localized-tools/ar/days-between-dates-calculator";
 
 export const arabicToolsRegistry = {
 
@@ -22,7 +23,7 @@ export const arabicToolsRegistry = {
   "protein-carbs-fat-calculator": arProteinCarbsFatCalculator,
   "body-fat-calculator": arBodyFatCalculator,
   "healthy-diet-plan-generator": arHealthyDietPlanGenerator,
-
+  [arDaysBetweenDatesCalculator.slug]: arDaysBetweenDatesCalculator,
 
 } satisfies Record<string, ToolDefinition>;
 

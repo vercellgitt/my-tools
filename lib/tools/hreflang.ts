@@ -6,9 +6,15 @@ import { germanToolsRegistry } from "./de";
 import { frenchToolsRegistry } from "./fr";
 import { spanishToolsRegistry } from "./es";
 import { arabicToolsRegistry } from "./ar";
-import { hindiToolsRegistry } from "./hi";
 import { indonesianToolsRegistry } from "./id";
 import { portugueseToolsRegistry } from "./pt";
+import { italianToolsRegistry } from "./it";
+import { polishToolsRegistry } from "./pl";
+import { dutchToolsRegistry } from "./nl";
+import { romanianToolsRegistry } from "./ro";
+import { norwegianToolsRegistry } from "./no";
+import { swedishToolsRegistry } from "./sv";
+import { danishToolsRegistry } from "./da";
 
 const BASE_URL = "https://liebess.com";
 
@@ -21,9 +27,15 @@ const registries: Record<
   fr: frenchToolsRegistry,
   es: spanishToolsRegistry,
   ar: arabicToolsRegistry,
-  hi: hindiToolsRegistry,
   id: indonesianToolsRegistry,
   pt: portugueseToolsRegistry,
+  it: italianToolsRegistry,
+  pl: polishToolsRegistry,
+  nl: dutchToolsRegistry,
+  ro: romanianToolsRegistry,
+  no: norwegianToolsRegistry,
+  sv: swedishToolsRegistry,
+  da: danishToolsRegistry,
 };
 
 export function createHreflangLanguages(

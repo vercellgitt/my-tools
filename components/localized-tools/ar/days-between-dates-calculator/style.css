@@ -1,0 +1,455 @@
+.calculate-days-1 {
+  width: 100%;
+  background-color: #ffffff;
+  color: #0f172a;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  line-height: 1.7;
+  padding: 20px 16px;
+}
+
+.calculate-days-2 {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.calculate-days-3 {
+  font-size: 28px;
+  line-height: 1.35;
+  font-weight: 700;
+  color: #064e3b;
+  margin: 0 0 18px 0;
+}
+
+.calculate-days-4 {
+  background-color: #ffffff;
+  border: 2px solid #0f766e;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 0 0 24px 0;
+}
+
+.calculate-days-5 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.calculate-days-6 {
+  display: flex;
+  flex-direction: column;
+}
+
+.calculate-days-7 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.calculate-days-8 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+  cursor: pointer;
+}
+
+.calculate-days-9 {
+  background-color: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #0f766e;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.calculate-days-9:hover,
+.calculate-days-9:focus-visible {
+  background-color: #0f766e;
+  color: #ffffff;
+  outline: 2px solid #064e3b;
+  outline-offset: 1px;
+}
+
+.calculate-days-10 {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 15px;
+  color: #0f172a;
+  background-color: #ffffff;
+  border: 1.5px solid #64748b;
+  border-radius: 8px;
+}
+
+.calculate-days-10:focus,
+.calculate-days-10:focus-visible {
+  border-color: #0f766e;
+  outline: 2px solid #0f766e;
+  outline-offset: 1px;
+}
+
+.calculate-days-11 {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #991b1b;
+}
+
+.calculate-days-12 {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+}
+
+.calculate-days-13 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.calculate-days-14 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.calculate-days-15 {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+  cursor: pointer;
+}
+
+.calculate-days-16 {
+  width: 18px;
+  height: 18px;
+  accent-color: #0f766e;
+  cursor: pointer;
+}
+
+.calculate-days-17 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.calculate-days-18 {
+  padding: 7px 10px;
+  font-size: 14px;
+  color: #0f172a;
+  background-color: #ffffff;
+  border: 1.5px solid #64748b;
+  border-radius: 6px;
+}
+
+.calculate-days-19 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.calculate-days-20 {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid #94a3b8;
+  background-color: #ffffff;
+  color: #0f172a;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.calculate-days-21 {
+  padding: 12px 14px;
+  border-radius: 8px;
+  background-color: #ecfdf5;
+  border: 1px solid #0f766e;
+  color: #064e3b;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.calculate-days-22 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.calculate-days-23 {
+  border: 1.5px solid #0f766e;
+  border-radius: 10px;
+  padding: 14px;
+  background-color: #f0fdfa;
+}
+
+.calculate-days-24 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #115e59;
+  margin-bottom: 4px;
+}
+
+.calculate-days-25 {
+  font-size: 21px;
+  font-weight: 700;
+  color: #064e3b;
+}
+
+.calculate-days-26 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.calculate-days-27 {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 14px;
+  background-color: #ffffff;
+}
+
+.calculate-days-28 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #064e3b;
+  margin: 0 0 8px 0;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.calculate-days-29 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  padding: 5px 0;
+  border-bottom: 1px dashed #e2e8f0;
+}
+
+.calculate-days-29:last-child {
+  border-bottom: none;
+}
+
+.calculate-days-30 {
+  color: #334155;
+}
+
+.calculate-days-31 {
+  color: #0f172a;
+  font-weight: 700;
+  text-align: left;
+}
+
+.calculate-days-32 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.calculate-days-33 {
+  background-color: #0f766e;
+  color: #ffffff;
+  border: 1.5px solid #0f766e;
+  border-radius: 8px;
+  padding: 9px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.calculate-days-33:hover,
+.calculate-days-33:focus-visible {
+  background-color: #065f46;
+  outline: 2px solid #064e3b;
+  outline-offset: 2px;
+}
+
+.calculate-days-34 {
+  background-color: #ffffff;
+  color: #0f172a;
+  border: 1.5px solid #475569;
+  border-radius: 8px;
+  padding: 9px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.calculate-days-34:hover,
+.calculate-days-34:focus-visible {
+  background-color: #f1f5f9;
+  outline: 2px solid #0f172a;
+  outline-offset: 2px;
+}
+
+.calculate-days-35 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #065f46;
+}
+
+.calculate-days-36 {
+  font-size: 16px;
+  color: #0f172a;
+  margin: 0 0 14px 0;
+}
+
+.calculate-days-37 {
+  margin: 20px 0 24px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 16px;
+  background-color: #f8fafc;
+}
+
+.calculate-days-38 {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.calculate-days-39 {
+  font-size: 22px;
+  line-height: 1.4;
+  font-weight: 700;
+  color: #064e3b;
+  margin: 24px 0 10px 0;
+}
+
+.calculate-days-40 {
+  margin-top: 28px;
+}
+
+.calculate-days-41 {
+  font-size: 24px;
+  line-height: 1.4;
+  font-weight: 700;
+  color: #064e3b;
+  margin: 0 0 14px 0;
+}
+
+.calculate-days-42 {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.calculate-days-43 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.calculate-days-44 {
+  width: 100%;
+  text-align: right;
+  background-color: #f8fafc;
+  color: #0f172a;
+  border: none;
+  padding: 14px 16px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.calculate-days-44:hover,
+.calculate-days-44:focus-visible {
+  background-color: #ecfdf5;
+  color: #064e3b;
+  outline: 2px solid #0f766e;
+  outline-offset: -2px;
+}
+
+.calculate-days-45 {
+  padding: 14px 16px;
+  font-size: 15px;
+  line-height: 1.75;
+  color: #1e293b;
+  background-color: #ffffff;
+  border-top: 1px solid #e2e8f0;
+}
+
+@media (max-width: 768px) {
+  .calculate-days-5,
+  .calculate-days-22,
+  .calculate-days-26 {
+    grid-template-columns: 1fr;
+  }
+
+  .calculate-days-3 {
+    font-size: 23px;
+  }
+
+  .calculate-days-4 {
+    padding: 16px;
+  }
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

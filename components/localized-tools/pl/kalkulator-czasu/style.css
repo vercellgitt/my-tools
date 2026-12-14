@@ -1,0 +1,376 @@
+/* Polish UI Theme: Crisp White (#ffffff), Polish Crimson (#dc143c), Slate (#0f172a) - High Contrast & WCAG AAA */
+.kalkulator-czasu-1 {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2.5rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #0f172a;
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+.kalkulator-czasu-2 {
+  font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.25;
+  margin: 0 0 1.25rem 0;
+  padding-bottom: 0.75rem;
+  border-bottom: 3px solid #dc143c;
+}
+
+.kalkulator-czasu-3 {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-top: 4px solid #dc143c;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  margin-bottom: 2rem;
+}
+
+.kalkulator-czasu-4 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.75rem;
+}
+
+.kalkulator-czasu-5 {
+  padding: 0.55rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #1e293b;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.kalkulator-czasu-5:hover {
+  border-color: #dc143c;
+  color: #dc143c;
+}
+
+.kalkulator-czasu-5[aria-pressed="true"],
+.kalkulator-czasu-5-active {
+  background: #dc143c;
+  color: #ffffff;
+  border-color: #dc143c;
+}
+
+.kalkulator-czasu-6 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.kalkulator-czasu-7 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.kalkulator-czasu-8 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.kalkulator-czasu-9 {
+  padding: 0.65rem 0.85rem;
+  font-size: 1rem;
+  border: 1.5px solid #94a3b8;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #0f172a;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.kalkulator-czasu-9:focus {
+  outline: 3px solid rgba(220, 20, 60, 0.25);
+  border-color: #dc143c;
+}
+
+.kalkulator-czasu-10 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.kalkulator-czasu-11 {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1e293b;
+  cursor: pointer;
+}
+
+.kalkulator-czasu-12 {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: #dc143c;
+}
+
+.kalkulator-czasu-13 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.kalkulator-czasu-14 {
+  padding: 0.65rem 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  border-radius: 8px;
+  border: none;
+  background: #dc143c;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.kalkulator-czasu-14:hover {
+  background: #b91c1c;
+}
+
+.kalkulator-czasu-15 {
+  padding: 0.65rem 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  border-radius: 8px;
+  border: 1.5px solid #cbd5e1;
+  background: #f8fafc;
+  color: #0f172a;
+  cursor: pointer;
+}
+
+.kalkulator-czasu-15:hover {
+  background: #e2e8f0;
+}
+
+.kalkulator-czasu-16 {
+  margin-top: 1.5rem;
+  background: #fff1f2;
+  border: 1.5px solid #fecdd3;
+  border-left: 5px solid #dc143c;
+  border-radius: 10px;
+  padding: 1.25rem;
+}
+
+.kalkulator-czasu-17 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.85rem;
+}
+
+.kalkulator-czasu-18 {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0.85rem;
+}
+
+.kalkulator-czasu-19 {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #475569;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.kalkulator-czasu-20 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.kalkulator-czasu-21 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #dc143c;
+}
+
+.kalkulator-czasu-22 {
+  margin: 1.5rem 0;
+  color: #1e293b;
+  font-size: 1.03rem;
+}
+
+.kalkulator-czasu-23 {
+  margin: 0 0 1rem 0;
+}
+
+.kalkulator-czasu-24 {
+  margin: 1.75rem 0;
+  padding: 1rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.kalkulator-czasu-25 {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 1.85rem 0 0.85rem 0;
+  padding-left: 0.75rem;
+  border-left: 4px solid #dc143c;
+}
+
+.kalkulator-czasu-26 {
+  margin-top: 2rem;
+  border-top: 2px solid #e2e8f0;
+  padding-top: 1.5rem;
+}
+
+.kalkulator-czasu-27 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 1rem 0;
+}
+
+.kalkulator-czasu-28 {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.kalkulator-czasu-29 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.kalkulator-czasu-30 {
+  width: 100%;
+  text-align: left;
+  padding: 1rem 1.15rem;
+  background: #f8fafc;
+  border: none;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #0f172a;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.kalkulator-czasu-30:hover {
+  background: #fff1f2;
+  color: #dc143c;
+}
+
+.kalkulator-czasu-31 {
+  padding: 1rem 1.15rem;
+  background: #ffffff;
+  color: #1e293b;
+  border-top: 1px solid #e2e8f0;
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.kalkulator-czasu-32 {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  font-size: 0.92rem;
+}
+
+.kalkulator-czasu-32 th,
+.kalkulator-czasu-32 td {
+  border: 1px solid #cbd5e1;
+  padding: 0.55rem 0.7rem;
+  text-align: left;
+}
+
+.kalkulator-czasu-32 th {
+  background: #f1f5f9;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.kalkulator-czasu-33 {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: clamp(2.1rem, 6vw, 3.6rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-align: center;
+  padding: 1.25rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.kalkulator-czasu-theme-light {
+  background: #f8fafc;
+  color: #0f172a;
+  border: 2px solid #cbd5e1;
+}
+
+.kalkulator-czasu-theme-dark {
+  background: #0f172a;
+  color: #ffffff;
+  border: 2px solid #334155;
+}
+
+.kalkulator-czasu-theme-led {
+  background: #090d16;
+  color: #ff2a55;
+  border: 2px solid #dc143c;
+  text-shadow: 0 0 12px rgba(255, 42, 85, 0.55);
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

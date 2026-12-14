@@ -1,0 +1,513 @@
+.calculateur-temps-1 {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 20px 16px 48px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  color: #0f172a;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.65;
+}
+
+.calculateur-temps-2 {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.calculateur-temps-3 {
+  margin: 0 0 24px 0;
+  padding: 20px 24px;
+  background-color: #ffffff;
+  border: 2px solid #002654;
+  border-top: 5px solid #002654;
+  border-radius: 8px;
+}
+
+.calculateur-temps-4 {
+  margin: 0;
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: #002654;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.calculateur-temps-5 {
+  margin-top: 20px;
+}
+
+.calculateur-temps-6 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #cbd5e1;
+  padding-bottom: 12px;
+}
+
+.calculateur-temps-7 {
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #002654;
+  background-color: #f1f5f9;
+  border: 2px solid #002654;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.calculateur-temps-7:hover {
+  background-color: #e2e8f0;
+}
+
+.calculateur-temps-7:focus-visible {
+  outline: 3px solid #ce1126;
+  outline-offset: 2px;
+}
+
+.calculateur-temps-8 {
+  background-color: #002654;
+  color: #ffffff;
+  border-color: #002654;
+}
+
+.calculateur-temps-8:hover {
+  background-color: #001b3d;
+}
+
+.calculateur-temps-9 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.calculateur-temps-10 {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-right: 4px;
+}
+
+.calculateur-temps-11 {
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #002654;
+  background-color: #ffffff;
+  border: 1.5px solid #002654;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.calculateur-temps-11:hover {
+  background-color: #002654;
+  color: #ffffff;
+}
+
+.calculateur-temps-11:focus-visible {
+  outline: 3px solid #ce1126;
+  outline-offset: 2px;
+}
+
+.calculateur-temps-12 {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.calculateur-temps-13 {
+  display: grid;
+  grid-template-columns: 96px 1fr 1fr auto;
+  gap: 12px;
+  align-items: start;
+  padding: 14px;
+  background-color: #f8fafc;
+  border: 1.5px solid #94a3b8;
+  border-left: 4px solid #002654;
+  border-radius: 6px;
+}
+
+.calculateur-temps-14 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.calculateur-temps-15 {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #002654;
+}
+
+.calculateur-temps-16 {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  color: #0f172a;
+  background-color: #ffffff;
+  border: 1.5px solid #475569;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.calculateur-temps-16:focus {
+  outline: none;
+  border-color: #002654;
+  box-shadow: 0 0 0 3px rgba(0, 38, 84, 0.2);
+}
+
+.calculateur-temps-17 {
+  margin: 4px 0 0 0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #b91c1c;
+}
+
+.calculateur-temps-18 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+
+.calculateur-temps-19 {
+  padding: 10px 16px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #002654;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.calculateur-temps-19:hover {
+  background-color: #001b3d;
+}
+
+.calculateur-temps-19:focus-visible {
+  outline: 3px solid #ce1126;
+  outline-offset: 2px;
+}
+
+.calculateur-temps-20 {
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #991b1b;
+  background-color: #ffffff;
+  border: 1.5px solid #ce1126;
+  border-radius: 6px;
+  cursor: pointer;
+  align-self: center;
+}
+
+.calculateur-temps-20:hover {
+  background-color: #ce1126;
+  color: #ffffff;
+}
+
+.calculateur-temps-21 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.calculateur-temps-22 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.calculateur-temps-23 {
+  width: 18px;
+  height: 18px;
+  accent-color: #002654;
+  cursor: pointer;
+}
+
+.calculateur-temps-24 {
+  margin-top: 24px;
+  padding: 20px;
+  background-color: #f8fafc;
+  border: 2px solid #002654;
+  border-left: 6px solid #ce1126;
+  border-radius: 8px;
+}
+
+.calculateur-temps-25 {
+  margin: 0 0 12px 0;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #002654;
+}
+
+.calculateur-temps-26 {
+  margin: 0 0 16px 0;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #ce1126;
+}
+
+.calculateur-temps-27 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.calculateur-temps-28 {
+  padding: 12px 14px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.calculateur-temps-29 {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #334155;
+  margin-bottom: 4px;
+}
+
+.calculateur-temps-30 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #002654;
+}
+
+.calculateur-temps-31 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.calculateur-temps-32 {
+  padding: 9px 15px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #002654;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.calculateur-temps-32:hover {
+  background-color: #001b3d;
+}
+
+.calculateur-temps-33 {
+  padding: 9px 15px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #ce1126;
+  background-color: #ffffff;
+  border: 1.5px solid #ce1126;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.calculateur-temps-33:hover {
+  background-color: #ce1126;
+  color: #ffffff;
+}
+
+.calculateur-temps-34 {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #002654;
+}
+
+.calculateur-temps-35 {
+  margin-top: 24px;
+  padding: 14px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.calculateur-temps-36 {
+  margin: 0 0 10px 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #002654;
+}
+
+.calculateur-temps-37 {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.calculateur-temps-38 {
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  color: #1e293b;
+}
+
+.calculateur-temps-39 {
+  margin-top: 28px;
+}
+
+.calculateur-temps-40 {
+  margin: 0 0 14px 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.calculateur-temps-41 {
+  margin: 28px 0;
+  padding: 16px;
+  background-color: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.calculateur-temps-42 {
+  max-width: 100%;
+  width: 680px;
+  height: auto;
+  border-radius: 6px;
+  border: 1px solid #94a3b8;
+}
+
+.calculateur-temps-43 {
+  margin: 8px 0 0 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.calculateur-temps-44 {
+  margin: 32px 0 12px 0;
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #002654;
+  border-bottom: 2px solid #002654;
+  padding-bottom: 6px;
+}
+
+.calculateur-temps-45 {
+  margin: 0 0 14px 0;
+  font-size: 1rem;
+  color: #1e293b;
+}
+
+.calculateur-temps-46 {
+  margin-top: 36px;
+}
+
+.calculateur-temps-47 {
+  margin: 0 0 16px 0;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #002654;
+}
+
+.calculateur-temps-48 {
+  margin-bottom: 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.calculateur-temps-49 {
+  margin: 0;
+}
+
+.calculateur-temps-50 {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background-color: #f8fafc;
+  color: #002654;
+  border: none;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.calculateur-temps-50:hover {
+  background-color: #e2e8f0;
+}
+
+.calculateur-temps-50:focus-visible {
+  outline: 3px solid #ce1126;
+  outline-offset: -3px;
+}
+
+.calculateur-temps-51 {
+  padding: 16px;
+  background-color: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  font-size: 0.98rem;
+  color: #1e293b;
+  line-height: 1.7;
+}
+
+@media (max-width: 720px) {
+  .calculateur-temps-13,
+  .calculateur-temps-21 {
+    grid-template-columns: 1fr;
+  }
+
+  .calculateur-temps-4 {
+    font-size: 1.45rem;
+  }
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

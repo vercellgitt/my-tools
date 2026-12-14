@@ -18,7 +18,7 @@ export const spanishToolsRegistry = {
   [esAgeCalculator.slug]: esAgeCalculator,
   [esFotosAPdf.slug]: esFotosAPdf,
 
-    [esBmiCalculator.slug]: esBmiCalculator,
+  [esBmiCalculator.slug]: esBmiCalculator,
   [esBmiWomen.slug]: esBmiWomen,
   [esBmiMen.slug]: esBmiMen,
   [esBmiChildren.slug]: esBmiChildren,
@@ -28,6 +28,7 @@ export const spanishToolsRegistry = {
   [esBodyFat.slug]: esBodyFat,
   [esMuscleMass.slug]: esMuscleMass,
   [esCalorieDeficit.slug]: esCalorieDeficit,
+
 } satisfies Record<string, ToolDefinition>;
 
 export const spanishTools = Object.values(spanishToolsRegistry);

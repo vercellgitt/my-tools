@@ -1,0 +1,205 @@
+/* Kalorieberegner Styles - Danish UI & High Contrast */
+
+.kalorieberegner-1 {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 20px 16px 48px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #111827;
+  background-color: #ffffff;
+}
+
+.kalorieberegner-2 {
+  font-size: 2rem;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 18px 0;
+  letter-spacing: -0.015em;
+}
+
+.kalorieberegner-3 {
+  background-color: #f9fafb;
+  border: 2px solid #c8102e;
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 24px;
+}
+
+.kalorieberegner-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+}
+
+.kalorieberegner-5 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.kalorieberegner-6 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.kalorieberegner-7,
+.kalorieberegner-8 {
+  height: 42px;
+  padding: 6px 10px;
+  font-size: 1rem;
+  color: #111827;
+  background-color: #ffffff;
+  border: 1.5px solid #4b5563;
+  border-radius: 8px;
+}
+
+.kalorieberegner-7:focus,
+.kalorieberegner-8:focus,
+.kalorieberegner-15:focus {
+  outline: 3px solid #c8102e;
+  outline-offset: 2px;
+  border-color: #c8102e;
+}
+
+.kalorieberegner-9 {
+  padding: 14px 16px;
+  border-radius: 8px;
+  background-color: #fef2f2;
+  border: 1.5px solid #b91c1c;
+  color: #7f1d1d;
+  font-weight: 600;
+  font-size: 0.98rem;
+  margin-top: 16px;
+}
+
+.kalorieberegner-10 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.kalorieberegner-11 {
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-left: 5px solid #c8102e;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.kalorieberegner-12 {
+  font-size: 0.85rem;
+  color: #374151;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.kalorieberegner-13 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.kalorieberegner-14 {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #1f2937;
+  margin: 0 0 14px 0;
+}
+
+.kalorieberegner-15 {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 12px 4px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #111827;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.kalorieberegner-16 {
+  font-size: 1.45rem;
+  line-height: 1.35;
+  font-weight: 700;
+  color: #111827;
+  margin: 28px 0 10px 0;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #c8102e;
+}
+
+.kalorieberegner-17 {
+  margin: 22px 0;
+  padding: 16px;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.kalorieberegner-18 {
+  margin-top: 32px;
+}
+
+.kalorieberegner-19 {
+  border-bottom: 1px solid #d1d5db;
+  padding: 6px 0;
+}
+
+.kalorieberegner-20 {
+  padding: 6px 4px 14px 4px;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: #1f2937;
+}
+
+.kalorieberegner-21 {
+  font-size: 1.05rem;
+  line-height: 1.25;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

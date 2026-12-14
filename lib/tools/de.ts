@@ -20,6 +20,9 @@ import { deBmiFormel } from "./localized-tools/de/bmi-formel";
 import { deIdealgewichtRechner } from "./localized-tools/de/idealgewicht-rechner";
 import { deNormalgewichtRechner } from "./localized-tools/de/normalgewicht-rechner";
 import { deUebergewichtRechner } from "./localized-tools/de/uebergewicht-rechner";
+import { deDatumsrechner } from "./localized-tools/de/datumsrechner";
+import { deZeitrechner } from "./localized-tools/de/zeitrechner";
+import { deZeitspannenrechner } from "./localized-tools/de/zeitspannenrechner";
 
 
 export const germanToolsRegistry = {
@@ -44,6 +47,9 @@ export const germanToolsRegistry = {
   [deIdealgewichtRechner.slug]: deIdealgewichtRechner,
   [deNormalgewichtRechner.slug]: deNormalgewichtRechner,
   [deUebergewichtRechner.slug]: deUebergewichtRechner,
+  [deDatumsrechner.slug]: deDatumsrechner,
+  [deZeitrechner.slug]: deZeitrechner,
+  [deZeitspannenrechner.slug]: deZeitspannenrechner,
 
 } satisfies Record<string, ToolDefinition>;
 

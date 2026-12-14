@@ -13,6 +13,45 @@ import { frCalculateurPoidsIdeal } from "./localized-tools/fr/calculateur-poids-
 import { frTableauImcNormes } from "./localized-tools/fr/tableau-imc-normes";
 import { frFormuleCalculImc } from "./localized-tools/fr/formule-calcul-imc";
 
+import { frHorairePriere } from "./localized-tools/fr/prayer-time/horaire-priere";
+import { frHorairePriereTunis } from "./localized-tools/fr/prayer-time/horaire-priere-tunis";
+import { frHorairePriereAlger } from "./localized-tools/fr/prayer-time/horaire-priere-alger";
+import { frHorairePriereMarrakech } from "./localized-tools/fr/prayer-time/horaire-priere-marrakech";
+import { frHorairePriereTanger } from "./localized-tools/fr/prayer-time/horaire-priere-tanger";
+import { frHorairePriereCasablanca } from "./localized-tools/fr/prayer-time/horaire-priere-casablanca";
+import { frHorairePriereLyon } from "./localized-tools/fr/prayer-time/horaire-priere-lyon";
+import { frHorairePriereMarseille } from "./localized-tools/fr/prayer-time/horaire-priere-marseille";
+import { frHorairePriereToulouse } from "./localized-tools/fr/prayer-time/horaire-priere-toulouse";
+import { frHorairePriereFes } from "./localized-tools/fr/prayer-time/horaire-priere-fes";
+import { frHorairePriereAgadir } from "./localized-tools/fr/prayer-time/horaire-priere-agadir";
+import { frHorairePriereLille } from "./localized-tools/fr/prayer-time/horaire-priere-lille";
+import { frHorairePriereMontreal } from "./localized-tools/fr/prayer-time/horaire-priere-montreal";
+import { frHorairePriereBruxelles } from "./localized-tools/fr/prayer-time/horaire-priere-bruxelles";
+import { frHorairePriereStrasbourg } from "./localized-tools/fr/prayer-time/horaire-priere-strasbourg";
+import { frHorairePriereNice } from "./localized-tools/fr/prayer-time/horaire-priere-nice";
+import { frHorairePriereRabat } from "./localized-tools/fr/prayer-time/horaire-priere-rabat";
+import { frHorairePriereMosqueeParis } from "./localized-tools/fr/prayer-time/horaire-priere-mosquee-paris";
+import { frHorairePriereMohammedia } from "./localized-tools/fr/prayer-time/horaire-priere-mohammedia";
+import { frHorairePriereMontpellier } from "./localized-tools/fr/prayer-time/horaire-priere-montpellier";
+import { frHorairePriereTemara } from "./localized-tools/fr/prayer-time/horaire-priere-temara";
+import { frHorairePriereTiziOuzou } from "./localized-tools/fr/prayer-time/horaire-priere-tizi-ouzou";
+import { frHorairePriereElJadida } from "./localized-tools/fr/prayer-time/horaire-priere-el-jadida";
+import { frHorairePriereSaintEtienne } from "./localized-tools/fr/prayer-time/horaire-priere-saint-etienne";
+import { frHorairePriereReims } from "./localized-tools/fr/prayer-time/horaire-priere-reims";
+import { frHorairePriereGrenoble } from "./localized-tools/fr/prayer-time/horaire-priere-grenoble";
+import { frHorairePriereRoubaix } from "./localized-tools/fr/prayer-time/horaire-priere-roubaix";
+import { frPriereDuJour } from "./localized-tools/fr/prayer-time/priere-du-jour";
+import { frHorairePriereGeneve } from "./localized-tools/fr/prayer-time/horaire-priere-geneve";
+import { frHorairePriereMarseille13015 } from "./localized-tools/fr/prayer-time/horaire-priere-marseille-13015";
+import { frHorairePriereArgenteuil } from "./localized-tools/fr/prayer-time/horaire-priere-argenteuil";
+import { frHorairePriereSale } from "./localized-tools/fr/prayer-time/horaire-priere-sale";
+import { frHorairePriereNimes } from "./localized-tools/fr/prayer-time/horaire-priere-nimes";
+import { frCalculDeTempsDeTravail } from "./localized-tools/fr/calcul-de-temps-de-travail";
+import { frCalculateurTemps } from "./localized-tools/fr/calculateur-temps";
+import { frNombreDeJourEntreDeuxDates } from "./localized-tools/fr/nombre-de-jour-entre-deux-dates";
+import { frCalculerLesJoursOuvrables } from "./localized-tools/fr/calculer-les-jours-ouvrables";
+import { frNumeroDeSemaineCalendrier } from "./localized-tools/fr/numéro-de-semaine-calendrier";
+
 const frenchToolList = [
   frAgeCalculator,
   frPhotoEnPdf,
@@ -25,6 +64,48 @@ const frenchToolList = [
   frCalculateurPoidsIdeal,
   frTableauImcNormes,
   frFormuleCalculImc,
+
+  // Prayer Time Tools
+  frHorairePriere,
+  frHorairePriereTunis,
+  frHorairePriereAlger,
+  frHorairePriereMarrakech,
+  frHorairePriereTanger,
+  frHorairePriereCasablanca,
+  frHorairePriereLyon,
+  frHorairePriereMarseille,
+  frHorairePriereToulouse,
+  frHorairePriereFes,
+  frHorairePriereAgadir,
+  frHorairePriereLille,
+  frHorairePriereMontreal,
+  frHorairePriereBruxelles,
+  frHorairePriereStrasbourg,
+  frHorairePriereNice,
+  frHorairePriereRabat,
+  frHorairePriereMosqueeParis,
+  frHorairePriereMohammedia,
+  frHorairePriereMontpellier,
+  frHorairePriereTemara,
+  frHorairePriereTiziOuzou,
+  frHorairePriereElJadida,
+  frHorairePriereSaintEtienne,
+  frHorairePriereReims,
+  frHorairePriereGrenoble,
+  frHorairePriereRoubaix,
+  frPriereDuJour,
+  frHorairePriereGeneve,
+  frHorairePriereMarseille13015,
+  frHorairePriereArgenteuil,
+  frHorairePriereSale,
+  frHorairePriereNimes,
+
+  frCalculDeTempsDeTravail,
+  frCalculateurTemps, 
+  frNombreDeJourEntreDeuxDates,
+  frCalculerLesJoursOuvrables,
+  frNumeroDeSemaineCalendrier,
+  
 ] satisfies ToolDefinition[];
 
 export const frenchToolsRegistry = Object.fromEntries(

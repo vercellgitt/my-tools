@@ -1,0 +1,262 @@
+.Datumsrechner-1 {
+  width: 100%;
+  background-color: #ffffff;
+  color: #111111;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.65;
+  box-sizing: border-box;
+}
+
+.Datumsrechner-1 *,
+.Datumsrechner-1 *::before,
+.Datumsrechner-1 *::after {
+  box-sizing: border-box;
+}
+
+.Datumsrechner-2 {
+  width: 100%;
+  padding: 20px 16px;
+  border-top: 4px solid #000000;
+  border-bottom: 4px solid #ffce00;
+  background-color: #ffffff;
+}
+
+.Datumsrechner-3 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+  border-bottom: 2px solid #dd0000;
+  padding-bottom: 12px;
+}
+
+.Datumsrechner-4 {
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  background-color: #ffffff;
+  color: #111111;
+  border: 2px solid #111111;
+  cursor: pointer;
+}
+
+.Datumsrechner-4[aria-pressed="true"] {
+  background-color: #000000;
+  color: #ffce00;
+  border-color: #000000;
+}
+
+.Datumsrechner-5 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.Datumsrechner-6 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.Datumsrechner-7 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #111111;
+}
+
+.Datumsrechner-8 {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  color: #111111;
+  background-color: #ffffff;
+  border: 2px solid #333333;
+}
+
+.Datumsrechner-8:focus {
+  outline: 3px solid #dd0000;
+  outline-offset: 1px;
+}
+
+.Datumsrechner-9 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #b90000;
+  min-height: 20px;
+}
+
+.Datumsrechner-10 {
+  margin-top: 18px;
+  padding: 18px;
+  background-color: #ffffff;
+  border-left: 5px solid #dd0000;
+  border-top: 1px solid #cccccc;
+  border-right: 1px solid #cccccc;
+  border-bottom: 1px solid #cccccc;
+}
+
+.Datumsrechner-11 {
+  margin: 0 0 12px 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #000000;
+}
+
+.Datumsrechner-12 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.Datumsrechner-13 {
+  padding: 12px;
+  border: 1px solid #222222;
+  border-top: 4px solid #ffce00;
+  background-color: #ffffff;
+}
+
+.Datumsrechner-14 {
+  display: block;
+  font-size: 0.82rem;
+  color: #444444;
+  margin-bottom: 4px;
+}
+
+.Datumsrechner-15 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #000000;
+}
+
+.Datumsrechner-16 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.Datumsrechner-17 {
+  padding: 9px 14px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  background-color: #dd0000;
+  color: #ffffff;
+  border: 2px solid #dd0000;
+  cursor: pointer;
+}
+
+.Datumsrechner-17:hover {
+  background-color: #000000;
+  color: #ffce00;
+  border-color: #000000;
+}
+
+.Datumsrechner-18 {
+  width: 100%;
+  margin: 18px 0;
+  padding: 16px;
+  border: 1px solid #dddddd;
+  background-color: #ffffff;
+}
+
+.Datumsrechner-19 {
+  margin: 24px 0 10px 0;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #000000;
+  border-bottom: 2px solid #ffce00;
+  padding-bottom: 4px;
+}
+
+.Datumsrechner-20 {
+  margin: 0 0 12px 0;
+  font-size: 1rem;
+  color: #1a1a1a;
+}
+
+.Datumsrechner-21 {
+  margin-top: 28px;
+}
+
+.Datumsrechner-22 {
+  margin: 20px 0 6px 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #000000;
+}
+
+.Datumsrechner-23 {
+  width: 100%;
+  text-align: left;
+  padding: 10px 14px;
+  font-size: 1rem;
+  font-weight: 700;
+  background-color: #ffffff;
+  color: #000000;
+  border: 2px solid #000000;
+  cursor: pointer;
+}
+
+.Datumsrechner-24 {
+  padding: 12px 14px;
+  border-left: 4px solid #dd0000;
+  border-right: 1px solid #dddddd;
+  border-bottom: 1px solid #dddddd;
+  background-color: #ffffff;
+  font-size: 0.96rem;
+  color: #111111;
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}
+
+.Datumsrechner-1 {
+  max-width: 920px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 6px;
+  padding-right: 6px;
+}
+
+@media (min-width: 768px) {
+  .Datumsrechner-1 {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}

@@ -1,0 +1,234 @@
+/* Stili dedicati per calendario-ramadan - Palette tricolore italiana sobria e accessibile */
+
+.calendario-ramadan-1 {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+  color: #111827;
+  background-color: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.calendario-ramadan-2 {
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  line-height: 1.25;
+  font-weight: 800;
+  color: #0f5132;
+  margin: 0 0 18px;
+  border-left: 5px solid #b91c1c;
+  padding-left: 14px;
+}
+
+.calendario-ramadan-3 {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-top: 4px solid #0f5132;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.calendario-ramadan-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.calendario-ramadan-5 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.calendario-ramadan-6 {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #111827;
+}
+
+.calendario-ramadan-7,
+.calendario-ramadan-8 {
+  padding: 10px 12px;
+  border: 1px solid #64748b;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #111827;
+  background-color: #ffffff;
+}
+
+.calendario-ramadan-7:focus,
+.calendario-ramadan-8:focus,
+.calendario-ramadan-9:focus,
+.calendario-ramadan-10:focus,
+.calendario-ramadan-16:focus {
+  outline: 3px solid #0f5132;
+  outline-offset: 2px;
+}
+
+.calendario-ramadan-9 {
+  background-color: #0f5132;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.98rem;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.calendario-ramadan-9:hover {
+  background-color: #0b3d26;
+}
+
+.calendario-ramadan-10 {
+  background-color: #b91c1c;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.98rem;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.calendario-ramadan-10:hover {
+  background-color: #991b1b;
+}
+
+.calendario-ramadan-11 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.calendario-ramadan-12 {
+  margin-top: 18px;
+  padding: 16px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+}
+
+.calendario-ramadan-13 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0f5132;
+  margin: 0 0 8px;
+}
+
+.calendario-ramadan-14 {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 0.92rem;
+}
+
+.calendario-ramadan-14 th,
+.calendario-ramadan-14 td {
+  border: 1px solid #cbd5e1;
+  padding: 8px 10px;
+  text-align: left;
+  color: #111827;
+}
+
+.calendario-ramadan-14 th {
+  background-color: #ecfdf5;
+  color: #064e3b;
+  font-weight: 700;
+}
+
+.calendario-ramadan-15 {
+  margin: 24px 0;
+  line-height: 1.72;
+  font-size: 1rem;
+  color: #1f2937;
+}
+
+.calendario-ramadan-15 p {
+  margin: 0 0 14px;
+}
+
+.calendario-ramadan-15 h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #0f5132;
+  margin: 26px 0 10px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.calendario-ramadan-16 {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  padding: 12px 4px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.calendario-ramadan-17 {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 4px 0;
+}
+
+.calendario-ramadan-18 {
+  padding: 0 4px 14px;
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: #374151;
+}
+
+.calendario-ramadan-19 {
+  margin: 20px 0;
+  padding: 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background-color: #fffdfd;
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

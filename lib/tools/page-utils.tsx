@@ -25,9 +25,15 @@ function getOpenGraphLocale(locale: string) {
     fr: "fr_FR",
     es: "es_ES",
     ar: "ar_SA",
-    hi: "hi_IN",
     id: "id_ID",
     pt: "pt_BR",
+    it: "it_IT",
+    pl: "pl_PL",
+    nl: "nl_NL",
+    ro: "ro_RO",
+    no: "nb_NO",
+    sv: "sv_SE",
+    da: "da_DK",
   };
 
   return locales[locale] || "en_US";

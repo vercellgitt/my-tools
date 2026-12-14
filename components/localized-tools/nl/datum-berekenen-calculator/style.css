@@ -1,0 +1,199 @@
+/* Dutch localized utility styles (WCAG AA/AAA accessible, Dutch crisp white + navy + orange) */
+
+.uitgerekende-datum-berekenen-1 {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  background-color: #ffffff;
+  color: #0f172a;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.uitgerekende-datum-berekenen-12 {
+  font-size: 2rem;
+  line-height: 1.25;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 20px 0;
+}
+
+.uitgerekende-datum-berekenen-13 {
+  background-color: #f8fafc;
+  border: 2px solid #1e3a8a;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.uitgerekende-datum-berekenen-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.uitgerekende-datum-berekenen-3 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.uitgerekende-datum-berekenen-4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.uitgerekende-datum-berekenen-5 {
+  padding: 10px 12px;
+  font-size: 1rem;
+  color: #0f172a;
+  background-color: #ffffff;
+  border: 1.5px solid #475569;
+  border-radius: 8px;
+}
+
+.uitgerekende-datum-berekenen-5:focus-visible,
+.uitgerekende-datum-berekenen-20:focus-visible {
+  outline: 3px solid #ea580c;
+  outline-offset: 2px;
+}
+
+.uitgerekende-datum-berekenen-6 {
+  margin-top: 18px;
+  padding: 16px;
+  background-color: #fff7ed;
+  border-left: 5px solid #ea580c;
+  border-radius: 8px;
+}
+
+.uitgerekende-datum-berekenen-7 {
+  margin: 0 0 6px 0;
+  font-size: 1.1rem;
+  color: #0f172a;
+}
+
+.uitgerekende-datum-berekenen-8 {
+  margin: 0;
+  font-size: 0.98rem;
+  color: #1e293b;
+}
+
+.uitgerekende-datum-berekenen-9 {
+  margin-top: 24px;
+}
+
+.uitgerekende-datum-berekenen-11 {
+  font-size: 1.45rem;
+  line-height: 1.3;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin: 24px 0 12px 0;
+}
+
+.uitgerekende-datum-berekenen-10 {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #1e293b;
+  margin: 0 0 14px 0;
+}
+
+.uitgerekende-datum-berekenen-14 {
+  margin: 24px 0;
+  text-align: center;
+}
+
+.uitgerekende-datum-berekenen-15 {
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.uitgerekende-datum-berekenen-16 {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.uitgerekende-datum-berekenen-17 {
+  margin-top: 28px;
+}
+
+.uitgerekende-datum-berekenen-18 {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.uitgerekende-datum-berekenen-19 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.uitgerekende-datum-berekenen-20 {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background-color: #f8fafc;
+  color: #0f172a;
+  border: none;
+  font-size: 1.02rem;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.uitgerekende-datum-berekenen-20:hover {
+  background-color: #ffedd5;
+}
+
+.uitgerekende-datum-berekenen-21 {
+  padding: 14px 16px;
+  background-color: #ffffff;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 24px 0;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

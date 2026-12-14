@@ -46,6 +46,8 @@ import { australiaTaxRateCalculator } from "./all-calculator/tax-rate-calculator
 import { californiaTaxRateCalculator } from "./all-calculator/tax-rate-calculator-california";
 import { afterTaxPaymentCalculator } from "./all-calculator/after-tax-payment-calculator";
 
+// All Quotes
+import { motivationalMessagesAboutLife } from "./all-quotes/motivational-messages-about-life";
 
 export const toolsRegistry = {
   "online-age-calculator-age-calculator-online": ageCalculator,
@@ -94,7 +96,12 @@ export const toolsRegistry = {
   "tax-rate-calculator-federal": federalTaxRateCalculator,
   "tax-rate-calculator-australia": australiaTaxRateCalculator,
   "tax-rate-calculator-california": californiaTaxRateCalculator,
-  "after-tax-payment-calculator": afterTaxPaymentCalculator
+  "after-tax-payment-calculator": afterTaxPaymentCalculator, 
+
+  // All Quotes 
+   "motivational-messages-about-life": motivationalMessagesAboutLife,
+
+   
 
 };
 
