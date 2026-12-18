@@ -1,0 +1,316 @@
+/* kalkulator-wynagrodzen-koszt-pracodawcy - Polish Theme (White & Crimson Red) */
+.kalkulator-wynagrodzen-koszt-pracodawcy-1 {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 12px 14px 28px;
+  background-color: #ffffff;
+  color: #111827;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  box-sizing: border-box;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-1 *, .kalkulator-wynagrodzen-koszt-pracodawcy-1 *::before, .kalkulator-wynagrodzen-koszt-pracodawcy-1 *::after {
+  box-sizing: border-box;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-2 {
+  font-size: clamp(1.5rem, 3vw, 2.15rem);
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #dc143c;
+  line-height: 1.25;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  background: #fafafa;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 820px) {
+  .kalkulator-wynagrodzen-koszt-pracodawcy-3 {
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: start;
+  }
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-4 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-5 {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-6 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-7 {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  color: #111827;
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 7px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-7:focus {
+  border-color: #dc143c;
+  box-shadow: 0 0 0 3px rgba(220, 20, 60, 0.14);
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-8 {
+  color: #b91c1c;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin: 2px 0 0;
+  min-height: 1.1em;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-9 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 4px;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-10 {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: #1f2937;
+  cursor: pointer;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-11 {
+  background: #ffffff;
+  border: 1.5px solid #dc143c;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-12 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #dc143c;
+  margin: 0 0 12px;
+  border-bottom: 1px solid #f3f4f6;
+  padding-bottom: 8px;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-13 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px 0;
+  border-bottom: 1px dashed #e5e7eb;
+  font-size: 0.95rem;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-13:last-of-type {
+  border-bottom: none;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-14 {
+  font-weight: 700;
+  color: #111827;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-15 {
+  background: #fef2f2;
+  color: #991b1b;
+  padding: 10px 12px;
+  border-radius: 7px;
+  font-weight: 800;
+  font-size: 1.08rem;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-16 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-17 {
+  padding: 8px 14px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  border-radius: 6px;
+  border: 1.5px solid #dc143c;
+  background: #dc143c;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-17:hover {
+  background: #b01030;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-18 {
+  padding: 8px 14px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  border-radius: 6px;
+  border: 1.5px solid #374151;
+  background: #ffffff;
+  color: #1f2937;
+  cursor: pointer;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-18:hover {
+  background: #f3f4f6;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-19 {
+  margin: 22px 0;
+  color: #1f2937;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-19 h2 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #111827;
+  margin: 22px 0 10px;
+  border-left: 4px solid #dc143c;
+  padding-left: 10px;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-19 p {
+  margin: 0 0 12px;
+  font-size: 0.98rem;
+  color: #374151;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-20 {
+  margin: 26px 0;
+  border-top: 2px solid #e5e7eb;
+  padding-top: 18px;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-21 {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-22 {
+  margin: 0;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-23 {
+  width: 100%;
+  text-align: left;
+  background: #f9fafb;
+  color: #111827;
+  border: none;
+  padding: 13px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-23:hover {
+  background: #fef2f2;
+  color: #dc143c;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-24 {
+  padding: 14px 16px;
+  font-size: 0.95rem;
+  color: #374151;
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  line-height: 1.65;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-25 {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 0.88rem;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-25 th, .kalkulator-wynagrodzen-koszt-pracodawcy-25 td {
+  border: 1px solid #e5e7eb;
+  padding: 6px 8px;
+  text-align: right;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-25 th {
+  background: #fef2f2;
+  color: #991b1b;
+  font-weight: 700;
+}
+
+.kalkulator-wynagrodzen-koszt-pracodawcy-25 td:first-child, .kalkulator-wynagrodzen-koszt-pracodawcy-25 th:first-child {
+  text-align: left;
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

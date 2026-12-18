@@ -3,7 +3,6 @@ import type { ToolDefinition } from "./types";
 
 import { ptAgeCalculator } from "./localized-tools/pt/age-calculator";
 import { ptFotoEmPdf } from "./localized-tools/pt/foto-em-pdf";
-
 import { ptIndiceMassaCorporalCalcular } from "./localized-tools/pt/indice-massa-corporal-calcular";
 import { ptCalculadoraDoImcFeminino } from "./localized-tools/pt/calculadora-do-imc-feminino";
 import { ptCalculadoraDeImcMasculino } from "./localized-tools/pt/calculadora-de-imc-masculino";
@@ -12,13 +11,21 @@ import { ptCalculadoraDeImcParaIdosos } from "./localized-tools/pt/calculadora-d
 import { ptCalculadoraDeImcNaGravidez } from "./localized-tools/pt/calculadora-de-imc-na-gravidez";
 import { ptCalculadoraDePesoIdeal } from "./localized-tools/pt/calculadora-de-peso-ideal";
 import { ptTabelaDeImcEClassificacao } from "./localized-tools/pt/tabela-de-imc-e-classificacao";
+import { ptCalculadoraSalarioLiquido } from "./localized-tools/pt/calculadora-salario-liquido";
+import { ptSimuladorDeDescontoSalarial } from "./localized-tools/pt/simulador-de-desconto-salarial";
+import { ptCalculadoraDeDecimoTerceiro } from "./localized-tools/pt/calculadora-de-decimo-terceiro";
+import { ptCalculoRescisaoComFgtsEMulta } from "./localized-tools/pt/calculo-rescisao-com-fgts-e-multa";
+import { ptCalculoDeHorasExtras } from "./localized-tools/pt/calculo-de-horas-extras";
+import { ptCalculadoraSalarioPorHora } from "./localized-tools/pt/calculadora-salario-por-hora";
+import { ptCalculoSalarioPj } from "./localized-tools/pt/calculo-salario-pj";
+import { ptCalculadoraDeSalarioProporcional } from "./localized-tools/pt/calculadora-de-salario-proporcional";
+import { ptCalculoJurosEmprestimo } from "./localized-tools/pt/calculo-juros-emprestimo";
 
 export const portugueseToolsRegistry = {
 
      [ptAgeCalculator.slug]: ptAgeCalculator,
      [ptFotoEmPdf.slug]: ptFotoEmPdf,
-
-       [ptIndiceMassaCorporalCalcular.slug]: ptIndiceMassaCorporalCalcular,
+  [ptIndiceMassaCorporalCalcular.slug]: ptIndiceMassaCorporalCalcular,
   [ptCalculadoraDoImcFeminino.slug]: ptCalculadoraDoImcFeminino,
   [ptCalculadoraDeImcMasculino.slug]: ptCalculadoraDeImcMasculino,
   [ptCalculadoraDeImcInfantil.slug]: ptCalculadoraDeImcInfantil,
@@ -26,6 +33,15 @@ export const portugueseToolsRegistry = {
   [ptCalculadoraDeImcNaGravidez.slug]: ptCalculadoraDeImcNaGravidez,
   [ptCalculadoraDePesoIdeal.slug]: ptCalculadoraDePesoIdeal,
   [ptTabelaDeImcEClassificacao.slug]: ptTabelaDeImcEClassificacao,
+  [ptCalculadoraSalarioLiquido.slug]: ptCalculadoraSalarioLiquido,
+  [ptSimuladorDeDescontoSalarial.slug]: ptSimuladorDeDescontoSalarial,
+  [ptCalculadoraDeDecimoTerceiro.slug]: ptCalculadoraDeDecimoTerceiro,
+  [ptCalculoRescisaoComFgtsEMulta.slug]: ptCalculoRescisaoComFgtsEMulta,
+  [ptCalculoDeHorasExtras.slug]: ptCalculoDeHorasExtras,
+  [ptCalculadoraSalarioPorHora.slug]: ptCalculadoraSalarioPorHora,
+  [ptCalculoSalarioPj.slug]: ptCalculoSalarioPj,
+  [ptCalculadoraDeSalarioProporcional.slug]: ptCalculadoraDeSalarioProporcional,
+  [ptCalculoJurosEmprestimo.slug]: ptCalculoJurosEmprestimo,
      
 } satisfies Record<string, ToolDefinition>;
 

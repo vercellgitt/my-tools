@@ -15,6 +15,13 @@ import { itCalendarioRomano } from "./localized-tools/it/calendario-romano";
 import { itCalendarioRamadan } from "./localized-tools/it/calendario-ramadan";
 import { itCalendarioRegionaleScolastico } from "./localized-tools/it/calendario-regionale-scolastico";
 import { itCalendarioPersonalizzato } from "./localized-tools/it/calendario-personalizzato";
+import { itCalcolatoreStipendio } from "./localized-tools/it/calcolatore-stipendio";
+import { itCalcoloBustaPaga } from "./localized-tools/it/calcolo-busta-paga";
+import { itCalcoloBustaPagaColf } from "./localized-tools/it/calcolo-busta-paga-colf";
+import { itCalcolaTfrNettoDaLordo } from "./localized-tools/it/calcola-tfr-netto-da-lordo";
+import { itBustaPagaCalcoloFerie } from "./localized-tools/it/busta-paga-calcolo-ferie";
+import { itCalcolarePagaOraria } from "./localized-tools/it/calcolare-paga-oraria";
+import { itCalcoloDellaTredicesimaMensilita } from "./localized-tools/it/calcolo-della-tredicesima-mensilita";
 
 export const italianToolsRegistry = {
 
@@ -32,7 +39,13 @@ export const italianToolsRegistry = {
   [itCalendarioRamadan.slug]: itCalendarioRamadan,
   [itCalendarioRegionaleScolastico.slug]: itCalendarioRegionaleScolastico,
   [itCalendarioPersonalizzato.slug]: itCalendarioPersonalizzato,
-
+    [itCalcolatoreStipendio.slug]: itCalcolatoreStipendio,
+  [itCalcoloBustaPaga.slug]: itCalcoloBustaPaga,
+  [itCalcoloBustaPagaColf.slug]: itCalcoloBustaPagaColf,
+  [itCalcolaTfrNettoDaLordo.slug]: itCalcolaTfrNettoDaLordo,
+  [itBustaPagaCalcoloFerie.slug]: itBustaPagaCalcoloFerie,
+  [itCalcolarePagaOraria.slug]: itCalcolarePagaOraria,
+  [itCalcoloDellaTredicesimaMensilita.slug]: itCalcoloDellaTredicesimaMensilita,
 
 } satisfies Record<string, ToolDefinition>;
 

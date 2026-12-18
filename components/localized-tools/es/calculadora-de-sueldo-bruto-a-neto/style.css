@@ -1,0 +1,260 @@
+/* Estilos para Calculadora de Sueldo Bruto a Neto (España) */
+.calculadora-salario-1 {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  background-color: #ffffff;
+  color: #1f2937;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  box-sizing: border-box;
+}
+
+.calculadora-salario-2 {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: #8b1e24;
+  margin: 0 0 18px 0;
+  line-height: 1.25;
+  border-bottom: 3px solid #d4a017;
+  padding-bottom: 10px;
+}
+
+.calculadora-salario-3 {
+  background-color: #fdfaf5;
+  border: 1px solid #e5d8b8;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.calculadora-salario-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.calculadora-salario-5 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.calculadora-salario-6 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #374151;
+}
+
+.calculadora-salario-7 {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  color: #111827;
+  background-color: #ffffff;
+  border: 1.5px solid #9ca3af;
+  border-radius: 6px;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.calculadora-salario-7:focus {
+  outline: none;
+  border-color: #8b1e24;
+  box-shadow: 0 0 0 3px rgba(139, 30, 36, 0.15);
+}
+
+.calculadora-salario-8 {
+  color: #dc2626;
+  font-size: 0.84rem;
+  font-weight: 600;
+  margin: 2px 0 0 0;
+}
+
+.calculadora-salario-9 {
+  margin-top: 22px;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 2px solid #8b1e24;
+  border-radius: 10px;
+}
+
+.calculadora-salario-10 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.calculadora-salario-11 {
+  background-color: #fef3c7;
+  border-left: 4px solid #d4a017;
+  padding: 12px 14px;
+  border-radius: 6px;
+}
+
+.calculadora-salario-12 {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #4b5563;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.calculadora-salario-13 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #8b1e24;
+  margin-top: 4px;
+}
+
+.calculadora-salario-14 {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 0.94rem;
+}
+
+.calculadora-salario-14 th,
+.calculadora-salario-14 td {
+  border: 1px solid #e5e7eb;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.calculadora-salario-14 th {
+  background-color: #8b1e24;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.calculadora-salario-14 tr:nth-child(even) td {
+  background-color: #f9fafb;
+}
+
+.calculadora-salario-15 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.calculadora-salario-16 {
+  padding: 9px 16px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #8b1e24;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.calculadora-salario-16:hover {
+  background-color: #6b151a;
+}
+
+.calculadora-salario-17 {
+  margin: 24px 0;
+}
+
+.calculadora-salario-17 h2 {
+  font-size: 1.38rem;
+  font-weight: 800;
+  color: #8b1e24;
+  margin: 22px 0 10px 0;
+}
+
+.calculadora-salario-17 p {
+  margin: 0 0 12px 0;
+  color: #374151;
+}
+
+.calculadora-salario-18 {
+  margin: 20px 0;
+  padding: 16px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.calculadora-salario-19 {
+  margin: 26px 0;
+}
+
+.calculadora-salario-20 {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.calculadora-salario-21 {
+  margin: 0;
+}
+
+.calculadora-salario-22 {
+  width: 100%;
+  text-align: left;
+  background-color: #fdfaf5;
+  border: none;
+  padding: 14px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1f2937;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.calculadora-salario-22:hover {
+  background-color: #fef3c7;
+}
+
+.calculadora-salario-23 {
+  padding: 14px 16px;
+  background-color: #ffffff;
+  color: #374151;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

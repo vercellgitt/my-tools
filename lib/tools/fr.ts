@@ -4,6 +4,8 @@ import { frAgeCalculator } from "./localized-tools/fr/age-calculator";
 import { frPhotoEnPdf } from "./localized-tools/fr/photo-en-pdf";
 import { frPdfEnTiff } from "./localized-tools/fr/pdf-en-tiff";
 import { frPdfEnImage } from "./localized-tools/fr/ pdf-en-imag";
+import { brutEnNetTool } from "./localized-tools/fr/brut-en-net";
+import { calculateurDeSalaireNetEnBrutTool } from "./localized-tools/fr/calculateur-de-salaire-net-en-brut";
 
 import { frBmiCalculator } from "./localized-tools/fr/bmi-calculator";
 import { frImcFemme } from "./localized-tools/fr/imc-femme";
@@ -105,6 +107,8 @@ const frenchToolList = [
   frNombreDeJourEntreDeuxDates,
   frCalculerLesJoursOuvrables,
   frNumeroDeSemaineCalendrier,
+  brutEnNetTool,
+calculateurDeSalaireNetEnBrutTool,
   
 ] satisfies ToolDefinition[];
 

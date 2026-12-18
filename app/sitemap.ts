@@ -31,8 +31,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/terms-and-conditions",
   ];
 
+  const locales = [
+    "en",
+    "de",
+    "fr",
+    "it",
+    "ar",
+    "es",
+    "id",
+    "pt",
+    "pl",
+    "nl",
+    "ro",
+    "no",
+    "sv",
+    "da",
+  ];
+
   const englishUrls = staticRoutes.map((route) => ({
     url: `${BASE_URL}${route}`,
+    lastModified: now,
+  }));
+
+  // All language Hub Pages
+  const languageHubUrls = locales.map((locale) => ({
+    url: `${BASE_URL}/${locale}`,
     lastModified: now,
   }));
 
@@ -45,6 +68,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
     }));
 
+  // English Tool URLs
   const englishToolUrls = Object.keys(toolsRegistry).map((slug) => ({
     url: `${BASE_URL}/${slug}`,
     lastModified: now,
@@ -52,7 +76,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     ...englishUrls,
+    ...languageHubUrls,
     ...englishToolUrls,
+
     ...createLanguageUrls("de", germanToolsRegistry),
     ...createLanguageUrls("fr", frenchToolsRegistry),
     ...createLanguageUrls("es", spanishToolsRegistry),

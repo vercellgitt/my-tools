@@ -1,10 +1,11 @@
+
 import type { Metadata } from "next";
 import StaticPage from "@/components/layout/StaticPage";
 
 export const metadata: Metadata = {
-  title: "About Us | Liebess",
+  title: "About Us | Liebess - Free Online Tools",
   description:
-    "Learn about Liebess, our mission, and our collection of free online tools, including calculators, PDF tools, converters, and other useful digital resources.",
+    "Discover Liebess, a collection of practical online calculators, PDF tools, converters, and digital resources designed to make everyday tasks easier.",
   alternates: {
     canonical: "/about-us",
   },
@@ -14,123 +15,148 @@ export default function AboutUsPage() {
   return (
     <StaticPage title="About Us">
       <p>
-        Welcome to Liebess, an online platform dedicated to making
-        everyday digital tasks simpler, faster, and more convenient.
-        We provide a growing collection of practical online tools
-        designed to help people solve common problems without
-        unnecessary complexity.
+        Welcome to Liebess, an online platform that provides
+        practical digital tools to help people complete everyday
+        tasks more easily. Our goal is to make useful online
+        resources simple to access and convenient to use.
       </p>
 
       <p>
-        Whether you need to perform a calculation, convert a file,
-        process text, explore financial information, or access other
-        useful digital resources, Liebess aims to provide simple
-        and accessible solutions in one place.
+        From everyday calculations and financial estimates to
+        document conversion and text processing, Liebess brings
+        together a growing collection of tools designed to address
+        common digital needs. We aim to make these resources
+        understandable and accessible to users with different
+        levels of technical experience.
       </p>
 
       <h2>Our Mission</h2>
 
       <p>
-        Our mission is to make useful online tools accessible to
-        everyone through a simple, reliable, and user-friendly
-        platform. We believe everyday digital tasks should be easy
-        to complete, regardless of a user's technical experience.
+        Our mission is to make everyday digital tasks simpler by
+        providing useful, accessible, and easy-to-use online tools.
+        We believe that common tasks should not require complicated
+        software or unnecessary steps.
       </p>
 
       <p>
-        We focus on creating tools that are straightforward to use,
-        easy to understand, and designed around practical user needs.
+        We focus on practical functionality, clear interfaces, and
+        a straightforward user experience. We also work to improve
+        our tools based on their purpose and the needs of our
+        visitors.
       </p>
 
       <h2>What We Offer</h2>
 
       <p>
-        Liebess provides different categories of online tools to
-        support a variety of everyday activities. Our collection
-        includes:
+        Liebess includes several categories of online tools.
+        Our collection continues to develop as we work on adding
+        and improving useful digital resources.
       </p>
 
       <h3>PDF and Document Tools</h3>
 
       <p>
-        Tools designed to help users work with PDF files and
-        documents, including file conversion, document processing,
-        and other useful file-related operations.
+        Our document tools help users perform common file-related
+        tasks, such as converting images to PDF, extracting images
+        from PDF files, and working with different document formats.
       </p>
 
-      <h3>Calculators and Health Tools</h3>
+      <h3>Online Calculators</h3>
 
       <p>
-        A collection of calculators for everyday mathematical,
-        personal, and health-related calculations. These may include
-        age, body mass index, water intake, and other calculation
-        tools intended for general informational purposes.
+        We provide calculators for a variety of everyday needs.
+        These include age calculations, date and time calculations,
+        percentages, and other mathematical tasks.
       </p>
 
       <h3>Financial Calculators</h3>
 
       <p>
-        Practical financial calculators that help users estimate
-        values, understand calculations, and explore different
-        financial scenarios, including taxes, discounts, percentages,
-        and other everyday financial calculations.
+        Our financial calculators help users explore estimates
+        related to taxes, discounts, percentages, and other
+        financial calculations. Their results are intended for
+        general informational and estimation purposes and should
+        not be treated as professional financial advice.
       </p>
 
       <h3>Converters and Text Tools</h3>
 
       <p>
-        Useful tools for converting different formats, processing
-        text, counting words, and completing other common digital
-        tasks.
+        Our collection also includes tools for converting file
+        formats, processing text, counting words, and completing
+        other common digital tasks.
+      </p>
+
+      <h3>Health and Everyday Information Tools</h3>
+
+      <p>
+        We offer general-purpose calculators and informational
+        tools related to everyday needs, including body mass index,
+        water intake, and other personal calculations. These tools
+        are intended for general information and are not a
+        substitute for professional medical advice.
       </p>
 
       <h3>Prayer Time and Other Useful Tools</h3>
 
       <p>
-        We also aim to provide helpful tools for everyday needs,
-        including prayer time information and other practical
-        digital resources.
+        Liebess also provides practical resources for everyday
+        activities, including prayer time information and other
+        useful digital tools.
       </p>
 
-      <h2>Our Approach to Quality</h2>
+      <h2>Our Languages</h2>
 
       <p>
-        We aim to make our tools easy to understand and convenient
-        to use. We continuously work to improve functionality,
-        usability, accessibility, and the overall experience of
-        our website.
+        We aim to make our resources accessible to people from
+        different language backgrounds. Liebess is developed with
+        multilingual support, including English, German, French,
+        Spanish, Arabic, Indonesian, Portuguese, Italian, Polish,
+        Dutch, Romanian, Norwegian, Swedish, and Danish.
       </p>
 
       <p>
-        We also aim to provide clear information about how our
-        tools work, their intended purposes, and any limitations
-        that users should understand before relying on their results.
+        Language availability may vary depending on the tool
+        and the content. We continue to work on improving the
+        experience for visitors using different languages.
       </p>
 
-      <h2>Free and Accessible Tools</h2>
+      <h2>Our Commitment to Quality</h2>
 
       <p>
-        Our goal is to make useful digital resources accessible
-        through a straightforward website. We want users to find
-        the tools they need without unnecessary steps or complicated
-        processes.
+        We believe useful online tools should be clear,
+        understandable, and convenient. We work to improve
+        functionality, usability, accessibility, and compatibility
+        across different devices and screen sizes.
       </p>
 
-      <h2>Our Commitment to Users</h2>
+      <p>
+        We also aim to explain the purpose and limitations of
+        our tools so visitors can better understand their results
+        and use them appropriately.
+      </p>
+
+      <h2>Free and Accessible Resources</h2>
 
       <p>
-        We value our visitors and their experience. We are committed
-        to improving our platform, maintaining useful resources,
-        and making our website easier to navigate as our collection
-        continues to grow.
+        Our goal is to make practical digital resources easy to
+        find and use. We focus on creating a straightforward
+        experience that helps visitors complete tasks without
+        unnecessary complexity.
       </p>
 
       <h2>Get in Touch</h2>
 
       <p>
-        We welcome questions, feedback, suggestions, and ideas for
-        new tools. If you would like to contact us regarding Liebess
-        or any of our online tools, please visit our Contact Us page.
+        We value feedback from our visitors. If you have a question,
+        notice an issue, want to suggest an improvement, or have
+        an idea for a useful tool, we welcome you to contact us.
+      </p>
+
+      <p>
+        For questions or feedback about Liebess and its tools,
+        please visit our Contact Us page.
       </p>
     </StaticPage>
   );

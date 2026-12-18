@@ -68,8 +68,7 @@ export default function ContactUsPage() {
 
       <p>
         <strong>Email:</strong>{" "}
-        <a href="mailto:YOUR_EMAIL_ADDRESS">
-          YOUR_EMAIL_ADDRESS
+        <a href="mamunor.oraclecloud@gmail.com">
         </a>
       </p>
 

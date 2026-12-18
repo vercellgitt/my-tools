@@ -23,6 +23,15 @@ import { deUebergewichtRechner } from "./localized-tools/de/uebergewicht-rechner
 import { deDatumsrechner } from "./localized-tools/de/datumsrechner";
 import { deZeitrechner } from "./localized-tools/de/zeitrechner";
 import { deZeitspannenrechner } from "./localized-tools/de/zeitspannenrechner";
+import { deBruttoNettoGehaltsrechner } from "./localized-tools/de/brutto-netto-gehaltsrechner";
+import { deNettoZuBruttoRechner } from "./localized-tools/de/netto-zu-brutto-rechner";
+import { deStundenlohnRechner } from "./localized-tools/de/stundenlohn-rechner";
+import { deTeilzeitrechner } from "./localized-tools/de/teilzeitrechner";
+import { deGehaltsrechnerOffentlicherDienst } from "./localized-tools/de/gehaltsrechner-offentlicher-dienst";
+import { deRenteBruttoNettoRechner } from "./localized-tools/de/rente-brutto-netto-rechner";
+import { deAkBruttoNettoRechner } from "./localized-tools/de/ak-brutto-netto-rechner";
+import { deSchweizerBruttoNettoRechner } from "./localized-tools/de/schweizer-brutto-netto-rechner";
+import { deMehrwertsteuerRechner } from "./localized-tools/de/mehrwertsteuer-rechner";
 
 
 export const germanToolsRegistry = {
@@ -50,6 +59,16 @@ export const germanToolsRegistry = {
   [deDatumsrechner.slug]: deDatumsrechner,
   [deZeitrechner.slug]: deZeitrechner,
   [deZeitspannenrechner.slug]: deZeitspannenrechner,
+
+  [deBruttoNettoGehaltsrechner.slug]: deBruttoNettoGehaltsrechner,
+  [deNettoZuBruttoRechner.slug]: deNettoZuBruttoRechner,
+  [deStundenlohnRechner.slug]: deStundenlohnRechner,
+  [deTeilzeitrechner.slug]: deTeilzeitrechner,
+  [deGehaltsrechnerOffentlicherDienst.slug]: deGehaltsrechnerOffentlicherDienst,
+  [deRenteBruttoNettoRechner.slug]: deRenteBruttoNettoRechner,
+  [deAkBruttoNettoRechner.slug]: deAkBruttoNettoRechner,
+  [deSchweizerBruttoNettoRechner.slug]: deSchweizerBruttoNettoRechner,
+  [deMehrwertsteuerRechner.slug]: deMehrwertsteuerRechner,
 
 } satisfies Record<string, ToolDefinition>;
 

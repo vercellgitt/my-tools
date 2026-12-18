@@ -1,0 +1,254 @@
+/* simulador-de-desconto-salarial - Pure Custom CSS (Portuguese Palette: Verde #15803d, Amarelo #ca8a04, Azul #1e3a8a) */
+.simulador-de-desconto-salarial-1 {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+  background-color: #ffffff;
+  color: #111827;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  box-sizing: border-box;
+}
+
+.simulador-de-desconto-salarial-1 *, .simulador-de-desconto-salarial-1 *::before, .simulador-de-desconto-salarial-1 *::after {
+  box-sizing: border-box;
+}
+
+.simulador-de-desconto-salarial-2 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #14532d;
+  margin: 0 0 18px 0;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #15803d;
+  line-height: 1.25;
+}
+
+.simulador-de-desconto-salarial-3 {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.simulador-de-desconto-salarial-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+}
+
+.simulador-de-desconto-salarial-5 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.simulador-de-desconto-salarial-6 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.simulador-de-desconto-salarial-7 {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  color: #0f172a;
+  background-color: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.simulador-de-desconto-salarial-7:focus {
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.18);
+}
+
+.simulador-de-desconto-salarial-8 {
+  color: #dc2626;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin: 2px 0 0 0;
+  min-height: 1.1rem;
+}
+
+.simulador-de-desconto-salarial-9 {
+  margin-top: 20px;
+  padding: 18px;
+  background-color: #f0fdf4;
+  border: 1.5px solid #16a34a;
+  border-radius: 8px;
+}
+
+.simulador-de-desconto-salarial-10 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.simulador-de-desconto-salarial-11 {
+  background-color: #ffffff;
+  border: 1px solid #bbf7d0;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.simulador-de-desconto-salarial-12 {
+  font-size: 0.82rem;
+  color: #475569;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.simulador-de-desconto-salarial-13 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #14532d;
+}
+
+.simulador-de-desconto-salarial-14 {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 0.92rem;
+}
+
+.simulador-de-desconto-salarial-14 th, .simulador-de-desconto-salarial-14 td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+.simulador-de-desconto-salarial-14 th {
+  background-color: #14532d;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.simulador-de-desconto-salarial-15 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.simulador-de-desconto-salarial-16 {
+  padding: 8px 14px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #15803d;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.simulador-de-desconto-salarial-16:hover {
+  background-color: #1e3a8a;
+}
+
+.simulador-de-desconto-salarial-17 {
+  margin-top: 28px;
+}
+
+.simulador-de-desconto-salarial-17 h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin: 22px 0 10px 0;
+  padding-left: 10px;
+  border-left: 4px solid #ca8a04;
+}
+
+.simulador-de-desconto-salarial-17 p {
+  margin: 0 0 12px 0;
+  color: #334155;
+}
+
+.simulador-de-desconto-salarial-18 {
+  margin-top: 26px;
+}
+
+.simulador-de-desconto-salarial-19 {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.simulador-de-desconto-salarial-19 h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.simulador-de-desconto-salarial-20 {
+  width: 100%;
+  text-align: left;
+  padding: 12px 16px;
+  background-color: #f8fafc;
+  border: none;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #0f172a;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.simulador-de-desconto-salarial-20:hover {
+  background-color: #dcfce7;
+}
+
+.simulador-de-desconto-salarial-21 {
+  padding: 12px 16px;
+  background-color: #ffffff;
+  color: #334155;
+  border-top: 1px solid #e2e8f0;
+  font-size: 0.95rem;
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

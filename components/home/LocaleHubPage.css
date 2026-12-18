@@ -1,0 +1,121 @@
+
+.locale-hub {
+  width: 100%;
+  min-height: 60vh;
+  padding: 55px 20px 70px;
+  background: #f8fafc;
+}
+
+.locale-hub-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.locale-hub-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.locale-hub-header h1 {
+  margin: 0 0 14px;
+  color: #172033;
+  font-size: clamp(26px, 4vw, 36px);
+  font-weight: 800;
+}
+
+.locale-hub-header p {
+  max-width: 700px;
+  margin: 0 auto 15px;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.locale-hub-header > span {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 20px;
+  background: #e0eaff;
+  color: #1d4ed8;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.locale-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.locale-hub-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 155px;
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  background: #fff;
+  text-decoration: none;
+  transition: transform .2s ease, border-color .2s ease,
+    box-shadow .2s ease;
+}
+
+.locale-hub-card:hover {
+  transform: translateY(-3px);
+  border-color: #2563eb;
+  box-shadow: 0 7px 20px rgba(15, 23, 42, .07);
+}
+
+.locale-hub-card h2 {
+  margin: 0 0 10px;
+  color: #172033;
+  font-size: 18px;
+  font-weight: 750;
+}
+
+.locale-hub-card p {
+  margin: 0 0 18px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.locale-hub-card > span {
+  margin-top: auto;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.locale-hub-empty {
+  padding: 30px;
+  text-align: center;
+  color: #64748b;
+}
+
+@media (max-width: 768px) {
+  .locale-hub {
+    padding: 40px 15px 55px;
+  }
+
+  .locale-hub-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .locale-hub-card {
+    padding: 16px;
+    min-height: 145px;
+  }
+
+  .locale-hub-card h2 {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 380px) {
+  .locale-hub-grid {
+    grid-template-columns: 1fr;
+  }
+}

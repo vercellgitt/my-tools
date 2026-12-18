@@ -1,0 +1,260 @@
+/* Estilos para Calculadora de Sueldo Líquido (Uruguay) */
+.sueldo-liquido-1 {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  background-color: #ffffff;
+  color: #1f2937;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  box-sizing: border-box;
+}
+
+.sueldo-liquido-2 {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: #8b1e24;
+  margin: 0 0 18px 0;
+  line-height: 1.25;
+  border-bottom: 3px solid #d4a017;
+  padding-bottom: 10px;
+}
+
+.sueldo-liquido-3 {
+  background-color: #fdfaf5;
+  border: 1px solid #e5d8b8;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.sueldo-liquido-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.sueldo-liquido-5 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sueldo-liquido-6 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #374151;
+}
+
+.sueldo-liquido-7 {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  color: #111827;
+  background-color: #ffffff;
+  border: 1.5px solid #9ca3af;
+  border-radius: 6px;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sueldo-liquido-7:focus {
+  outline: none;
+  border-color: #8b1e24;
+  box-shadow: 0 0 0 3px rgba(139, 30, 36, 0.15);
+}
+
+.sueldo-liquido-8 {
+  color: #dc2626;
+  font-size: 0.84rem;
+  font-weight: 600;
+  margin: 2px 0 0 0;
+}
+
+.sueldo-liquido-9 {
+  margin-top: 22px;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 2px solid #8b1e24;
+  border-radius: 10px;
+}
+
+.sueldo-liquido-10 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.sueldo-liquido-11 {
+  background-color: #fef3c7;
+  border-left: 4px solid #d4a017;
+  padding: 12px 14px;
+  border-radius: 6px;
+}
+
+.sueldo-liquido-12 {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #4b5563;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.sueldo-liquido-13 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #8b1e24;
+  margin-top: 4px;
+}
+
+.sueldo-liquido-14 {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 0.94rem;
+}
+
+.sueldo-liquido-14 th,
+.sueldo-liquido-14 td {
+  border: 1px solid #e5e7eb;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.sueldo-liquido-14 th {
+  background-color: #8b1e24;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.sueldo-liquido-14 tr:nth-child(even) td {
+  background-color: #f9fafb;
+}
+
+.sueldo-liquido-15 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.sueldo-liquido-16 {
+  padding: 9px 16px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #8b1e24;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.sueldo-liquido-16:hover {
+  background-color: #6b151a;
+}
+
+.sueldo-liquido-17 {
+  margin: 24px 0;
+}
+
+.sueldo-liquido-17 h2 {
+  font-size: 1.38rem;
+  font-weight: 800;
+  color: #8b1e24;
+  margin: 22px 0 10px 0;
+}
+
+.sueldo-liquido-17 p {
+  margin: 0 0 12px 0;
+  color: #374151;
+}
+
+.sueldo-liquido-18 {
+  margin: 20px 0;
+  padding: 16px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.sueldo-liquido-19 {
+  margin: 26px 0;
+}
+
+.sueldo-liquido-20 {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.sueldo-liquido-21 {
+  margin: 0;
+}
+
+.sueldo-liquido-22 {
+  width: 100%;
+  text-align: left;
+  background-color: #fdfaf5;
+  border: none;
+  padding: 14px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1f2937;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sueldo-liquido-22:hover {
+  background-color: #fef3c7;
+}
+
+.sueldo-liquido-23 {
+  padding: 14px 16px;
+  background-color: #ffffff;
+  color: #374151;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

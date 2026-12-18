@@ -1,0 +1,249 @@
+/* Salary Calculator Custom Styles - Pure CSS */
+.salary-calculator-1 {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+  direction: rtl;
+  text-align: right;
+  font-family: "Tajawal", "Cairo", "Noto Sans Arabic", Arial, sans-serif;
+  color: #0f172a;
+  background-color: #ffffff;
+}
+
+.salary-calculator-2 {
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  line-height: 1.35;
+  font-weight: 800;
+  color: #064e3b;
+  margin: 0 0 18px;
+}
+
+.salary-calculator-3 {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-top: 4px solid #047857;
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 24px;
+}
+
+.salary-calculator-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.salary-calculator-5 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.salary-calculator-6 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.salary-calculator-7 {
+  width: 100%;
+  padding: 11px 12px;
+  font-size: 1rem;
+  border: 1.5px solid #94a3b8;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #0f172a;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.salary-calculator-7:focus {
+  outline: none;
+  border-color: #047857;
+  box-shadow: 0 0 0 3px rgba(4, 120, 87, 0.2);
+}
+
+.salary-calculator-8 {
+  background-color: #fef2f2;
+  border: 1.5px solid #dc2626;
+  color: #991b1b;
+  padding: 14px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1rem;
+  margin-top: 18px;
+  role: alert;
+}
+
+.salary-calculator-9 {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+}
+
+.salary-calculator-10 {
+  background: #ffffff;
+  border: 1px solid #d1fae5;
+  border-right: 4px solid #047857;
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.salary-calculator-11 {
+  font-size: 0.88rem;
+  color: #475569;
+  margin: 0 0 6px;
+  font-weight: 600;
+}
+
+.salary-calculator-12 {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #065f46;
+  margin: 0;
+}
+
+.salary-calculator-13 {
+  margin-top: 22px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+  overflow-x: auto;
+}
+
+.salary-calculator-14 {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.salary-calculator-14 th,
+.salary-calculator-14 td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: right;
+}
+
+.salary-calculator-14 th {
+  background-color: #ecfdf5;
+  color: #064e3b;
+  font-weight: 700;
+}
+
+.salary-calculator-15 {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #1e293b;
+  margin: 0 0 14px;
+}
+
+.salary-calculator-16 {
+  margin: 22px 0;
+  padding: 16px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+  color: #064e3b;
+  font-weight: 700;
+}
+
+.salary-calculator-17 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #064e3b;
+  margin: 26px 0 12px;
+  border-bottom: 2px solid #d1fae5;
+  padding-bottom: 6px;
+}
+
+.salary-calculator-18 {
+  margin-top: 28px;
+}
+
+.salary-calculator-19 {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.salary-calculator-20 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.salary-calculator-21 {
+  width: 100%;
+  background: #f8fafc;
+  color: #0f172a;
+  border: none;
+  padding: 14px 16px;
+  text-align: right;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.salary-calculator-21:hover {
+  background: #ecfdf5;
+  color: #064e3b;
+}
+
+.salary-calculator-21:focus-visible {
+  outline: 3px solid #047857;
+  outline-offset: -3px;
+}
+
+.salary-calculator-22 {
+  padding: 14px 16px;
+  background: #ffffff;
+  color: #1e293b;
+  line-height: 1.8;
+  font-size: 0.96rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* Article Internal & External Links */
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-top: 24px;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+  font-weight: 700;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 2px 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}
