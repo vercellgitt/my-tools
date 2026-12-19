@@ -21,8 +21,6 @@ export const dynamic = "force-static";
 const BASE_URL = "https://liebess.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
-
   const staticRoutes = [
     "",
     "/about-us",
@@ -48,34 +46,34 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "da",
   ];
 
-  const englishUrls = staticRoutes.map((route) => ({
+  // Static website pages
+  const staticUrls = staticRoutes.map((route) => ({
     url: `${BASE_URL}${route}`,
-    lastModified: now,
   }));
 
-  // All language Hub Pages
+  // Language hub pages
   const languageHubUrls = locales.map((locale) => ({
     url: `${BASE_URL}/${locale}`,
-    lastModified: now,
   }));
 
+  // Localized tool URLs
   const createLanguageUrls = (
     locale: string,
     registry: Record<string, unknown>
   ) =>
     Object.keys(registry).map((slug) => ({
       url: `${BASE_URL}/${locale}/${slug}`,
-      lastModified: now,
     }));
 
-  // English Tool URLs
-  const englishToolUrls = Object.keys(toolsRegistry).map((slug) => ({
-    url: `${BASE_URL}/${slug}`,
-    lastModified: now,
-  }));
+  // English tool URLs (without /en prefix)
+  const englishToolUrls = Object.keys(toolsRegistry).map(
+    (slug) => ({
+      url: `${BASE_URL}/${slug}`,
+    })
+  );
 
-  return [
-    ...englishUrls,
+  const allUrls: MetadataRoute.Sitemap = [
+    ...staticUrls,
     ...languageHubUrls,
     ...englishToolUrls,
 
@@ -93,4 +91,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...createLanguageUrls("sv", swedishToolsRegistry),
     ...createLanguageUrls("da", danishToolsRegistry),
   ];
+
+  // Remove duplicate URLs
+  return Array.from(
+    new Map(
+      allUrls.map((entry) => [entry.url, entry])
+    ).values()
+  );
 }
