@@ -1,3 +1,4 @@
+
 import type { MetadataRoute } from "next";
 
 import fs from "node:fs";
@@ -77,26 +78,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     return {
       url: `${BASE_URL}${pathname}`,
-      ...(lastModified
-        ? { lastModified }
-        : {}),
+      ...(lastModified ? { lastModified } : {}),
     };
   }
 
   // Static website pages
-  const staticUrls = staticRoutes.map((route) => ({
-    url: `${BASE_URL}${route}`,
-  }));
+  const staticUrls = staticRoutes.map(createUrl);
 
   // Language hub pages
-  const languageHubUrls = locales.map((locale) => ({
-    url: `${BASE_URL}/${locale}`,
-  }));
+  const languageHubUrls = locales.map((locale) =>
+    createUrl(`/${locale}`)
+  );
 
   // Localized tool URLs
   const createLanguageUrls = (
     locale: string,
-    registry: Record<string, unknown>
+registry: Record<string, unknown>
   ) =>
     Object.keys(registry).map((slug) =>
       createUrl(`/${locale}/${slug}`)
