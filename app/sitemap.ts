@@ -1,5 +1,7 @@
-
 import type { MetadataRoute } from "next";
+
+import fs from "node:fs";
+import path from "node:path";
 
 import { toolsRegistry } from "@/lib/tools";
 import { germanToolsRegistry } from "@/lib/tools/de";
@@ -20,7 +22,29 @@ export const dynamic = "force-static";
 
 const BASE_URL = "https://liebess.com";
 
+function getToolLastmod(): Record<string, string> {
+  const filePath = path.join(
+    process.cwd(),
+    ".generated",
+    "tool-lastmod.json"
+  );
+
+  try {
+    if (!fs.existsSync(filePath)) {
+      return {};
+    }
+
+    return JSON.parse(
+      fs.readFileSync(filePath, "utf8")
+    );
+  } catch {
+    return {};
+  }
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
+  const lastmodMap = getToolLastmod();
+
   const staticRoutes = [
     "",
     "/about-us",
@@ -46,6 +70,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "da",
   ];
 
+  function createUrl(
+    pathname: string
+  ): MetadataRoute.Sitemap[number] {
+    const lastModified = lastmodMap[pathname];
+
+    return {
+      url: `${BASE_URL}${pathname}`,
+      ...(lastModified
+        ? { lastModified }
+        : {}),
+    };
+  }
+
   // Static website pages
   const staticUrls = staticRoutes.map((route) => ({
     url: `${BASE_URL}${route}`,
@@ -61,16 +98,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     locale: string,
     registry: Record<string, unknown>
   ) =>
-    Object.keys(registry).map((slug) => ({
-      url: `${BASE_URL}/${locale}/${slug}`,
-    }));
+    Object.keys(registry).map((slug) =>
+      createUrl(`/${locale}/${slug}`)
+    );
 
-  // English tool URLs (without /en prefix)
-  const englishToolUrls = Object.keys(toolsRegistry).map(
-    (slug) => ({
-      url: `${BASE_URL}/${slug}`,
-    })
-  );
+  // English tools without /en prefix
+  const englishToolUrls = Object.keys(
+    toolsRegistry
+  ).map((slug) => createUrl(`/${slug}`));
 
   const allUrls: MetadataRoute.Sitemap = [
     ...staticUrls,
@@ -92,7 +127,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...createLanguageUrls("da", danishToolsRegistry),
   ];
 
-  // Remove duplicate URLs
   return Array.from(
     new Map(
       allUrls.map((entry) => [entry.url, entry])

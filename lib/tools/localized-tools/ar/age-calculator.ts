@@ -1,8 +1,9 @@
-
 import { arabicAgeCalculatorFaqs } from
   "@/components/localized-tools/ar/age-calculator/faq";
 
 export const arabicAgeCalculator = {
+  slug: "age-calculator",
+
   translationKey: "age-calculator",
   title: "حاسبة العمر",
 
@@ -33,7 +34,8 @@ export const arabicAgeCalculator = {
       "Calculate Age",
     ],
 
-    h1Title: "حاسبة العمر – احسب عمرك بالسنوات والأشهر والأيام",
+    h1Title:
+      "حاسبة العمر – احسب عمرك بالسنوات والأشهر والأيام",
 
     faqs: arabicAgeCalculatorFaqs,
   },
