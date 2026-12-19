@@ -1,0 +1,33 @@
+/* Romanian Salary Tool Styles - calculator-salariu-minim-pe-economie */
+.calculator-salariu-minim-pe-economie-1 { background: #ffffff; color: #0f172a; max-width: 980px; margin: 0 auto; padding: 16px; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+.calculator-salariu-minim-pe-economie-2 { font-size: clamp(1.5rem, 3vw, 2.15rem); line-height: 1.2; margin: 0 0 16px 0; color: #002b7f; font-weight: 700; }
+.calculator-salariu-minim-pe-economie-3 { border: 2px solid #002b7f; border-top: 6px solid #002b7f; border-radius: 10px; padding: 20px; background: #ffffff; }
+.calculator-salariu-minim-pe-economie-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.calculator-salariu-minim-pe-economie-5 { display: flex; flex-direction: column; gap: 6px; }
+.calculator-salariu-minim-pe-economie-6 { font-weight: 600; color: #0f172a; font-size: 0.95rem; }
+.calculator-salariu-minim-pe-economie-7 { width: 100%; padding: 11px 12px; border: 1.5px solid #64748b; border-radius: 6px; font-size: 1rem; color: #0f172a; background: #ffffff; box-sizing: border-box; }
+.calculator-salariu-minim-pe-economie-7:focus { outline: 3px solid #fcd116; border-color: #002b7f; }
+.calculator-salariu-minim-pe-economie-8 { color: #b91c1c; font-size: 0.875rem; font-weight: 600; margin-top: 4px; }
+.calculator-salariu-minim-pe-economie-9 { margin-top: 20px; padding: 18px; border-radius: 8px; background: #f8fafc; border-left: 5px solid #ce1126; }
+.calculator-salariu-minim-pe-economie-10 { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 12px; }
+.calculator-salariu-minim-pe-economie-11 { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 12px; }
+.calculator-salariu-minim-pe-economie-12 { font-size: 0.82rem; color: #334155; }
+.calculator-salariu-minim-pe-economie-13 { font-size: 1.25rem; font-weight: 700; color: #002b7f; margin-top: 4px; }
+.calculator-salariu-minim-pe-economie-14 { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.calculator-salariu-minim-pe-economie-15 { padding: 10px 16px; border-radius: 6px; border: 1px solid #002b7f; background: #002b7f; color: #ffffff; font-weight: 600; cursor: pointer; }
+.calculator-salariu-minim-pe-economie-16 { margin-top: 24px; line-height: 1.7; color: #1e293b; }
+.calculator-salariu-minim-pe-economie-17 { margin: 24px 0 10px 0; font-size: 1.35rem; color: #002b7f; }
+.calculator-salariu-minim-pe-economie-18 { width: 100%; height: 14px; border-radius: 999px; background: #e2e8f0; overflow: hidden; display: flex; margin-top: 12px; }
+.calculator-salariu-minim-pe-economie-19 { margin-top: 28px; }
+.calculator-salariu-minim-pe-economie-20 { border-bottom: 1px solid #cbd5e1; padding: 10px 0; }
+.calculator-salariu-minim-pe-economie-21 { width: 100%; text-align: left; background: transparent; border: none; padding: 6px 0; font-size: 1rem; font-weight: 600; color: #0f172a; cursor: pointer; }
+.calculator-salariu-minim-pe-economie-22 { padding: 8px 0 12px 0; color: #334155; line-height: 1.65; }
+.calculator-salariu-minim-pe-economie-23 { width: 100%; max-height: 220px; object-fit: cover; border-radius: 8px; margin: 16px 0; }
+
+/* Article Internal & External Links */
+.maintenance-1 { color: #040441; font-size: 0.95rem; line-height: 1.6; }
+.maintenance-1 > p { margin: 8px 0; padding: 0; }
+.maintenance-1 > p:first-child { font-size: 1.05rem; color: #01010c; }
+.maintenance-1 > p:nth-child(2) { margin: 0; }
+.maintenance-1 a { display: block; color: #2563eb !important; font-weight: 700 !important; text-decoration: none !important; line-height: 1.6; margin: 0; padding: 0; transition: color 0.2s ease; }
+.maintenance-1 a:hover { color: #7c3aed !important; text-decoration: underline !important; }

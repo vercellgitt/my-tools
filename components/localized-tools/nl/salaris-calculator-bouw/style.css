@@ -1,0 +1,314 @@
+/* salaris-calculator-bouw - Dutch Salary & Financial Calculator Styles (Zero Tailwind, High Accessibility) */
+
+.salaris-calculator-bouw-1 {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 12px 16px 32px;
+  background-color: #ffffff;
+  color: #111827;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+.salaris-calculator-bouw-2 {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: #0f2c59;
+  margin: 0 0 16px 0;
+  line-height: 1.25;
+  border-bottom: 3px solid #e65100;
+  padding-bottom: 8px;
+}
+
+.salaris-calculator-bouw-3 {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.salaris-calculator-bouw-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.salaris-calculator-bouw-5 {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.salaris-calculator-bouw-6 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #0f2c59;
+}
+
+.salaris-calculator-bouw-7 {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 1.5px solid #94a3b8;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #111827;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.salaris-calculator-bouw-7:focus {
+  outline: none;
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.2);
+}
+
+.salaris-calculator-bouw-8 {
+  color: #dc2626;
+  font-size: 0.82rem;
+  font-weight: 600;
+  min-height: 18px;
+  display: block;
+}
+
+.salaris-calculator-bouw-9 {
+  margin-top: 22px;
+  background-color: #ffffff;
+  border: 2px solid #0f2c59;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.salaris-calculator-bouw-10 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0f2c59;
+  margin: 0 0 14px 0;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 8px;
+}
+
+.salaris-calculator-bouw-11 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+}
+
+.salaris-calculator-bouw-12 {
+  background-color: #f1f5f9;
+  border-left: 4px solid #e65100;
+  padding: 12px 14px;
+  border-radius: 6px;
+}
+
+.salaris-calculator-bouw-13 {
+  font-size: 0.85rem;
+  color: #475569;
+  font-weight: 600;
+  display: block;
+}
+
+.salaris-calculator-bouw-14 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #0f2c59;
+  display: block;
+  margin-top: 2px;
+}
+
+.salaris-calculator-bouw-15 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.salaris-calculator-bouw-16 {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 2px solid #e2e8f0;
+}
+
+.salaris-calculator-bouw-17 {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.92rem;
+}
+
+.salaris-calculator-bouw-18 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.salaris-calculator-bouw-19 {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.salaris-calculator-bouw-20 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.salaris-calculator-bouw-21 {
+  padding: 9px 16px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background-color: #0f2c59;
+  color: #ffffff;
+  transition: background-color 0.2s ease;
+}
+
+.salaris-calculator-bouw-21:hover {
+  background-color: #1e40af;
+}
+
+.salaris-calculator-bouw-22 {
+  padding: 9px 16px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 6px;
+  border: 1.5px solid #0f2c59;
+  cursor: pointer;
+  background-color: #ffffff;
+  color: #0f2c59;
+}
+
+.salaris-calculator-bouw-22:hover {
+  background-color: #f1f5f9;
+}
+
+.salaris-calculator-bouw-23 {
+  margin-top: 28px;
+  font-size: 1rem;
+  color: #1f2937;
+}
+
+.salaris-calculator-bouw-24 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #0f2c59;
+  margin: 26px 0 10px 0;
+}
+
+.salaris-calculator-bouw-25 {
+  margin: 0 0 12px 0;
+}
+
+.salaris-calculator-bouw-26 {
+  margin-top: 28px;
+}
+
+.salaris-calculator-bouw-27 {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.salaris-calculator-bouw-28 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.salaris-calculator-bouw-29 {
+  width: 100%;
+  text-align: left;
+  background-color: #f8fafc;
+  border: none;
+  padding: 14px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f2c59;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.salaris-calculator-bouw-29:hover {
+  background-color: #eff6ff;
+}
+
+.salaris-calculator-bouw-30 {
+  padding: 14px 16px;
+  font-size: 0.95rem;
+  color: #374151;
+  border-top: 1px solid #e2e8f0;
+  background-color: #ffffff;
+}
+
+.salaris-calculator-bouw-31 {
+  margin: 18px 0;
+  text-align: center;
+  background-color: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+  padding: 18px;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+@media print {
+  .salaris-calculator-bouw-3, .salaris-calculator-bouw-20, .salaris-calculator-bouw-26, .maintenance-1 {
+    display: none;
+  }
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

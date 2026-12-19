@@ -1,0 +1,314 @@
+/* vakantiegeld-calculator - Dutch Salary & Financial Calculator Styles (Zero Tailwind, High Accessibility) */
+
+.vakantiegeld-calculator-1 {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 12px 16px 32px;
+  background-color: #ffffff;
+  color: #111827;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+.vakantiegeld-calculator-2 {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: #0f2c59;
+  margin: 0 0 16px 0;
+  line-height: 1.25;
+  border-bottom: 3px solid #e65100;
+  padding-bottom: 8px;
+}
+
+.vakantiegeld-calculator-3 {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.vakantiegeld-calculator-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.vakantiegeld-calculator-5 {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.vakantiegeld-calculator-6 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #0f2c59;
+}
+
+.vakantiegeld-calculator-7 {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 1.5px solid #94a3b8;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #111827;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.vakantiegeld-calculator-7:focus {
+  outline: none;
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.2);
+}
+
+.vakantiegeld-calculator-8 {
+  color: #dc2626;
+  font-size: 0.82rem;
+  font-weight: 600;
+  min-height: 18px;
+  display: block;
+}
+
+.vakantiegeld-calculator-9 {
+  margin-top: 22px;
+  background-color: #ffffff;
+  border: 2px solid #0f2c59;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.vakantiegeld-calculator-10 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0f2c59;
+  margin: 0 0 14px 0;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 8px;
+}
+
+.vakantiegeld-calculator-11 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+}
+
+.vakantiegeld-calculator-12 {
+  background-color: #f1f5f9;
+  border-left: 4px solid #e65100;
+  padding: 12px 14px;
+  border-radius: 6px;
+}
+
+.vakantiegeld-calculator-13 {
+  font-size: 0.85rem;
+  color: #475569;
+  font-weight: 600;
+  display: block;
+}
+
+.vakantiegeld-calculator-14 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #0f2c59;
+  display: block;
+  margin-top: 2px;
+}
+
+.vakantiegeld-calculator-15 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.vakantiegeld-calculator-16 {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 2px solid #e2e8f0;
+}
+
+.vakantiegeld-calculator-17 {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.92rem;
+}
+
+.vakantiegeld-calculator-18 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vakantiegeld-calculator-19 {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.vakantiegeld-calculator-20 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.vakantiegeld-calculator-21 {
+  padding: 9px 16px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background-color: #0f2c59;
+  color: #ffffff;
+  transition: background-color 0.2s ease;
+}
+
+.vakantiegeld-calculator-21:hover {
+  background-color: #1e40af;
+}
+
+.vakantiegeld-calculator-22 {
+  padding: 9px 16px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 6px;
+  border: 1.5px solid #0f2c59;
+  cursor: pointer;
+  background-color: #ffffff;
+  color: #0f2c59;
+}
+
+.vakantiegeld-calculator-22:hover {
+  background-color: #f1f5f9;
+}
+
+.vakantiegeld-calculator-23 {
+  margin-top: 28px;
+  font-size: 1rem;
+  color: #1f2937;
+}
+
+.vakantiegeld-calculator-24 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #0f2c59;
+  margin: 26px 0 10px 0;
+}
+
+.vakantiegeld-calculator-25 {
+  margin: 0 0 12px 0;
+}
+
+.vakantiegeld-calculator-26 {
+  margin-top: 28px;
+}
+
+.vakantiegeld-calculator-27 {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.vakantiegeld-calculator-28 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.vakantiegeld-calculator-29 {
+  width: 100%;
+  text-align: left;
+  background-color: #f8fafc;
+  border: none;
+  padding: 14px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f2c59;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.vakantiegeld-calculator-29:hover {
+  background-color: #eff6ff;
+}
+
+.vakantiegeld-calculator-30 {
+  padding: 14px 16px;
+  font-size: 0.95rem;
+  color: #374151;
+  border-top: 1px solid #e2e8f0;
+  background-color: #ffffff;
+}
+
+.vakantiegeld-calculator-31 {
+  margin: 18px 0;
+  text-align: center;
+  background-color: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+  padding: 18px;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+@media print {
+  .vakantiegeld-calculator-3, .vakantiegeld-calculator-20, .vakantiegeld-calculator-26, .maintenance-1 {
+    display: none;
+  }
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

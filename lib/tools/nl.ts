@@ -9,6 +9,11 @@ import { nlUrenUitrekenTool } from "./localized-tools/nl/uren-uitreken";
 import { nlVakantieUrenUitbetalenBerekenenTool } from "./localized-tools/nl/vakantie-uren-uitbetalen-berekenen";
 import { nlTijdBerekenenMetAfstandEnSnelheidTool } from "./localized-tools/nl/tijd-berekenen-met-afstand-en-snelheid";
 import { nlLeeftijdBerekenenOpDatumTool } from "./localized-tools/nl/leeftijd-berekenen-op-datum";
+import { nlBrutoNettoCalculator } from "./localized-tools/nl/bruto-netto-calculator";
+import { nlNettoNaarBrutoCalculator } from "./localized-tools/nl/netto-naar-bruto-calculator";
+import { nlVakantiegeldCalculator } from "./localized-tools/nl/vakantiegeld-calculator";
+import { nlBrutoNettoCalculatorPensioen } from "./localized-tools/nl/bruto-netto-calculator-pensioen";
+import { nlSalarisCalculatorBouw } from "./localized-tools/nl/salaris-calculator-bouw";
 
 export const dutchToolsRegistry = {
 
@@ -20,7 +25,11 @@ export const dutchToolsRegistry = {
   [nlVakantieUrenUitbetalenBerekenenTool.slug]: nlVakantieUrenUitbetalenBerekenenTool,
   [nlTijdBerekenenMetAfstandEnSnelheidTool.slug]: nlTijdBerekenenMetAfstandEnSnelheidTool,
   [nlLeeftijdBerekenenOpDatumTool.slug]: nlLeeftijdBerekenenOpDatumTool,
-
+  [nlBrutoNettoCalculator.slug]: nlBrutoNettoCalculator,
+  [nlNettoNaarBrutoCalculator.slug]: nlNettoNaarBrutoCalculator,
+  [nlVakantiegeldCalculator.slug]: nlVakantiegeldCalculator,
+  [nlBrutoNettoCalculatorPensioen.slug]: nlBrutoNettoCalculatorPensioen,
+  [nlSalarisCalculatorBouw.slug]: nlSalarisCalculatorBouw,
 
 } satisfies Record<string, ToolDefinition>;
 
