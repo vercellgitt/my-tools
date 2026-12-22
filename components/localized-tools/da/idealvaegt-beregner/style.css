@@ -1,0 +1,347 @@
+.idealvaegt-beregner-1 {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0;
+  background-color: #ffffff;
+  color: #1f2937;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+  line-height: 1.6;
+}
+
+.idealvaegt-beregner-2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #c60c30;
+  margin: 0 0 18px 0;
+  line-height: 1.25;
+}
+
+.idealvaegt-beregner-3 {
+  border: 1px solid #e5e7eb;
+  border-top: 4px solid #c60c30;
+  border-radius: 10px;
+  padding: 20px;
+  background-color: #ffffff;
+  margin-bottom: 28px;
+}
+
+.idealvaegt-beregner-4 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #f3f4f6;
+  padding-bottom: 14px;
+}
+
+.idealvaegt-beregner-5 {
+  padding: 9px 18px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: #f9fafb;
+  color: #1f2937;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.idealvaegt-beregner-5:hover,
+.idealvaegt-beregner-5:focus-visible {
+  border-color: #c60c30;
+  outline: 2px solid #c60c30;
+  outline-offset: 1px;
+}
+
+.idealvaegt-beregner-6 {
+  background-color: #c60c30;
+  color: #ffffff;
+  border-color: #c60c30;
+}
+
+.idealvaegt-beregner-7 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.idealvaegt-beregner-8 {
+  display: flex;
+  flex-direction: column;
+}
+
+.idealvaegt-beregner-9 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.idealvaegt-beregner-10 {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  font-size: 1rem;
+  color: #111827;
+  background-color: #ffffff;
+  border: 1px solid #9ca3af;
+  border-radius: 6px;
+}
+
+.idealvaegt-beregner-10:focus {
+  outline: none;
+  border-color: #c60c30;
+  box-shadow: 0 0 0 3px rgba(198, 12, 48, 0.15);
+}
+
+.idealvaegt-beregner-11 {
+  color: #b91c1c;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin: 5px 0 0 0;
+  min-height: 1.2em;
+}
+
+.idealvaegt-beregner-12 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.idealvaegt-beregner-13 {
+  margin-top: 22px;
+  padding: 20px;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+}
+
+.idealvaegt-beregner-14 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.idealvaegt-beregner-15 {
+  font-size: 2.1rem;
+  font-weight: 800;
+  color: #c60c30;
+  margin: 0;
+}
+
+.idealvaegt-beregner-16 {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #1f2937;
+}
+
+.idealvaegt-beregner-17 {
+  position: relative;
+  height: 16px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #2563eb 0%, #16a34a 35%, #16a34a 65%, #d97706 85%, #c60c30 100%);
+  margin: 18px 0 8px 0;
+}
+
+.idealvaegt-beregner-18 {
+  position: absolute;
+  top: -5px;
+  width: 6px;
+  height: 26px;
+  background-color: #111827;
+  border: 2px solid #ffffff;
+  border-radius: 3px;
+  transform: translateX(-50%);
+}
+
+.idealvaegt-beregner-19 {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: #374151;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.idealvaegt-beregner-20 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.idealvaegt-beregner-21 {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.idealvaegt-beregner-22 {
+  display: block;
+  font-size: 0.82rem;
+  color: #4b5563;
+  margin-bottom: 4px;
+}
+
+.idealvaegt-beregner-23 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.idealvaegt-beregner-24 {
+  margin-top: 16px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 14px;
+  overflow-x: auto;
+}
+
+.idealvaegt-beregner-25 {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.idealvaegt-beregner-25 th,
+.idealvaegt-beregner-25 td {
+  padding: 9px 10px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.idealvaegt-beregner-25 th {
+  color: #c60c30;
+  font-weight: 700;
+}
+
+.idealvaegt-beregner-26 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.idealvaegt-beregner-27 {
+  padding: 9px 16px;
+  background-color: #c60c30;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.idealvaegt-beregner-28 {
+  padding: 9px 16px;
+  background-color: #ffffff;
+  color: #111827;
+  border: 1px solid #9ca3af;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.idealvaegt-beregner-29 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #c60c30;
+  margin: 26px 0 10px 0;
+}
+
+.idealvaegt-beregner-30 {
+  font-size: 1rem;
+  color: #374151;
+  margin: 0 0 14px 0;
+}
+
+.idealvaegt-beregner-32 {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.idealvaegt-beregner-33 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.idealvaegt-beregner-34 {
+  width: 100%;
+  text-align: left;
+  padding: 14px 16px;
+  background-color: #f9fafb;
+  border: none;
+  color: #111827;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.idealvaegt-beregner-34:hover,
+.idealvaegt-beregner-34:focus-visible {
+  background-color: #fef2f2;
+  color: #c60c30;
+  outline: none;
+}
+
+.idealvaegt-beregner-35 {
+  padding: 14px 16px;
+  color: #374151;
+  font-size: 0.96rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

@@ -10,10 +10,12 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@breezystack/lamejs": "^1.2.7",
     "adhan": "^4.4.6",
     "isomorphic-dompurify": "^4.7.0",
     "jspdf": "^4.2.1",
     "jszip": "^3.10.2",
+    "kokoro-js": "^1.2.1",
     "next": "16.4.6",
     "pdfjs-dist": "^6.5.438",
     "react": "19.3.1",

@@ -1,0 +1,328 @@
+/* bmi-kalkulator-barn - Clean Norwegian palette (no flags) */
+.bmi-kalkulator-barn-1 {
+  background: #ffffff;
+  color: #0f172a;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+  box-sizing: border-box;
+  line-height: 1.6;
+}
+
+.bmi-kalkulator-barn-2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 800;
+  color: #00205b;
+  margin: 0 0 16px 0;
+  line-height: 1.25;
+}
+
+.bmi-kalkulator-barn-3 {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-top: 4px solid #00205b;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.bmi-kalkulator-barn-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.bmi-kalkulator-barn-5 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bmi-kalkulator-barn-6 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #00205b;
+}
+
+.bmi-kalkulator-barn-7 {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  color: #0f172a;
+  background: #ffffff;
+  border: 1.5px solid #94a3b8;
+  border-radius: 8px;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bmi-kalkulator-barn-7:focus {
+  outline: none;
+  border-color: #00205b;
+  box-shadow: 0 0 0 3px rgba(0, 32, 91, 0.15);
+}
+
+.bmi-kalkulator-barn-8 {
+  color: #ba0c2f;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin: 2px 0 0 0;
+  min-height: 1.1em;
+}
+
+.bmi-kalkulator-barn-9 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.bmi-kalkulator-barn-10 {
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 6px;
+  border: 1.5px solid #00205b;
+  background: #ffffff;
+  color: #00205b;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.bmi-kalkulator-barn-10-active {
+  background: #00205b;
+  color: #ffffff;
+}
+
+.bmi-kalkulator-barn-11 {
+  margin-top: 20px;
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-left: 5px solid #00205b;
+  border-radius: 8px;
+}
+
+.bmi-kalkulator-barn-12 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.bmi-kalkulator-barn-13 {
+  background: #f1f5f9;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.bmi-kalkulator-barn-14 {
+  font-size: 0.82rem;
+  color: #475569;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+}
+
+.bmi-kalkulator-barn-15 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #00205b;
+  margin: 0;
+}
+
+.bmi-kalkulator-barn-16 {
+  position: relative;
+  height: 18px;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    #3b82f6 0%,
+    #3b82f6 18.5%,
+    #10b981 18.5%,
+    #10b981 50%,
+    #f59e0b 50%,
+    #f59e0b 70%,
+    #ba0c2f 70%,
+    #ba0c2f 100%
+  );
+  margin: 14px 0 8px 0;
+}
+
+.bmi-kalkulator-barn-17 {
+  position: absolute;
+  top: -5px;
+  width: 6px;
+  height: 28px;
+  background: #0f172a;
+  border: 2px solid #ffffff;
+  border-radius: 4px;
+  transform: translateX(-50%);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.bmi-kalkulator-barn-18 {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: #334155;
+  font-weight: 600;
+}
+
+.bmi-kalkulator-barn-19 {
+  margin-top: 14px;
+  padding: 12px 14px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-left: 4px solid #ba0c2f;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #7f1d1d;
+}
+
+.bmi-kalkulator-barn-20 {
+  margin-top: 14px;
+  padding: 10px 18px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: #ba0c2f;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.bmi-kalkulator-barn-20:hover {
+  background: #8f0823;
+}
+
+.bmi-kalkulator-barn-21 {
+  margin: 24px 0;
+  color: #1e293b;
+}
+
+.bmi-kalkulator-barn-21 h2 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #00205b;
+  margin: 22px 0 10px 0;
+}
+
+.bmi-kalkulator-barn-21 p {
+  margin: 0 0 12px 0;
+  font-size: 1rem;
+}
+
+.bmi-kalkulator-barn-22 {
+  margin: 24px 0;
+  padding: 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.bmi-kalkulator-barn-23 {
+  margin-top: 28px;
+}
+
+.bmi-kalkulator-barn-23 h2 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #00205b;
+  margin-bottom: 14px;
+}
+
+.bmi-kalkulator-barn-24 {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.bmi-kalkulator-barn-25 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.bmi-kalkulator-barn-26 {
+  width: 100%;
+  text-align: left;
+  background: #f8fafc;
+  color: #00205b;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 14px 16px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.bmi-kalkulator-barn-26:hover {
+  background: #eff6ff;
+}
+
+.bmi-kalkulator-barn-27 {
+  padding: 14px 16px;
+  font-size: 0.96rem;
+  color: #1e293b;
+  border-top: 1px solid #e2e8f0;
+  margin: 0;
+}
+
+.bmi-kalkulator-barn-28 {
+  margin-top: 14px;
+  padding: 12px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  color: #1e3a8a;
+}
+
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-top: 2rem;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+  font-weight: 700;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}
+

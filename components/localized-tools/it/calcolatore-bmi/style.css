@@ -1,0 +1,215 @@
+/* Italian Tricolore Accessible Utility Styles - calcolatore-bmi */
+.calcolatore-bmi-1 {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+  background: #ffffff;
+  color: #111827;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.calcolatore-bmi-2 {
+  font-size: 1.85rem;
+  line-height: 1.25;
+  margin: 0 0 18px;
+  color: #0f172a;
+  border-left: 5px solid #008c45;
+  padding-left: 12px;
+}
+
+.calcolatore-bmi-3 {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-top: 4px solid #cd212a;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.calcolatore-bmi-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+}
+
+.calcolatore-bmi-5 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.calcolatore-bmi-6 {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #0f172a;
+}
+
+.calcolatore-bmi-7,
+.calcolatore-bmi-8 {
+  padding: 10px 12px;
+  border: 1.5px solid #475569;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 1rem;
+}
+
+.calcolatore-bmi-7:focus,
+.calcolatore-bmi-8:focus {
+  outline: 3px solid #008c45;
+  outline-offset: 1px;
+}
+
+.calcolatore-bmi-9 {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 6px;
+  background: #fef2f2;
+  border: 1px solid #cd212a;
+  color: #7f1d1d;
+  font-weight: 600;
+}
+
+.calcolatore-bmi-10 {
+  margin-top: 18px;
+  padding: 18px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+}
+
+.calcolatore-bmi-11 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.calcolatore-bmi-12 {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #0f172a;
+  background: #008c45;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.calcolatore-bmi-13 {
+  width: 100%;
+  height: 14px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #2563eb 0%, #008c45 45%, #eab308 72%, #cd212a 100%);
+  position: relative;
+  margin: 12px 0;
+}
+
+.calcolatore-bmi-14 {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.calcolatore-bmi-14 th,
+.calcolatore-bmi-14 td {
+  border: 1px solid #cbd5e1;
+  padding: 8px 10px;
+  text-align: left;
+  font-size: 0.92rem;
+}
+
+.calcolatore-bmi-15 {
+  margin-top: 28px;
+}
+
+.calcolatore-bmi-16 {
+  font-size: 1.35rem;
+  margin: 22px 0 10px;
+  color: #0f172a;
+}
+
+.calcolatore-bmi-17 {
+  margin: 0 0 12px;
+  line-height: 1.65;
+  color: #1f2937;
+}
+
+.calcolatore-bmi-18 {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 16px 0;
+  border: 1px solid #e2e8f0;
+}
+
+.calcolatore-bmi-19 {
+  margin-top: 28px;
+}
+
+.calcolatore-bmi-20 {
+  border-bottom: 1px solid #cbd5e1;
+  padding: 10px 0;
+}
+
+.calcolatore-bmi-21 {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  padding: 6px 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f172a;
+  cursor: pointer;
+}
+
+.calcolatore-bmi-22 {
+  padding: 8px 0 12px;
+  line-height: 1.65;
+  color: #1f2937;
+}
+
+
+.calcolatore-bmi-warn {
+  font-size: 0.85rem;
+  color: #b91c1c;
+  font-weight: 600;
+  margin-top: 2px;
+  line-height: 1.3;
+}
+
+/* Article Internal & External Links */
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

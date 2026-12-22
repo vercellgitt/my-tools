@@ -1,0 +1,341 @@
+/* components/localized-tools/sv/bmi-kalkylatorn/style.css */
+
+.bmi-kalkylatorn-1 {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 20px 16px 48px;
+  background-color: #ffffff;
+  color: #0f172a;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.bmi-kalkylatorn-2 {
+  font-size: clamp(1.65rem, 3vw, 2.35rem);
+  font-weight: 700;
+  color: #005293;
+  margin: 0 0 20px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.bmi-kalkylatorn-3 {
+  background: #ffffff;
+  border: 2px solid #005293;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 6px 24px rgba(0, 82, 147, 0.08);
+}
+
+.bmi-kalkylatorn-4 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 18px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.bmi-kalkylatorn-5 {
+  display: inline-flex;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #005293;
+}
+
+.bmi-kalkylatorn-6 {
+  background: #ffffff;
+  color: #005293;
+  border: none;
+  padding: 9px 14px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.bmi-kalkylatorn-6:hover,
+.bmi-kalkylatorn-6:focus-visible {
+  background: #e6f0f8;
+  outline: 2px solid #005293;
+  outline-offset: -2px;
+}
+
+.bmi-kalkylatorn-7 {
+  background: #005293;
+  color: #ffffff;
+}
+
+.bmi-kalkylatorn-8 {
+  background: #fecc02;
+  color: #0f172a;
+  border: 1px solid #d4aa00;
+  border-radius: 8px;
+  padding: 9px 16px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.bmi-kalkylatorn-8:hover,
+.bmi-kalkylatorn-8:focus-visible {
+  background: #f0be00;
+  outline: 2px solid #005293;
+  outline-offset: 2px;
+}
+
+.bmi-kalkylatorn-9 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.bmi-kalkylatorn-10 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bmi-kalkylatorn-11 {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.bmi-kalkylatorn-12,
+.bmi-kalkylatorn-13 {
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 1.5px solid #64748b;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 0.98rem;
+  box-sizing: border-box;
+}
+
+.bmi-kalkylatorn-12:focus,
+.bmi-kalkylatorn-13:focus {
+  outline: none;
+  border-color: #005293;
+  box-shadow: 0 0 0 3px rgba(0, 82, 147, 0.2);
+}
+
+.bmi-kalkylatorn-14 {
+  border-color: #b91c1c;
+  background: #fef2f2;
+}
+
+.bmi-kalkylatorn-15 {
+  color: #b91c1c;
+  font-size: 0.84rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.bmi-kalkylatorn-16 {
+  display: flex;
+  gap: 8px;
+}
+
+.bmi-kalkylatorn-17 {
+  margin-top: 24px;
+  padding: 20px;
+  border-radius: 10px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+}
+
+.bmi-kalkylatorn-18 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.bmi-kalkylatorn-19 {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-left: 5px solid #005293;
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+.bmi-kalkylatorn-20 {
+  font-size: 0.82rem;
+  color: #475569;
+  margin: 0 0 4px;
+}
+
+.bmi-kalkylatorn-21 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #005293;
+  margin: 0;
+}
+
+.bmi-kalkylatorn-22 {
+  margin-top: 18px;
+}
+
+.bmi-kalkylatorn-23 {
+  position: relative;
+  height: 16px;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    #0284c7 0%,
+    #0284c7 18%,
+    #16a34a 18%,
+    #16a34a 45%,
+    #eab308 45%,
+    #eab308 68%,
+    #ea580c 68%,
+    #ea580c 84%,
+    #b91c1c 84%,
+    #b91c1c 100%
+  );
+  margin: 10px 0 14px;
+}
+
+.bmi-kalkylatorn-24 {
+  position: absolute;
+  top: -5px;
+  width: 6px;
+  height: 26px;
+  background: #0f172a;
+  border: 2px solid #fecc02;
+  border-radius: 4px;
+  transform: translateX(-50%);
+  transition: left 0.35s ease;
+}
+
+.bmi-kalkylatorn-25 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.bmi-kalkylatorn-26 {
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+}
+
+.bmi-kalkylatorn-27 {
+  margin-top: 32px;
+}
+
+.bmi-kalkylatorn-27 h2 {
+  font-size: 1.45rem;
+  color: #005293;
+  margin: 28px 0 10px;
+  border-bottom: 2px solid #fecc02;
+  padding-bottom: 4px;
+}
+
+.bmi-kalkylatorn-27 p {
+  margin: 0 0 14px;
+  color: #1e293b;
+}
+
+.bmi-kalkylatorn-28 {
+  margin: 20px 0;
+  padding: 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: #f8fafc;
+  text-align: center;
+}
+
+.bmi-kalkylatorn-29 {
+  margin-top: 36px;
+}
+
+.bmi-kalkylatorn-30 {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.bmi-kalkylatorn-30 h3 {
+  margin: 0;
+  font-size: 1.02rem;
+}
+
+.bmi-kalkylatorn-31 {
+  width: 100%;
+  text-align: left;
+  background: #f8fafc;
+  color: #005293;
+  border: none;
+  padding: 14px 16px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bmi-kalkylatorn-31:hover,
+.bmi-kalkylatorn-31:focus-visible {
+  background: #e6f0f8;
+  outline: 2px solid #005293;
+  outline-offset: -2px;
+}
+
+.bmi-kalkylatorn-32 {
+  padding: 14px 16px;
+  border-top: 1px solid #e2e8f0;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 0.96rem;
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

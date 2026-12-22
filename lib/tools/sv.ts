@@ -7,6 +7,7 @@ import { svRaknaArbetstimmar } from "./localized-tools/sv/räkna-arbetstimmar";
 import { svVeckoNummer } from "./localized-tools/sv/vecko-nummer";
 import { svKalenderVeckonummer } from "./localized-tools/sv/kalender-med-veckonummer";
 import { svGravidVecka } from "./localized-tools/sv/räkna-ut-gravid-vecka";
+import { svBmiCalculator } from "./localized-tools/sv/bmi-kalkylatorn";
 
 export const swedishToolsRegistry = {
 
@@ -16,7 +17,7 @@ export const swedishToolsRegistry = {
   [svVeckoNummer.slug]: svVeckoNummer,
   [svKalenderVeckonummer.slug]: svKalenderVeckonummer,
   [svGravidVecka.slug]: svGravidVecka,
-
+  [svBmiCalculator.slug]: svBmiCalculator,
 
 } satisfies Record<string, ToolDefinition>;
 

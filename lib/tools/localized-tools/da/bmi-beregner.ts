@@ -1,0 +1,48 @@
+import { daBmiBeregnerFaqs } from "@/components/localized-tools/da/bmi-beregner/faq";
+
+export const daBmiBeregner = {
+  slug: "bmi-beregner",
+  translationKey: "bmi-beregner",
+  title: "BMI Beregner",
+  description:
+    "Beregn dit BMI automatisk i realtid med alder og køn. Se sundt vægtinterval, BMI kategori, formel og dynamisk skala helt gratis.",
+  isFree: true,
+  seoConfig: {
+    metaTitle: "BMI Beregner – Beregn dit BMI med alder og køn online",
+    metaDescription:
+      "Gratis BMI beregner til mænd og kvinder. Udregn dit BMI tal automatisk med alder, højde og vægt. Se sundt vægtinterval, kategori og BMI formel med det samme.",
+    keywords: [
+      "bmi beregner",
+      "bmi udregner",
+      "bmi udregning",
+      "bmiberegner",
+      "mål af bmi",
+      "bmi beregner mand",
+      "bmi beregner kvinde",
+      "udregning af bmi",
+      "bmi måler",
+      "beregning af bmi",
+      "mål bmi",
+      "ny bmi beregner kvinder",
+      "beregne bmi",
+      "beregn bmi kvinde",
+      "udregne bmi",
+      "bmi tal",
+      "bmi beregner med alder",
+      "beregn dit bmi",
+      "beregn bmi mand",
+      "beregn bmi alder",
+      "beregn bmi formel",
+      "beregnbmi",
+      "beregning af bmi formel",
+      "beregning af bmi kvinder",
+      "beregning af bmi mænd",
+      "beregning bmi formel",
+      "bmi beregner alder",
+      "bmi beregner for kvinder",
+    ],
+    h1Title: "BMI Beregner – Beregn dit BMI tal automatisk med alder og køn",
+    faqs: daBmiBeregnerFaqs,
+  },
+  load: () => import("@/components/localized-tools/da/bmi-beregner"),
+};

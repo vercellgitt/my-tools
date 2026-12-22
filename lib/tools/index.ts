@@ -13,6 +13,7 @@ import { formatPngToJpg } from "./image-pdf/format-png-to-jpg";
 import { photoImageResizer } from "./image-pdf/photo-image-resizer";
 import { letterCaseConverter } from "./all-etc-tools/letter-case-converter";
 import { bodyMassIndexCalculatorBmi } from "./all-calculator/body-mass-index-calculator-bmi";
+import { textToSpeechMp3 } from "./text-to-speech/text-to-speech-mp3";
 
 // All Calculator 👇
 import { volumeDensityMassCalculator } from "./all-calculator/volume-density-mass-calculator";
@@ -65,7 +66,7 @@ export const toolsRegistry = {
   "photo-image-resizer": photoImageResizer,
   "letter-case-converter": letterCaseConverter,
   "body-mass-index-calculator-bmi": bodyMassIndexCalculatorBmi,
-
+  "online-text-to-voice-text-to-audio-text-to-speech": textToSpeechMp3,
   // All Calculator 👇
   "volume-density-mass-calculator": volumeDensityMassCalculator,
   "calculating-density-formula": calculatingDensityFormula,

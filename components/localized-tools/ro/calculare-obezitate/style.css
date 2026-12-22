@@ -1,0 +1,325 @@
+/* calculare-obezitate - Romanian Palette (Blue #002B7F, Gold #FCD116, Red #CE1126) */
+.calculare-obezitate-1 {
+  background-color: #ffffff;
+  color: #0f172a;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 16px;
+  line-height: 1.6;
+}
+
+.calculare-obezitate-2 {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: #002B7F;
+  margin: 0 0 18px 0;
+  padding-bottom: 10px;
+  border-bottom: 4px solid #FCD116;
+  line-height: 1.25;
+}
+
+.calculare-obezitate-3 {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-top: 4px solid #002B7F;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.calculare-obezitate-4 {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.calculare-obezitate-5 {
+  padding: 8px 16px;
+  border: 2px solid #002B7F;
+  background: #ffffff;
+  color: #002B7F;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.92rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.calculare-obezitate-5-active {
+  background: #002B7F;
+  color: #ffffff;
+}
+
+.calculare-obezitate-6 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.calculare-obezitate-7 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.calculare-obezitate-8 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.calculare-obezitate-9 {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 2px solid #94a3b8;
+  border-radius: 6px;
+  font-size: 1rem;
+  color: #0f172a;
+  background: #ffffff;
+  transition: border-color 0.2s ease;
+}
+
+.calculare-obezitate-9:focus {
+  outline: none;
+  border-color: #002B7F;
+  box-shadow: 0 0 0 3px rgba(0, 43, 127, 0.15);
+}
+
+.calculare-obezitate-9-error {
+  border-color: #CE1126;
+}
+
+.calculare-obezitate-10 {
+  color: #CE1126;
+  font-size: 0.84rem;
+  font-weight: 600;
+  margin: 2px 0 0 0;
+  min-height: 1.1rem;
+}
+
+.calculare-obezitate-11 {
+  margin-top: 20px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-left: 6px solid #002B7F;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.calculare-obezitate-12 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #002B7F;
+  margin: 0 0 4px 0;
+}
+
+.calculare-obezitate-13 {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.calculare-obezitate-14 {
+  width: 100%;
+  height: 14px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #0284c7 0%, #16a34a 25%, #eab308 55%, #f97316 75%, #CE1126 100%);
+  position: relative;
+  margin: 14px 0 8px 0;
+}
+
+.calculare-obezitate-15 {
+  position: absolute;
+  top: -5px;
+  width: 6px;
+  height: 24px;
+  background: #0f172a;
+  border: 2px solid #ffffff;
+  border-radius: 3px;
+  transform: translateX(-50%);
+}
+
+.calculare-obezitate-16 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.calculare-obezitate-17 {
+  background: #f1f5f9;
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+.calculare-obezitate-18 {
+  font-size: 0.82rem;
+  color: #475569;
+  margin: 0 0 4px 0;
+}
+
+.calculare-obezitate-19 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.calculare-obezitate-20 {
+  background: #fffbeb;
+  border: 1px solid #FCD116;
+  border-left: 5px solid #CE1126;
+  padding: 12px 14px;
+  border-radius: 6px;
+  margin-top: 14px;
+  font-size: 0.9rem;
+  color: #1e293b;
+}
+
+.calculare-obezitate-21 {
+  margin-top: 16px;
+  padding: 9px 18px;
+  background: #CE1126;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+
+.calculare-obezitate-21:hover {
+  background: #a50e1e;
+}
+
+.calculare-obezitate-22 {
+  margin: 24px 0;
+}
+
+.calculare-obezitate-22 h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #002B7F;
+  margin: 22px 0 10px 0;
+  padding-left: 10px;
+  border-left: 4px solid #FCD116;
+}
+
+.calculare-obezitate-22 p {
+  font-size: 1rem;
+  color: #334155;
+  margin: 0 0 12px 0;
+}
+
+.calculare-obezitate-23 {
+  margin: 24px 0;
+  text-align: center;
+}
+
+.calculare-obezitate-24 {
+  margin-top: 28px;
+}
+
+.calculare-obezitate-24 h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #002B7F;
+  margin-bottom: 14px;
+}
+
+.calculare-obezitate-25 {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.calculare-obezitate-26 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.calculare-obezitate-27 {
+  width: 100%;
+  text-align: left;
+  background: #f8fafc;
+  border: none;
+  padding: 14px 16px;
+  font-weight: 700;
+  color: #002B7F;
+  font-size: 0.98rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.calculare-obezitate-27:hover {
+  background: #eef2ff;
+}
+
+.calculare-obezitate-28 {
+  padding: 14px 16px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 0.95rem;
+  border-top: 1px solid #e2e8f0;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .calculare-obezitate-1 {
+    padding: 12px;
+  }
+  .calculare-obezitate-2 {
+    font-size: 1.45rem;
+  }
+  .calculare-obezitate-3 {
+    padding: 14px;
+  }
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

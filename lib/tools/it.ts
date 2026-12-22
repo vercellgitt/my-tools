@@ -22,6 +22,11 @@ import { itCalcolaTfrNettoDaLordo } from "./localized-tools/it/calcola-tfr-netto
 import { itBustaPagaCalcoloFerie } from "./localized-tools/it/busta-paga-calcolo-ferie";
 import { itCalcolarePagaOraria } from "./localized-tools/it/calcolare-paga-oraria";
 import { itCalcoloDellaTredicesimaMensilita } from "./localized-tools/it/calcolo-della-tredicesima-mensilita";
+import { calcolatoreBmi } from "./localized-tools/it/calcolatore-bmi";
+import { calcoloPesoIdeale } from "./localized-tools/it/calcolo-peso-ideale";
+import { calcoloPesoForma } from "./localized-tools/it/calcolo-peso-forma";
+import { calcolatoreMassaGrassa } from "./localized-tools/it/calcolatore-massa-grassa";
+import { calcolatoreDeficitCalorico } from "./localized-tools/it/calcolare-deficit-calorico";
 
 export const italianToolsRegistry = {
 
@@ -46,6 +51,11 @@ export const italianToolsRegistry = {
   [itBustaPagaCalcoloFerie.slug]: itBustaPagaCalcoloFerie,
   [itCalcolarePagaOraria.slug]: itCalcolarePagaOraria,
   [itCalcoloDellaTredicesimaMensilita.slug]: itCalcoloDellaTredicesimaMensilita,
+  [calcolatoreBmi.slug]: calcolatoreBmi,
+  [calcoloPesoIdeale.slug]: calcoloPesoIdeale,
+  [calcoloPesoForma.slug]: calcoloPesoForma,
+  [calcolatoreMassaGrassa.slug]: calcolatoreMassaGrassa,
+  [calcolatoreDeficitCalorico.slug]: calcolatoreDeficitCalorico,
 
 } satisfies Record<string, ToolDefinition>;
 

@@ -23,6 +23,12 @@ import { calculatorSalariuNetCuBonuriDeMasa } from "./localized-tools/ro/calcula
 import { calculatorSalariuAvansatCuSporuri } from "./localized-tools/ro/calculator-salariu-avansat-cu-sporuri";
 import { calculatorDeducerePersonala } from "./localized-tools/ro/calculator-deducere-personala";
 import { calculatorVenitNet } from "./localized-tools/ro/calculator-venit-net";
+import { roCalculatorImc } from "./localized-tools/ro/calculator-imc";
+import { roCalculImcFemei } from "./localized-tools/ro/calcul-imc-femei";
+import { roCalculImcBarbati } from "./localized-tools/ro/calcul-imc-barbati";
+import { roCalculatorImcVarsta } from "./localized-tools/ro/calculator-indice-masa-corporala-in-functie-de-varsta";
+import { roCalculareGreutateaIdeala } from "./localized-tools/ro/calculare-greutatea-ideala";
+import { roCalculareObezitate } from "./localized-tools/ro/calculare-obezitate";
 
 export const romanianToolsRegistry = {
 
@@ -48,7 +54,12 @@ export const romanianToolsRegistry = {
   [calculatorSalariuAvansatCuSporuri.slug]: calculatorSalariuAvansatCuSporuri,
   [calculatorDeducerePersonala.slug]: calculatorDeducerePersonala,
   [calculatorVenitNet.slug]: calculatorVenitNet,
-
+  [roCalculatorImc.slug]: roCalculatorImc,
+  [roCalculImcFemei.slug]: roCalculImcFemei,
+  [roCalculImcBarbati.slug]: roCalculImcBarbati,
+  [roCalculatorImcVarsta.slug]: roCalculatorImcVarsta,
+  [roCalculareGreutateaIdeala.slug]: roCalculareGreutateaIdeala,
+  [roCalculareObezitate.slug]: roCalculareObezitate,
 
 } satisfies Record<string, ToolDefinition>;
 
