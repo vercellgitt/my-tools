@@ -1,0 +1,33 @@
+export const hourlyRateCalculator = {
+  slug: "hourly-rate-calculator",
+  translationKey: "hourly-rate-calculator",
+  title: "Hourly Rate Calculator – Find Your True Pay Rate Per Hour",
+  description:
+    "Calculate your base and effective hourly rate from total earnings, hours and minutes worked, bonuses, and overtime earnings automatically.",
+  keywords: [
+    "hourly rate calculator",
+    "calculate my pay rate",
+    "calculate pay rate per hour",
+    "calculate wages per hour",
+    "rate of pay calculator",
+    "salary to hourly paycheck calculator",
+    "calculate my hourly rate",
+    "work out hourly rate",
+    "determine hourly rate",
+    "determine hourly wage",
+    "figure out hourly salary",
+    "figure out hourly wage",
+    "figuring hourly pay",
+    "hourly rate cal",
+    "calculating my hourly rate",
+    "estimator pay rate",
+    "figure hourly rate",
+    "pay rate finder",
+    "salary estimator hourly",
+    "salary pay to hourly",
+    "work out hourly pay",
+    "work out my hourly pay",
+  ],
+  load: () =>
+    import("@/components/tools/all-calculator/hourly-rate-calculator"),
+};

@@ -1,0 +1,326 @@
+/* Styles scoped for taux-horaire-net-en-brut - French palette (Bleu #002395, Blanc #ffffff, Rouge #ce1126) */
+.taux-horaire-net-en-brut-1 {
+  width: 100%;
+  max-width: 100%;
+  background: #ffffff;
+  color: #111827;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+.taux-horaire-net-en-brut-2 {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: #002395;
+  margin: 0 0 18px 0;
+  line-height: 1.25;
+  border-left: 4px solid #ce1126;
+  padding-left: 12px;
+}
+
+.taux-horaire-net-en-brut-3 {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-top: 4px solid #002395;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.taux-horaire-net-en-brut-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+}
+
+.taux-horaire-net-en-brut-5 {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.taux-horaire-net-en-brut-6 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.taux-horaire-net-en-brut-7 {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #94a3b8;
+  border-radius: 6px;
+  font-size: 1rem;
+  color: #0f172a;
+  background: #ffffff;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.taux-horaire-net-en-brut-7:focus {
+  outline: none;
+  border-color: #002395;
+  box-shadow: 0 0 0 3px rgba(0, 35, 149, 0.15);
+}
+
+.taux-horaire-net-en-brut-8 {
+  color: #ce1126;
+  font-size: 0.82rem;
+  font-weight: 600;
+  min-height: 18px;
+  margin: 0;
+}
+
+.taux-horaire-net-en-brut-9 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.taux-horaire-net-en-brut-10 {
+  padding: 9px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  background: #002395;
+  color: #ffffff;
+  transition: opacity 0.2s ease;
+}
+
+.taux-horaire-net-en-brut-10:hover {
+  opacity: 0.9;
+}
+
+.taux-horaire-net-en-brut-11 {
+  background: #ce1126;
+}
+
+.taux-horaire-net-en-brut-12 {
+  background: #334155;
+}
+
+.taux-horaire-net-en-brut-13 {
+  background: #ffffff;
+  border: 1.5px solid #002395;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.taux-horaire-net-en-brut-14 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #002395;
+  margin: 0 0 14px 0;
+}
+
+.taux-horaire-net-en-brut-15 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.taux-horaire-net-en-brut-16 {
+  background: #f1f5f9;
+  border-left: 4px solid #002395;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.taux-horaire-net-en-brut-17 {
+  font-size: 0.85rem;
+  color: #475569;
+  margin: 0 0 4px 0;
+}
+
+.taux-horaire-net-en-brut-18 {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+}
+
+.taux-horaire-net-en-brut-19 {
+  margin: 18px 0;
+}
+
+.taux-horaire-net-en-brut-20 {
+  width: 100%;
+  height: 22px;
+  background: #e2e8f0;
+  border-radius: 11px;
+  overflow: hidden;
+  display: flex;
+}
+
+.taux-horaire-net-en-brut-21 {
+  height: 100%;
+  background: #002395;
+  transition: width 0.3s ease;
+}
+
+.taux-horaire-net-en-brut-22 {
+  height: 100%;
+  background: #ce1126;
+  transition: width 0.3s ease;
+}
+
+.taux-horaire-net-en-brut-23 {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 6px;
+  color: #334155;
+}
+
+.taux-horaire-net-en-brut-24 {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+  font-size: 0.92rem;
+}
+
+.taux-horaire-net-en-brut-24 th,
+.taux-horaire-net-en-brut-24 td {
+  border: 1px solid #cbd5e1;
+  padding: 9px 12px;
+  text-align: left;
+}
+
+.taux-horaire-net-en-brut-24 th {
+  background: #002395;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.taux-horaire-net-en-brut-24 tr:nth-child(even) td {
+  background: #f8fafc;
+}
+
+.taux-horaire-net-en-brut-25 {
+  margin-top: 28px;
+  color: #1e293b;
+}
+
+.taux-horaire-net-en-brut-25 h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #002395;
+  margin: 22px 0 10px 0;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 6px;
+}
+
+.taux-horaire-net-en-brut-25 p {
+  margin: 0 0 12px 0;
+}
+
+.taux-horaire-net-en-brut-26 {
+  margin-top: 28px;
+}
+
+.taux-horaire-net-en-brut-26 h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #002395;
+  margin: 0 0 14px 0;
+}
+
+.taux-horaire-net-en-brut-27 {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.taux-horaire-net-en-brut-28 {
+  margin: 0;
+}
+
+.taux-horaire-net-en-brut-29 {
+  width: 100%;
+  text-align: left;
+  background: #f8fafc;
+  border: none;
+  padding: 13px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f172a;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.taux-horaire-net-en-brut-29:hover {
+  background: #eff6ff;
+  color: #002395;
+}
+
+.taux-horaire-net-en-brut-30 {
+  padding: 14px 16px;
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  color: #334155;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 640px) {
+  .taux-horaire-net-en-brut-2 {
+    font-size: 1.45rem;
+  }
+  .taux-horaire-net-en-brut-3, .taux-horaire-net-en-brut-13 {
+    padding: 14px;
+  }
+  .taux-horaire-net-en-brut-24 th, .taux-horaire-net-en-brut-24 td {
+    padding: 7px 8px;
+    font-size: 0.85rem;
+  }
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-top: 28px;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+  font-weight: 700;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}
+

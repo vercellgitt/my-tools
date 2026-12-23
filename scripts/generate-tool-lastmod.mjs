@@ -182,14 +182,19 @@ function generateLastmod() {
     detected++;
 
     try {
-      const log = git([
-        "log",
-        "-1",
-        "--format=%H|%cI",
-        "--",
-        filePath,
-        componentPath,
-      ]);
+     const componentDir = relativePath(
+  path.dirname(component)
+);
+
+const log = git([
+  "log",
+  "-1",
+  "--format=%H|%cI",
+  "--",
+  filePath,
+  componentPath,
+  componentDir,
+]);
 
       if (!log) {
         skipped.push({

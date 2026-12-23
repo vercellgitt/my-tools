@@ -1,0 +1,232 @@
+/* Estilos dedicados para Calcular Finiquito Baja Voluntaria (sin Tailwind, accesibles y de carga rápida) */
+.finiquito-baja-wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px 16px 48px;
+  background: #ffffff;
+  color: #111827;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.finiquito-baja-h1 {
+  margin: 0 0 18px;
+  font-size: 1.85rem;
+  line-height: 1.25;
+  color: #7f1d1d;
+  border-bottom: 3px solid #dc2626;
+  padding-bottom: 10px;
+}
+
+.finiquito-baja-card {
+  background: #fffbeb;
+  border: 1px solid #f59e0b;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.finiquito-baja-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.finiquito-baja-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.finiquito-baja-label {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #1f2937;
+}
+
+.finiquito-baja-input,
+.finiquito-baja-select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  font-size: 1rem;
+  color: #111827;
+  background: #ffffff;
+  border: 2px solid #9ca3af;
+  border-radius: 6px;
+}
+
+.finiquito-baja-input:focus,
+.finiquito-baja-select:focus {
+  outline: 3px solid #b45309;
+  outline-offset: 1px;
+  border-color: #991b1b;
+}
+
+.finiquito-baja-error {
+  margin: 0;
+  color: #b91c1c;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.finiquito-baja-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 4px;
+}
+
+.finiquito-baja-preset-btn {
+  padding: 7px 12px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  background: #ffffff;
+  color: #7f1d1d;
+  border: 1.5px solid #b91c1c;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.finiquito-baja-preset-btn[aria-pressed="true"] {
+  background: #991b1b;
+  color: #ffffff;
+}
+
+.finiquito-baja-results {
+  margin-top: 20px;
+  background: #ffffff;
+  border: 2px solid #991b1b;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.finiquito-baja-results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.finiquito-baja-metric {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.finiquito-baja-metric-label {
+  display: block;
+  font-size: 0.8rem;
+  color: #7f1d1d;
+  font-weight: 600;
+}
+
+.finiquito-baja-metric-value {
+  display: block;
+  margin-top: 4px;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #111827;
+}
+
+.finiquito-baja-lead-copy p {
+  margin: 0 0 12px;
+  line-height: 1.65;
+  color: #1f2937;
+}
+
+
+
+
+
+.finiquito-baja-article h2 {
+  margin: 26px 0 10px;
+  font-size: 1.35rem;
+  color: #7f1d1d;
+}
+
+.finiquito-baja-article p {
+  margin: 0 0 12px;
+  line-height: 1.65;
+  color: #1f2937;
+}
+
+.finiquito-baja-faq {
+  margin-top: 28px;
+}
+
+.finiquito-baja-faq-item {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 10px 0;
+}
+
+.finiquito-baja-faq-h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.finiquito-baja-faq-btn {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  padding: 6px 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #111827;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.finiquito-baja-faq-btn:focus-visible {
+  outline: 3px solid #b45309;
+  outline-offset: 2px;
+}
+
+.finiquito-baja-faq-answer {
+  margin-top: 8px;
+  padding: 10px 12px;
+  background: #f9fafb;
+  border-left: 4px solid #b91c1c;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

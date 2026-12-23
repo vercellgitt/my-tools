@@ -46,7 +46,18 @@ import { federalTaxRateCalculator } from "./all-calculator/tax-rate-calculator-f
 import { australiaTaxRateCalculator } from "./all-calculator/tax-rate-calculator-australia";
 import { californiaTaxRateCalculator } from "./all-calculator/tax-rate-calculator-california";
 import { afterTaxPaymentCalculator } from "./all-calculator/after-tax-payment-calculator";
-
+import { hourlyPayCalculator } from "./all-calculator/hourly-pay-calculator";
+import { hourlyToSalaryCalculator } from "./all-calculator/hourly-to-salary-calculator";
+import { salaryToHourlyCalculator } from "./all-calculator/salary-to-hourly-calculator";
+import { overtimePayCalculator } from "./all-calculator/overtime-pay-calculator";
+import { payrollHoursCalculator } from "./all-calculator/payroll-hours-calculator";
+import { hourlyPayTaxCalculator } from "./all-calculator/hourly-pay-tax-calculator";
+import { weeklyWageCalculator } from "./all-calculator/weekly-wage-calculator";
+import { minimumWageCalculator } from "./all-calculator/minimum-wage-calculator";
+import { proratedSalaryCalculator } from "./all-calculator/prorated-salary-calculator";
+import { hourlyRateCalculator } from "./all-calculator/hourly-rate-calculator";
+import { dailyPayRateCalculator } from "./all-calculator/daily-pay-rate-calculator";
+import { hourlyWageToSalaryChart } from "./all-calculator/hourly-wage-to-salary-chart";
 // All Quotes
 import { motivationalMessagesAboutLife } from "./all-quotes/motivational-messages-about-life";
 
@@ -97,7 +108,19 @@ export const toolsRegistry = {
   "tax-rate-calculator-federal": federalTaxRateCalculator,
   "tax-rate-calculator-australia": australiaTaxRateCalculator,
   "tax-rate-calculator-california": californiaTaxRateCalculator,
-  "after-tax-payment-calculator": afterTaxPaymentCalculator, 
+  "after-tax-payment-calculator": afterTaxPaymentCalculator,
+     "hourly-pay-calculator": hourlyPayCalculator,
+  "hourly-to-salary-calculator": hourlyToSalaryCalculator,
+  "salary-to-hourly-calculator": salaryToHourlyCalculator,
+  "overtime-pay-calculator": overtimePayCalculator,
+  "payroll-hours-calculator": payrollHoursCalculator,
+  "hourly-pay-tax-calculator": hourlyPayTaxCalculator,
+  "weekly-wage-calculator": weeklyWageCalculator,
+  "minimum-wage-calculator": minimumWageCalculator,
+  "prorated-salary-calculator": proratedSalaryCalculator,
+  "hourly-rate-calculator": hourlyRateCalculator,
+  "daily-pay-rate-calculator": dailyPayRateCalculator,
+  "hourly-wage-to-salary-chart": hourlyWageToSalaryChart,
 
   // All Quotes 
    "motivational-messages-about-life": motivationalMessagesAboutLife,

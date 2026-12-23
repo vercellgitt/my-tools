@@ -1,0 +1,33 @@
+export const salaryToHourlyCalculator = {
+  slug: "salary-to-hourly-calculator",
+  translationKey: "salary-to-hourly-calculator",
+  title: "Salary to Hourly Calculator – Convert Annual Pay to Hourly",
+  description:
+    "Free salary to hourly calculator to convert annual, monthly, or weekly salary into your exact hourly wage and daily rate with paid leave adjustments.",
+  keywords: [
+    "salary to hourly calculator",
+    "salary into hourly",
+    "salary to hourly wage",
+    "salary and hourly calculator",
+    "convert salary to hourly",
+    "annual salary to hourly",
+    "yearly salary to hourly",
+    "annual to hourly salary calculator",
+    "convert annual salary to hourly",
+    "salary to hourly rate calculator",
+    "salary per hour calculator",
+    "monthly salary to hourly calculator",
+    "annual to hourly",
+    "annual to hourly calculator",
+    "annual pay to hourly",
+    "annual to hourly converter",
+    "yearly to hourly wage converter",
+    "determine hourly rate from annual salary",
+    "80000 salary to hourly",
+    "80k salary to hourly",
+    "find hourly rate from salary",
+    "monthly to hourly salary converter",
+  ],
+  load: () =>
+    import("@/components/tools/all-calculator/salary-to-hourly-calculator"),
+};

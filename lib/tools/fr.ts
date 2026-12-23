@@ -6,7 +6,10 @@ import { frPdfEnTiff } from "./localized-tools/fr/pdf-en-tiff";
 import { frPdfEnImage } from "./localized-tools/fr/ pdf-en-imag";
 import { brutEnNetTool } from "./localized-tools/fr/brut-en-net";
 import { calculateurDeSalaireNetEnBrutTool } from "./localized-tools/fr/calculateur-de-salaire-net-en-brut";
-
+import { frTauxHoraireBrutEnNet } from "./localized-tools/fr/taux-horaire-brut-en-net";
+import { frTauxHoraireNetEnBrut } from "./localized-tools/fr/taux-horaire-net-en-brut";
+import { frCalculTauxHoraire } from "./localized-tools/fr/calcul-taux-horaire";
+import { frCalculSmicBrutEnNet } from "./localized-tools/fr/calcul-smic-brut-en-net";
 import { frBmiCalculator } from "./localized-tools/fr/bmi-calculator";
 import { frImcFemme } from "./localized-tools/fr/imc-femme";
 import { frImcHomme } from "./localized-tools/fr/imc-homme";
@@ -109,6 +112,10 @@ const frenchToolList = [
   frNumeroDeSemaineCalendrier,
   brutEnNetTool,
 calculateurDeSalaireNetEnBrutTool,
+  frTauxHoraireBrutEnNet,
+  frTauxHoraireNetEnBrut,
+  frCalculTauxHoraire,
+  frCalculSmicBrutEnNet,
   
 ] satisfies ToolDefinition[];
 

@@ -1,0 +1,294 @@
+/* hourly-pay-tax-calculator Custom Scoped Styles (Zero Tailwind, High Accessibility) */
+.hourly-pay-tax-calculator-1 {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  color: #0f172a;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  line-height: 1.6;
+}
+
+.hourly-pay-tax-calculator-2 {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 20px 0;
+  line-height: 1.25;
+}
+
+.hourly-pay-tax-calculator-3 {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.hourly-pay-tax-calculator-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.hourly-pay-tax-calculator-5 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hourly-pay-tax-calculator-6 {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.hourly-pay-tax-calculator-7 {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  color: #0f172a;
+  background-color: #ffffff;
+  border: 1.5px solid #94a3b8;
+  border-radius: 6px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hourly-pay-tax-calculator-7:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.hourly-pay-tax-calculator-8 {
+  color: #dc2626;
+  font-size: 0.82rem;
+  font-weight: 600;
+  min-height: 18px;
+  margin: 0;
+}
+
+.hourly-pay-tax-calculator-9 {
+  background-color: #eff6ff;
+  border: 1.5px solid #bfdbfe;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.hourly-pay-tax-calculator-10 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.hourly-pay-tax-calculator-11 {
+  background-color: #ffffff;
+  border: 1px solid #dbeafe;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.hourly-pay-tax-calculator-12 {
+  font-size: 0.82rem;
+  color: #475569;
+  font-weight: 600;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.hourly-pay-tax-calculator-13 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #1d4ed8;
+  margin: 0;
+  word-break: break-word;
+}
+
+.hourly-pay-tax-calculator-14 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.hourly-pay-tax-calculator-15 {
+  padding: 9px 16px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 6px;
+  border: 1px solid #2563eb;
+  background-color: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.hourly-pay-tax-calculator-15:hover {
+  background-color: #1d4ed8;
+}
+
+.hourly-pay-tax-calculator-16 {
+  padding: 9px 16px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 6px;
+  border: 1px solid #64748b;
+  background-color: #ffffff;
+  color: #0f172a;
+  cursor: pointer;
+}
+
+.hourly-pay-tax-calculator-16:hover {
+  background-color: #f1f5f9;
+}
+
+.hourly-pay-tax-calculator-17 {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  font-size: 0.92rem;
+}
+
+.hourly-pay-tax-calculator-17 th,
+.hourly-pay-tax-calculator-17 td {
+  border: 1px solid #cbd5e1;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.hourly-pay-tax-calculator-17 th {
+  background-color: #e2e8f0;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.hourly-pay-tax-calculator-18 {
+  margin: 28px 0;
+}
+
+.hourly-pay-tax-calculator-18 h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 24px 0 12px 0;
+}
+
+.hourly-pay-tax-calculator-18 p {
+  font-size: 1rem;
+  color: #334155;
+  margin: 0 0 14px 0;
+}
+
+
+
+.hourly-pay-tax-calculator-21 {
+  margin-top: 28px;
+}
+
+.hourly-pay-tax-calculator-21 h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+
+.hourly-pay-tax-calculator-22 {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.hourly-pay-tax-calculator-23 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.hourly-pay-tax-calculator-24 {
+  width: 100%;
+  text-align: left;
+  background-color: #f8fafc;
+  border: none;
+  padding: 14px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f172a;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hourly-pay-tax-calculator-24:hover {
+  background-color: #eff6ff;
+}
+
+.hourly-pay-tax-calculator-25 {
+  padding: 14px 16px;
+  background-color: #ffffff;
+  color: #334155;
+  font-size: 0.96rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.hourly-pay-tax-calculator-26 {
+  background-color: #f1f5f9;
+  border-left: 4px solid #2563eb;
+  padding: 12px 16px;
+  margin: 16px 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.92rem;
+  color: #0f172a;
+}
+
+.hourly-pay-tax-calculator-27 {
+  overflow-x: auto;
+}
+
+.hourly-pay-tax-calculator-28 {
+  color: #059669;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-left: 8px;
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 import { getTool } from "@/lib/tools";
 import LanguageHub from "./LanguageHub";
@@ -72,34 +71,106 @@ const popularTools = [
     category: "Tools",
   },
   {
-    name: "Currency Converter",
-    description: "Convert amounts between currencies.",
-    slug: "currency-converter",
+    name: "Text To Speech MP3",
+    description: "Convert written text into speech and download audio in MP3 format.",
+    slug: "online-text-to-voice-text-to-audio-text-to-speech",
+    category: "Text",
+  },
+  {
+    name: "Pregnancy Due Date Calculator",
+    description: "Calculate your estimated pregnancy due date.",
+    slug: "pregnancy-due-date-calculator",
+    category: "Health",
+  },
+  {
+    name: "Conception Date Calculator",
+    description: "Estimate your baby's conception date.",
+    slug: "conception-date-calculator",
+    category: "Health",
+  },
+  {
+    name: "Date Difference Calculator",
+    description: "Calculate the difference between two dates.",
+    slug: "date-difference-calculator",
+    category: "Time",
+  },
+  {
+    name: "Days Until Calculator",
+    description: "Calculate how many days are left until a specific date.",
+    slug: "days-until-calculator",
+    category: "Time",
+  },
+  {
+    name: "Date Range Calculator",
+    description: "Calculate the total number of days between two dates.",
+    slug: "date-range-calculator",
+    category: "Time",
+  },
+  {
+    name: "Date Duration Calculator",
+    description: "Calculate the duration between two calendar dates.",
+    slug: "date-duration-calculator",
+    category: "Time",
+  },
+  {
+    name: "Hourly Pay Calculator",
+    description: "Calculate your earnings based on hourly pay and working hours.",
+    slug: "hourly-pay-calculator",
+    category: "Work",
+  },
+  {
+    name: "Hourly To Salary Calculator",
+    description: "Convert hourly wages into annual, monthly and weekly salary.",
+    slug: "hourly-to-salary-calculator",
     category: "Finance",
   },
   {
-    name: "Calorie Calculator",
-    description: "Estimate daily calorie requirements.",
-    slug: "calorie-calculator",
-    category: "Health",
+    name: "Salary To Hourly Calculator",
+    description: "Convert your annual salary into an hourly wage.",
+    slug: "salary-to-hourly-calculator",
+    category: "Finance",
   },
   {
-    name: "Water Intake Calculator",
-    description: "Estimate your daily water intake.",
-    slug: "water-intake-calculator",
-    category: "Health",
-  },
-  {
-    name: "Gas Mileage Calculator",
-    description: "Calculate vehicle fuel efficiency.",
-    slug: "gas-mileage-calculator",
-    category: "Automotive",
-  },
-  {
-    name: "Time Card Calculator",
-    description: "Calculate work hours and total time.",
-    slug: "time-card-calculator",
+    name: "Overtime Pay Calculator",
+    description: "Calculate overtime wages and total earnings.",
+    slug: "overtime-pay-calculator",
     category: "Work",
+  },
+  {
+    name: "Payroll Hours Calculator",
+    description: "Calculate total working hours for payroll.",
+    slug: "payroll-hours-calculator",
+    category: "Work",
+  },
+  {
+    name: "Weekly Wage Calculator",
+    description: "Calculate your total weekly wages.",
+    slug: "weekly-wage-calculator",
+    category: "Finance",
+  },
+  {
+    name: "Sale Discount Tax Calculator",
+    description: "Calculate sale prices, discounts and tax percentages.",
+    slug: "sale-discount-value-calculator-with-tax-percentage",
+    category: "Finance",
+  },
+  {
+    name: "PNG To JPG Converter",
+    description: "Convert PNG images to JPG format.",
+    slug: "format-png-to-jpg",
+    category: "Utilities",
+  },
+  {
+    name: "Photo Image Resizer",
+    description: "Resize photos and images online.",
+    slug: "photo-image-resizer",
+    category: "Utilities",
+  },
+  {
+    name: "Letter Case Converter",
+    description: "Convert text between uppercase and lowercase.",
+    slug: "letter-case-converter",
+    category: "Text",
   },
 ];
 

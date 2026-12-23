@@ -20,6 +20,15 @@ import { ptCalculadoraSalarioPorHora } from "./localized-tools/pt/calculadora-sa
 import { ptCalculoSalarioPj } from "./localized-tools/pt/calculo-salario-pj";
 import { ptCalculadoraDeSalarioProporcional } from "./localized-tools/pt/calculadora-de-salario-proporcional";
 import { ptCalculoJurosEmprestimo } from "./localized-tools/pt/calculo-juros-emprestimo";
+import { ptHorasExtrasCalculadoraOnline } from "./localized-tools/pt/horas-extras-calculadora-online";
+import { ptAdicionalNoturnoCalculo } from "./localized-tools/pt/adicional-noturno-calculo";
+import { ptDsrSobreHorasExtras } from "./localized-tools/pt/dsr-sobre-horas-extras";
+import { ptCalculadoraSalarioHorista } from "./localized-tools/pt/calculadora-salario-horista";
+import { ptCalculoDeSobreaviso } from "./localized-tools/pt/calculo-de-sobreaviso";
+import { ptHoraExtraEntraNoDecimoTerceiro } from "./localized-tools/pt/hora-extra-entra-no-decimo-terceiro";
+import { ptHorasExtrasEntraNoCalculoDeFerias } from "./localized-tools/pt/horas-extras-entra-no-calculo-de-ferias";
+import { ptCalcularHoraAulaProfessor } from "./localized-tools/pt/calcular-hora-aula-professor";
+import { ptCalcularSalarioMinimo } from "./localized-tools/pt/calcular-salario-minimo";
 
 export const portugueseToolsRegistry = {
 
@@ -42,7 +51,15 @@ export const portugueseToolsRegistry = {
   [ptCalculoSalarioPj.slug]: ptCalculoSalarioPj,
   [ptCalculadoraDeSalarioProporcional.slug]: ptCalculadoraDeSalarioProporcional,
   [ptCalculoJurosEmprestimo.slug]: ptCalculoJurosEmprestimo,
-     
+  [ptHorasExtrasCalculadoraOnline.slug]: ptHorasExtrasCalculadoraOnline,
+  [ptAdicionalNoturnoCalculo.slug]: ptAdicionalNoturnoCalculo,
+  [ptDsrSobreHorasExtras.slug]: ptDsrSobreHorasExtras,
+  [ptCalculadoraSalarioHorista.slug]: ptCalculadoraSalarioHorista,
+  [ptCalculoDeSobreaviso.slug]: ptCalculoDeSobreaviso,
+  [ptHoraExtraEntraNoDecimoTerceiro.slug]: ptHoraExtraEntraNoDecimoTerceiro,
+  [ptHorasExtrasEntraNoCalculoDeFerias.slug]: ptHorasExtrasEntraNoCalculoDeFerias,
+  [ptCalcularHoraAulaProfessor.slug]: ptCalcularHoraAulaProfessor,
+  [ptCalcularSalarioMinimo.slug]: ptCalcularSalarioMinimo,
 } satisfies Record<string, ToolDefinition>;
 
 export const portugueseTools = Object.values(portugueseToolsRegistry);

@@ -32,7 +32,20 @@ import { deRenteBruttoNettoRechner } from "./localized-tools/de/rente-brutto-net
 import { deAkBruttoNettoRechner } from "./localized-tools/de/ak-brutto-netto-rechner";
 import { deSchweizerBruttoNettoRechner } from "./localized-tools/de/schweizer-brutto-netto-rechner";
 import { deMehrwertsteuerRechner } from "./localized-tools/de/mehrwertsteuer-rechner";
-
+import { deStundenlohnInMonatslohn } from "./localized-tools/de/stundenlohn-in-monatslohn-umrechnen";
+import { deBruttoNettoStundenlohn } from "./localized-tools/de/brutto-netto-stundenlohn-rechner";
+import { deBruttoNettoRechner } from "./localized-tools/de/brutto-netto-rechner";
+import { deBruttoNettoArbeitgeber } from "./localized-tools/de/brutto-netto-rechner-arbeitgeber";
+import { deGehaltsrechnerSachsen } from "./localized-tools/de/gehaltsrechner-sachsen";
+import { deBruttoNettoWerkstudent } from "./localized-tools/de/brutto-netto-rechner-werkstudent";
+import { deTeilzeitGehaltRechner } from "./localized-tools/de/teilzeit-gehalt-rechner";
+import { deAzubiGehaltRechner } from "./localized-tools/de/azubi-gehalt-rechner";
+import { deMonatsstundenBerechnen } from "./localized-tools/de/monatsstunden-berechnen";
+import { deJahresgehaltInMonatsgehalt } from "./localized-tools/de/jahresgehalt-in-monatsgehalt";
+import { deGrenzgaengerRechner } from "./localized-tools/de/grenzgaenger-brutto-netto-rechner";
+import { deFirmenwagenGehaltsrechner } from "./localized-tools/de/firmenwagen-gehaltsrechner";
+import { deIgMetallGehaltRechner } from "./localized-tools/de/ig-metall-gehalt-rechner";
+import { deBruttoNettoMitZuschlaegen } from "./localized-tools/de/brutto-netto-rechner-mit-zuschlaegen";
 
 export const germanToolsRegistry = {
 
@@ -69,7 +82,20 @@ export const germanToolsRegistry = {
   [deAkBruttoNettoRechner.slug]: deAkBruttoNettoRechner,
   [deSchweizerBruttoNettoRechner.slug]: deSchweizerBruttoNettoRechner,
   [deMehrwertsteuerRechner.slug]: deMehrwertsteuerRechner,
-
+  [deStundenlohnInMonatslohn.slug]: deStundenlohnInMonatslohn,
+  [deBruttoNettoStundenlohn.slug]: deBruttoNettoStundenlohn,
+  [deBruttoNettoRechner.slug]: deBruttoNettoRechner,
+  [deBruttoNettoArbeitgeber.slug]: deBruttoNettoArbeitgeber,
+  [deGehaltsrechnerSachsen.slug]: deGehaltsrechnerSachsen,
+  [deBruttoNettoWerkstudent.slug]: deBruttoNettoWerkstudent,
+  [deTeilzeitGehaltRechner.slug]: deTeilzeitGehaltRechner,
+  [deAzubiGehaltRechner.slug]: deAzubiGehaltRechner,
+  [deMonatsstundenBerechnen.slug]: deMonatsstundenBerechnen,
+  [deJahresgehaltInMonatsgehalt.slug]: deJahresgehaltInMonatsgehalt,
+  [deGrenzgaengerRechner.slug]: deGrenzgaengerRechner,
+  [deFirmenwagenGehaltsrechner.slug]: deFirmenwagenGehaltsrechner,
+  [deIgMetallGehaltRechner.slug]: deIgMetallGehaltRechner,
+  [deBruttoNettoMitZuschlaegen.slug]: deBruttoNettoMitZuschlaegen,
 } satisfies Record<string, ToolDefinition>;
 
 export const germanTools = Object.values(germanToolsRegistry);

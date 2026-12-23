@@ -1,0 +1,296 @@
+.firmenwagen-gehaltsrechner-1 {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0;
+  background-color: #ffffff;
+  color: #111827;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+.firmenwagen-gehaltsrechner-2 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 18px 0;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #c8102e;
+  line-height: 1.25;
+}
+
+.firmenwagen-gehaltsrechner-3 {
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-top: 4px solid #111827;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.firmenwagen-gehaltsrechner-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.firmenwagen-gehaltsrechner-5 {
+  display: flex;
+  flex-direction: column;
+}
+
+.firmenwagen-gehaltsrechner-6 {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.firmenwagen-gehaltsrechner-7 {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  font-size: 1rem;
+  color: #111827;
+  background-color: #ffffff;
+  border: 1px solid #6b7280;
+  border-radius: 6px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.firmenwagen-gehaltsrechner-7:focus {
+  outline: none;
+  border-color: #c8102e;
+  box-shadow: 0 0 0 3px rgba(200, 16, 46, 0.18);
+}
+
+.firmenwagen-gehaltsrechner-8 {
+  color: #b91c1c;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin: 4px 0 0 0;
+  min-height: 1.2em;
+}
+
+.firmenwagen-gehaltsrechner-9 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.firmenwagen-gehaltsrechner-10 {
+  padding: 8px 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #111827;
+  background-color: #f3f4f6;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.firmenwagen-gehaltsrechner-10:hover,
+.firmenwagen-gehaltsrechner-10:focus-visible {
+  border-color: #111827;
+  outline: 2px solid #c99700;
+  outline-offset: 1px;
+}
+
+.firmenwagen-gehaltsrechner-11 {
+  background-color: #111827;
+  color: #ffffff;
+  border-color: #111827;
+}
+
+.firmenwagen-gehaltsrechner-12 {
+  margin-top: 20px;
+  padding: 18px;
+  background-color: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-left: 5px solid #c99700;
+  border-radius: 6px;
+}
+
+.firmenwagen-gehaltsrechner-13 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 12px 0;
+}
+
+.firmenwagen-gehaltsrechner-14 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.firmenwagen-gehaltsrechner-15 {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.firmenwagen-gehaltsrechner-16 {
+  display: block;
+  font-size: 0.82rem;
+  color: #4b5563;
+  margin-bottom: 4px;
+}
+
+.firmenwagen-gehaltsrechner-17 {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #c8102e;
+}
+
+.firmenwagen-gehaltsrechner-18 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.firmenwagen-gehaltsrechner-19 {
+  padding: 9px 16px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #c8102e;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.firmenwagen-gehaltsrechner-19:hover,
+.firmenwagen-gehaltsrechner-19:focus-visible {
+  background-color: #9f0d24;
+  outline: 2px solid #111827;
+  outline-offset: 2px;
+}
+
+.firmenwagen-gehaltsrechner-20 {
+  padding: 9px 16px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #111827;
+  background-color: #ffffff;
+  border: 1px solid #111827;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.firmenwagen-gehaltsrechner-20:hover,
+.firmenwagen-gehaltsrechner-20:focus-visible {
+  background-color: #f3f4f6;
+  outline: 2px solid #c99700;
+  outline-offset: 2px;
+}
+
+.firmenwagen-gehaltsrechner-21 {
+  margin: 24px 0;
+  color: #1f2937;
+}
+
+.firmenwagen-gehaltsrechner-22 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 24px 0 10px 0;
+  padding-left: 10px;
+  border-left: 4px solid #c8102e;
+}
+
+.firmenwagen-gehaltsrechner-23 {
+  font-size: 1rem;
+  margin: 0 0 12px 0;
+  color: #1f2937;
+}
+
+.firmenwagen-gehaltsrechner-24 {
+  margin: 24px 0;
+}
+
+.firmenwagen-gehaltsrechner-25 {
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  background-color: #ffffff;
+}
+
+.firmenwagen-gehaltsrechner-26 {
+  margin: 0;
+  font-size: 1.02rem;
+}
+
+.firmenwagen-gehaltsrechner-27 {
+  width: 100%;
+  text-align: left;
+  padding: 14px 16px;
+  background-color: #f9fafb;
+  color: #111827;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.firmenwagen-gehaltsrechner-27:hover,
+.firmenwagen-gehaltsrechner-27:focus-visible {
+  background-color: #f3f4f6;
+  outline: 2px solid #c99700;
+  outline-offset: -2px;
+}
+
+.firmenwagen-gehaltsrechner-28 {
+  padding: 12px 16px 16px 16px;
+  color: #374151;
+  font-size: 0.95rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}

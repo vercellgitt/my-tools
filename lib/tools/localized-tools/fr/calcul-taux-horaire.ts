@@ -1,0 +1,36 @@
+import { frCalculTauxHoraireFaqs } from "@/components/localized-tools/fr/calcul-taux-horaire/faq";
+
+export const frCalculTauxHoraire = {
+  slug: "calcul-taux-horaire",
+  translationKey: "calcul-taux-horaire",
+  title: "Calcul taux horaire",
+  description: "Utilisez notre calculatrice taux horaire gratuite pour convertir votre salaire mensuel, annuel ou journalier en taux horaire net ou brut.",
+  isFree: true,
+  seoConfig: {
+    metaTitle: "Calcul taux horaire – Calculatrice salaire par heure",
+    metaDescription: "Calculez facilement votre taux horaire net ou brut depuis un salaire mensuel, annuel ou journalier. Inclut 12/13/14 mois, primes et équivalent temps plein.",
+    keywords: [
+      "calcul taux horaire",
+      "calcul salaire horaire",
+      "calcul du salaire horaire",
+      "calcul du taux horaire",
+      "calcul heure salaire",
+      "calcul salaire par heure",
+      "calculateur taux horaire",
+      "calculatrice taux horaire",
+      "calculer le salaire horaire",
+      "calculer le taux horaire",
+      "calculer un salaire horaire",
+      "calculer un taux horaire",
+      "salaire horaire calcul",
+      "salaire horaire net",
+      "salaire net heure",
+      "salaire net par heure",
+      "taux horaire calcul",
+      "taux horaire net",
+    ],
+    h1Title: "Calcul Taux Horaire – Calculatrice Salaire par Heure",
+    faqs: frCalculTauxHoraireFaqs,
+  },
+  load: () => import("@/components/localized-tools/fr/calcul-taux-horaire"),
+};

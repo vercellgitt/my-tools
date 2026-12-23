@@ -24,11 +24,15 @@ import { esPrimaVacacional } from "./localized-tools/es/calculadora-de-prima-vac
 import { esFiniquitoLiquidacion } from "./localized-tools/es/calculadora-de-finiquito-y-liquidacion";
 import { esAguinaldoSac } from "./localized-tools/es/calculadora-de-aguinaldo-y-decimo-tercer-sueldo";
 import { esSalarioDiarioIntegrado } from "./localized-tools/es/calculadora-de-salario-diario-integrado-e-irpf";
+import { esSalarioPorHoraToolDef } from "./localized-tools/es/calculadora-de-salario-por-hora";
+import { esHorasExtrasToolDef } from "./localized-tools/es/a-cuanto-se-paga-la-hora-extra";
+import { esHoraExtraNocturnaToolDef } from "./localized-tools/es/calculo-hora-extra-nocturna";
+import { esHorasTrabajadasToolDef } from "./localized-tools/es/horas-trabajadas-calculadora";
+import { esFiniquitoBajaToolDef } from "./localized-tools/es/calcular-finiquito-baja-voluntaria";
 
 export const spanishToolsRegistry = {
   [esAgeCalculator.slug]: esAgeCalculator,
   [esFotosAPdf.slug]: esFotosAPdf,
-
   [esBmiCalculator.slug]: esBmiCalculator,
   [esBmiWomen.slug]: esBmiWomen,
   [esBmiMen.slug]: esBmiMen,
@@ -39,7 +43,7 @@ export const spanishToolsRegistry = {
   [esBodyFat.slug]: esBodyFat,
   [esMuscleMass.slug]: esMuscleMass,
   [esCalorieDeficit.slug]: esCalorieDeficit,
-    [esSueldoBrutoANeto.slug]: esSueldoBrutoANeto,
+  [esSueldoBrutoANeto.slug]: esSueldoBrutoANeto,
   [esSueldoLiquido.slug]: esSueldoLiquido,
   [esCalculadoraNomina.slug]: esCalculadoraNomina,
   [esEmpleadosComercio.slug]: esEmpleadosComercio,
@@ -50,7 +54,11 @@ export const spanishToolsRegistry = {
   [esFiniquitoLiquidacion.slug]: esFiniquitoLiquidacion,
   [esAguinaldoSac.slug]: esAguinaldoSac,
   [esSalarioDiarioIntegrado.slug]: esSalarioDiarioIntegrado,
-
+  [esSalarioPorHoraToolDef.slug]: esSalarioPorHoraToolDef,
+  [esHorasExtrasToolDef.slug]: esHorasExtrasToolDef,
+  [esHoraExtraNocturnaToolDef.slug]: esHoraExtraNocturnaToolDef,
+  [esHorasTrabajadasToolDef.slug]: esHorasTrabajadasToolDef,
+  [esFiniquitoBajaToolDef.slug]: esFiniquitoBajaToolDef,
 } satisfies Record<string, ToolDefinition>;
 
 export const spanishTools = Object.values(spanishToolsRegistry);

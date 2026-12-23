@@ -1,0 +1,340 @@
+/* horas-extras-calculadora-online - Pure CSS, Portuguese green/gold/navy accent, responsive mobile & desktop gutters */
+.horas-extras-calculadora-online-1,
+.horas-extras-calculadora-online-1 *,
+.horas-extras-calculadora-online-1 *::before,
+.horas-extras-calculadora-online-1 *::after {
+  box-sizing: border-box;
+}
+
+.horas-extras-calculadora-online-1 {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px 16px 32px;
+  background-color: #ffffff;
+  color: #111827;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+@media (min-width: 768px) {
+  .horas-extras-calculadora-online-1 {
+    padding: 28px 24px 40px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .horas-extras-calculadora-online-1 {
+    padding: 32px 32px 48px;
+  }
+}
+
+.horas-extras-calculadora-online-2 {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #065f46;
+  margin: 0 0 18px;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+@media (min-width: 768px) {
+  .horas-extras-calculadora-online-2 {
+    font-size: 2rem;
+  }
+}
+
+.horas-extras-calculadora-online-3 {
+  background-color: #ffffff;
+  border: 1px solid #d1fae5;
+  border-top: 4px solid #047857;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 10px rgba(4, 120, 87, 0.06);
+}
+
+@media (min-width: 768px) {
+  .horas-extras-calculadora-online-3 {
+    padding: 24px;
+  }
+}
+
+.horas-extras-calculadora-online-4 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .horas-extras-calculadora-online-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+.horas-extras-calculadora-online-5 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.horas-extras-calculadora-online-6 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.horas-extras-calculadora-online-7 {
+  width: 100%;
+  min-width: 0;
+  padding: 11px 12px;
+  font-size: 1rem;
+  color: #0f172a;
+  background-color: #f9fafb;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.horas-extras-calculadora-online-7:focus {
+  border-color: #047857;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(4, 120, 87, 0.14);
+}
+
+.horas-extras-calculadora-online-8 {
+  color: #dc2626;
+  font-size: 0.82rem;
+  font-weight: 600;
+  min-height: 1.1rem;
+  margin: 0;
+}
+
+.horas-extras-calculadora-online-9 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.horas-extras-calculadora-online-10 {
+  padding: 6px 12px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #065f46;
+  background-color: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.horas-extras-calculadora-online-10:hover,
+.horas-extras-calculadora-online-10:focus-visible {
+  background-color: #047857;
+  color: #ffffff;
+  outline: none;
+}
+
+.horas-extras-calculadora-online-11 {
+  margin-top: 22px;
+  padding: 18px;
+  background-color: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-left: 4px solid #ca8a04;
+  border-radius: 10px;
+}
+
+.horas-extras-calculadora-online-12 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #065f46;
+  margin: 0 0 12px;
+}
+
+.horas-extras-calculadora-online-13 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 640px) {
+  .horas-extras-calculadora-online-13 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .horas-extras-calculadora-online-13 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.horas-extras-calculadora-online-14 {
+  background-color: #ffffff;
+  border: 1px solid #d1fae5;
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+.horas-extras-calculadora-online-15 {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 4px;
+}
+
+.horas-extras-calculadora-online-16 {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #064e3b;
+  word-break: break-word;
+}
+
+.horas-extras-calculadora-online-17 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.horas-extras-calculadora-online-18 {
+  padding: 9px 16px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1.5px solid #047857;
+  background-color: #047857;
+  color: #ffffff;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+.horas-extras-calculadora-online-18:hover {
+  opacity: 0.92;
+}
+
+.horas-extras-calculadora-online-19 {
+  padding: 9px 16px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1.5px solid #94a3b8;
+  background-color: #ffffff;
+  color: #1e293b;
+}
+
+.horas-extras-calculadora-online-20 {
+  margin: 24px 0;
+  color: #1f2937;
+  font-size: 0.98rem;
+}
+
+.horas-extras-calculadora-online-20 p {
+  margin: 0 0 14px;
+}
+
+.horas-extras-calculadora-online-20 h2 {
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: #065f46;
+  margin: 26px 0 10px;
+}
+
+.horas-extras-calculadora-online-21 {
+  margin-top: 28px;
+  border-top: 2px solid #e2e8f0;
+  padding-top: 20px;
+}
+
+.horas-extras-calculadora-online-22 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #065f46;
+  margin: 0 0 16px;
+}
+
+.horas-extras-calculadora-online-23 {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.horas-extras-calculadora-online-24 {
+  margin: 0;
+}
+
+.horas-extras-calculadora-online-25 {
+  width: 100%;
+  text-align: left;
+  padding: 13px 16px;
+  background-color: #f8fafc;
+  border: none;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #0f172a;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.horas-extras-calculadora-online-25:hover {
+  background-color: #ecfdf5;
+  color: #065f46;
+}
+
+.horas-extras-calculadora-online-26 {
+  padding: 14px 16px;
+  font-size: 0.94rem;
+  color: #334155;
+  border-top: 1px solid #e2e8f0;
+  background-color: #ffffff;
+}
+
+/* Article Internal & External Links */
+
+.maintenance-1 {
+  color: #040441;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.maintenance-1 > p {
+  margin: 8px 0;
+  padding: 0;
+}
+
+.maintenance-1 > p:first-child {
+  font-size: 1.05rem;
+  color: #01010c;
+}
+
+.maintenance-1 > p:nth-child(2) {
+  margin: 0;
+}
+
+.maintenance-1 a {
+  display: block;
+  color: #2563eb !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.maintenance-1 a:hover {
+  color: #7c3aed !important;
+  text-decoration: underline !important;
+}
