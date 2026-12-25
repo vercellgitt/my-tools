@@ -58,6 +58,18 @@ import { proratedSalaryCalculator } from "./all-calculator/prorated-salary-calcu
 import { hourlyRateCalculator } from "./all-calculator/hourly-rate-calculator";
 import { dailyPayRateCalculator } from "./all-calculator/daily-pay-rate-calculator";
 import { hourlyWageToSalaryChart } from "./all-calculator/hourly-wage-to-salary-chart";
+import { dailyCompoundInterestCalculator } from "./all-calculator/daily-compound-interest-calculator";
+import { dailyInterestCalculator } from "./all-calculator/daily-interest-calculator";
+import { dailyAprCalculator } from "./all-calculator/daily-apr-calculator";
+import { dailyLoanInterestCalculator } from "./all-calculator/daily-loan-interest-calculator";
+import { dailySavingsInterestCalculator } from "./all-calculator/daily-savings-interest-calculator";
+import { dailyInvestmentCalculator } from "./all-calculator/daily-investment-calculator";
+import { dailySalaryCalculator } from "./all-calculator/daily-salary-calculator";
+import { dailyOvertimeCalculator } from "./all-calculator/daily-overtime-calculator";
+import { contractorDailyRateCalculator } from "./all-calculator/contractor-daily-rate-calculator";
+
+
+
 // All Quotes
 import { motivationalMessagesAboutLife } from "./all-quotes/motivational-messages-about-life";
 
@@ -121,6 +133,16 @@ export const toolsRegistry = {
   "hourly-rate-calculator": hourlyRateCalculator,
   "daily-pay-rate-calculator": dailyPayRateCalculator,
   "hourly-wage-to-salary-chart": hourlyWageToSalaryChart,
+  "daily-compound-interest-calculator": dailyCompoundInterestCalculator,
+  "daily-interest-calculator": dailyInterestCalculator,
+  "daily-apr-calculator": dailyAprCalculator,
+  "daily-loan-interest-calculator": dailyLoanInterestCalculator,
+  "daily-savings-interest-calculator": dailySavingsInterestCalculator,
+  "daily-investment-calculator": dailyInvestmentCalculator,
+  "daily-salary-calculator": dailySalaryCalculator,
+  "daily-overtime-calculator": dailyOvertimeCalculator,
+  "contractor-daily-rate-calculator": contractorDailyRateCalculator,
+
 
   // All Quotes 
    "motivational-messages-about-life": motivationalMessagesAboutLife,

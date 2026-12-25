@@ -10,7 +10,9 @@ export default function SiteShell({ children }: SiteShellProps) {
   return (
     <>
       <Navigation />
-      <main>{children}</main>
+     <main className="liebess-main">
+  {children}
+</main>
       <Footer />
     </>
   );

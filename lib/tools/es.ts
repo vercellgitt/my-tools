@@ -29,6 +29,13 @@ import { esHorasExtrasToolDef } from "./localized-tools/es/a-cuanto-se-paga-la-h
 import { esHoraExtraNocturnaToolDef } from "./localized-tools/es/calculo-hora-extra-nocturna";
 import { esHorasTrabajadasToolDef } from "./localized-tools/es/horas-trabajadas-calculadora";
 import { esFiniquitoBajaToolDef } from "./localized-tools/es/calcular-finiquito-baja-voluntaria";
+import { calculadoraSalarioDiarioTool } from "./localized-tools/es/calculadora-de-salario-diario";
+import { calculadoraSalarioDiarioIntegradoTool } from "./localized-tools/es/calculadora-de-salario-diario-integrado";
+import { calcularSalarioMensualNetoTool } from "./localized-tools/es/calcular-salario-mensual-neto";
+import { comoCalcularElSalarioMensualTool } from "./localized-tools/es/como-calcular-el-salario-mensual";
+import { comoCalcularElSalarioSemanalTool } from "./localized-tools/es/como-calcular-el-salario-semanal";
+import { calcularSueldoPorDiasTrabajadosTool } from "./localized-tools/es/calcular-sueldo-por-dias-trabajados";
+
 
 export const spanishToolsRegistry = {
   [esAgeCalculator.slug]: esAgeCalculator,
@@ -59,6 +66,13 @@ export const spanishToolsRegistry = {
   [esHoraExtraNocturnaToolDef.slug]: esHoraExtraNocturnaToolDef,
   [esHorasTrabajadasToolDef.slug]: esHorasTrabajadasToolDef,
   [esFiniquitoBajaToolDef.slug]: esFiniquitoBajaToolDef,
+  [calculadoraSalarioDiarioTool.slug]: calculadoraSalarioDiarioTool,
+  [calculadoraSalarioDiarioIntegradoTool.slug]: calculadoraSalarioDiarioIntegradoTool,
+  [calcularSalarioMensualNetoTool.slug]: calcularSalarioMensualNetoTool,
+  [comoCalcularElSalarioMensualTool.slug]: comoCalcularElSalarioMensualTool,
+  [comoCalcularElSalarioSemanalTool.slug]: comoCalcularElSalarioSemanalTool,
+  [calcularSueldoPorDiasTrabajadosTool.slug]: calcularSueldoPorDiasTrabajadosTool,
+
 } satisfies Record<string, ToolDefinition>;
 
 export const spanishTools = Object.values(spanishToolsRegistry);

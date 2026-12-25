@@ -211,11 +211,13 @@ export default function ToolRenderer({
         dangerouslySetInnerHTML={{ __html: jsonLd }}
       />
 
-      {tool.receiveSlug === true ? (
-        <ToolComponent slug={slug} />
-      ) : (
-        <ToolComponent />
-      )}
+      <div className="liebess-tool-wrapper">
+        {tool.receiveSlug === true ? (
+          <ToolComponent slug={slug} />
+        ) : (
+          <ToolComponent />
+        )}
+      </div>
     </>
   );
 }

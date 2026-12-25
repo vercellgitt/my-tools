@@ -56,6 +56,13 @@ import { frCalculateurTemps } from "./localized-tools/fr/calculateur-temps";
 import { frNombreDeJourEntreDeuxDates } from "./localized-tools/fr/nombre-de-jour-entre-deux-dates";
 import { frCalculerLesJoursOuvrables } from "./localized-tools/fr/calculer-les-jours-ouvrables";
 import { frNumeroDeSemaineCalendrier } from "./localized-tools/fr/numéro-de-semaine-calendrier";
+import { frCalculateurIjssMaladie } from "./localized-tools/fr/calculateur-ijss-maladie";
+import { frCalculSjrMaladie } from "./localized-tools/fr/calcul-salaire-journalier-reference";
+import { frSimulateurIjssBrutNet } from "./localized-tools/fr/simulateur-ijss-brut-en-net";
+import { frCalculIjMsa } from "./localized-tools/fr/calcul-indemnites-journalieres-msa";
+import { frCalculSjrChomage } from "./localized-tools/fr/calcul-sjr-chomage";
+import { frCalculTjm } from "./localized-tools/fr/calcul-tjm";
+import { frCalculAahIj } from "./localized-tools/fr/calcul-aah-indemnites-journalieres";
 
 const frenchToolList = [
   frAgeCalculator,
@@ -104,7 +111,13 @@ const frenchToolList = [
   frHorairePriereArgenteuil,
   frHorairePriereSale,
   frHorairePriereNimes,
-
+  frCalculateurIjssMaladie,
+  frCalculSjrMaladie,
+  frSimulateurIjssBrutNet,
+  frCalculIjMsa,
+  frCalculSjrChomage,
+  frCalculTjm,
+  frCalculAahIj,
   frCalculDeTempsDeTravail,
   frCalculateurTemps, 
   frNombreDeJourEntreDeuxDates,
